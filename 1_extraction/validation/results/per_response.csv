@@ -1,0 +1,20 @@
+sample_id,stem,n_manual,n_pipeline,n_pipeline_after_exclusion
+M01,14. Bradford Teaching Hospitals NHS Foundation Trust,3,3,3
+M02,15. Buckinghamshire Healthcare NHS Trust,7,7,7
+M03,23. Croydon Health Services NHS Trust,0,0,0
+M04,29. East Cheshire NHS Trust,1,1,1
+M05,34. Epsom and St Helier University Hospitals NHS Trust,0,0,0
+M06,36. Gateshead Health NHS Foundation Trust,1,1,1
+M07,53. Leeds Teaching Hospitals NHS Trust,5,5,5
+M08,62. Mid and South Essex NHS Foundation Trust,3,4,3
+M09,71. North West Anglia NHS Foundation Trust,0,0,0
+M10,97. South Warwickshire NHS Foundation Trust,0,0,0
+M11,99. St George's University Hospitals NHS Foundation Trust,0,0,0
+M12,101. Stockport NHS Foundation Trust,0,0,0
+M13,111. The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust,0,0,0
+M14,112. The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,1,1,1
+M15,133. Warrington and Halton Teaching Hospitals NHS Foundation Trust,2,2,2
+M16,136. Whittington Health NHS Trust,3,3,3
+M17,141. York and Scarborough Teaching Hospitals NHS Foundation Trust,1,1,1
+M18,157. NHS Lanarkshire,1,1,1
+M19,158. NHS Lothian,26,36,26

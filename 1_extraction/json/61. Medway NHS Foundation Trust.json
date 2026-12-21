@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 0,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": 1,
+  "q1_2_how_many_ai_systems_deployed_extra": null,
+  "q1_3_ai_system_info": [
+    {
+      "model_name": null,
+      "model_purpose": null,
+      "usage_type": "Operationally",
+      "status": "Deployed",
+      "departments": "Patient Service Centre",
+      "deployment_date": "November 2024",
+      "creator_organization": "Commercial entity",
+      "architecture": "Large Language Model",
+      "coding_language_and_packages": "Amazon Web Services Bedrock",
+      "input_nature": "Text",
+      "output_nature": "Voice to Text",
+      "validation_method": "testing",
+      "monitoring_measures": "Data quality reporting is in place",
+      "cost_information": "\u00a325,000.00 per annum and up front cost was \u00a3350,000.00",
+      "budget_source": "IT",
+      "regulation_and_certification": "Not a medical device (N/A)"
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": false,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "No",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": true,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "Yes",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": true,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "Yes",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "IT Director",
+  "q5_2_governance_policy_for_use_of_ai": false,
+  "q5_2_governance_policy_for_use_of_ai_extra": "No",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": false,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "No",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": false,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "No"
+}

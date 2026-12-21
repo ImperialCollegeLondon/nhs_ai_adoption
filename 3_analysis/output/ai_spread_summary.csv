@@ -1,0 +1,37 @@
+analysis,null,value,p,n,expected
+products (all): nearest adopter km obs/exp,uniform,0.7170070538625819,0.0004,20.0,
+products (excluding Microsoft Copilot): nearest adopter km obs/exp,uniform,0.7095526083288654,0.0004,19.0,
+products (all): same-ICS pairs obs/exp,uniform,2.179217342829157,0.0458,15.0,
+products (excluding Microsoft Copilot): same-ICS pairs obs/exp,uniform,2.1767395736310124,0.0536,14.0,
+products (all): nearest adopter km obs/exp,weighted,0.7469933266884837,0.0004,20.0,
+products (excluding Microsoft Copilot): nearest adopter km obs/exp,weighted,0.737547572016334,0.0004,19.0,
+products (all): same-ICS pairs obs/exp,weighted,2.0048960767751454,0.0578,15.0,
+products (excluding Microsoft Copilot): same-ICS pairs obs/exp,weighted,2.0002750991954783,0.0684,14.0,
+stroke: adopter pairs in same ISDN: obs / exp / p,permutation,33.0,0.167,,29.045809161832366
+"stroke: same product, same-ISDN user pairs: obs / exp / p",permutation,0.90625,0.0004,,0.5565988197639528
+Moran's I: ai_adoption_index (5 nearest),permutation,0.18298009168609183,0.0004,137.0,-0.007352941176470588
+Moran's I: ai_adoption_index (50 km band),permutation,0.05127058145766218,0.1548,126.0,-0.008
+Moran's I: domain_integration (5 nearest),permutation,0.14188338970555614,0.0046,137.0,-0.007352941176470588
+Moran's I: domain_integration (50 km band),permutation,0.01706272230766473,0.3268,126.0,-0.008
+Moran's I: domain_development (5 nearest),permutation,0.10308718813886873,0.0158,137.0,-0.007352941176470588
+Moran's I: domain_development (50 km band),permutation,0.020591277004930974,0.3108,126.0,-0.008
+Moran's I: domain_governance (5 nearest),permutation,0.061711404637841985,0.0814,135.0,-0.007462686567164179
+Moran's I: domain_governance (50 km band),permutation,-0.03253823452904372,0.648,123.0,-0.00819672131147541
+Moran's I: toe_residual (5 nearest),permutation,0.1562214439929341,0.002,136.0,-0.007407407407407408
+Moran's I: toe_residual (50 km band),permutation,0.0853611617525399,0.0734,125.0,-0.008064516129032258
+"Moran's I: ai_adoption_index (5 nearest, UK, all)",permutation,0.18298009168609183,0.0006,137.0,-0.007352941176470588
+"Moran's I: toe_residual (5 nearest, UK, all)",permutation,0.15409192784919087,0.0012,136.0,-0.007407407407407408
+"Moran's I: ai_adoption_index (5 nearest, UK, excluding London)",permutation,0.11794736860680338,0.0126,121.0,-0.008333333333333333
+"Moran's I: toe_residual (5 nearest, UK, excluding London)",permutation,0.09616508642433337,0.033,120.0,-0.008403361344537815
+"Moran's I: ai_adoption_index (5 nearest, England, all)",permutation,0.15864406870074133,0.002,113.0,-0.008928571428571428
+"Moran's I: toe_residual (5 nearest, England, all)",permutation,0.17157453709514983,0.003,113.0,-0.008928571428571428
+"Moran's I: ai_adoption_index (5 nearest, England, excluding London)",permutation,0.07808180304998207,0.0628,97.0,-0.010416666666666666
+"Moran's I: toe_residual (5 nearest, England, excluding London)",permutation,0.11368975663312147,0.023,97.0,-0.010416666666666666
+local Moran's I: ai_adoption_index high-high (p<0.05),permutation,10.0,,137.0,
+local Moran's I: ai_adoption_index high-low (p<0.05),permutation,4.0,,137.0,
+local Moran's I: ai_adoption_index low-high (p<0.05),permutation,8.0,,137.0,
+local Moran's I: ai_adoption_index low-low (p<0.05),permutation,7.0,,137.0,
+local Moran's I: toe_residual high-high (p<0.05),permutation,8.0,,137.0,
+local Moran's I: toe_residual high-low (p<0.05),permutation,7.0,,137.0,
+local Moran's I: toe_residual low-high (p<0.05),permutation,7.0,,137.0,
+local Moran's I: toe_residual low-low (p<0.05),permutation,9.0,,137.0,

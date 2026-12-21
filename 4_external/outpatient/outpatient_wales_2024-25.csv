@@ -1,0 +1,363 @@
+org_code_or_name,specialty_code,specialty_name,count
+Aneurin Bevan,,Adult Mental Illness,18888
+Aneurin Bevan,,All specialties,331417
+Aneurin Bevan,,Allied Health Professional Services,3220
+Aneurin Bevan,,Anaesthetics,6529
+Aneurin Bevan,,Cardiology,16638
+Aneurin Bevan,,Cardiothoracic Surgery,2
+Aneurin Bevan,,Chemical Pathology,1057
+Aneurin Bevan,,Child & Adolescent Psychiatry,8677
+Aneurin Bevan,,Clinical Haematology,10462
+Aneurin Bevan,,Clinical Pharmacology,179
+Aneurin Bevan,,Dementia Assessment Service,5332
+Aneurin Bevan,,Dermatology,21291
+Aneurin Bevan,,"Ear, Nose and Throat",14026
+Aneurin Bevan,,Endocrinology,4250
+Aneurin Bevan,,Forensic Psychiatry,433
+Aneurin Bevan,,Gastroenterology,10955
+Aneurin Bevan,,General Medicine,3560
+Aneurin Bevan,,General Surgery,27441
+Aneurin Bevan,,Geriatric Medicine,4123
+Aneurin Bevan,,Gynaecology,19822
+Aneurin Bevan,,Infectious Diseases,107
+Aneurin Bevan,,Learning Disability,1443
+Aneurin Bevan,,Medical Opthalmology,23
+Aneurin Bevan,,Midwifery,6356
+Aneurin Bevan,,Nephrology,1806
+Aneurin Bevan,,Neurology,7788
+Aneurin Bevan,,Obstetrics,8720
+Aneurin Bevan,,Old Age Psychiatry,3503
+Aneurin Bevan,,Ophthalmology,30126
+Aneurin Bevan,,Optometry,1167
+Aneurin Bevan,,Oral Surgery,6241
+Aneurin Bevan,,Orthodontics,1055
+Aneurin Bevan,,Paediatric Diabetic Medicine,64
+Aneurin Bevan,,Paediatric Epilepsy,612
+Aneurin Bevan,,Paediatric Inherited Metabolic Medicine,24
+Aneurin Bevan,,Paediatric Neurology,75
+Aneurin Bevan,,Paediatrics,7825
+Aneurin Bevan,,Pain Management,1366
+Aneurin Bevan,,Palliative Medicine,6
+Aneurin Bevan,,Radiology,1539
+Aneurin Bevan,,Respiratory Medicine,12407
+Aneurin Bevan,,Respiratory Physiology,383
+Aneurin Bevan,,Restorative Dentistry,118
+Aneurin Bevan,,Rheumatology,6204
+Aneurin Bevan,,Trauma & Orthopaedics,41445
+Aneurin Bevan,,Urology,14129
+Betsi Cadwaladr,,Accident & Emergency,21
+Betsi Cadwaladr,,Adult Mental Illness,26014
+Betsi Cadwaladr,,All specialties,361508
+Betsi Cadwaladr,,Anaesthetics,692
+Betsi Cadwaladr,,Audiology,17
+Betsi Cadwaladr,,Cardiology,20231
+Betsi Cadwaladr,,Cardiothoracic Surgery,1081
+Betsi Cadwaladr,,Chemical Pathology,483
+Betsi Cadwaladr,,Child & Adolescent Psychiatry,9742
+Betsi Cadwaladr,,Clinical Genetics,94
+Betsi Cadwaladr,,Clinical Haematology,5902
+Betsi Cadwaladr,,Clinical Neurophysiology,2754
+Betsi Cadwaladr,,Clinical Oncology,9808
+Betsi Cadwaladr,,Clinical Pharmacology,13
+Betsi Cadwaladr,,Dermatology,17981
+Betsi Cadwaladr,,"Ear, Nose and Throat",16480
+Betsi Cadwaladr,,Endocrinology,6760
+Betsi Cadwaladr,,Forensic Psychiatry,1
+Betsi Cadwaladr,,Gastroenterology,13344
+Betsi Cadwaladr,,General Medicine,7100
+Betsi Cadwaladr,,General Surgery,31155
+Betsi Cadwaladr,,Genito Urinary Medicine,1
+Betsi Cadwaladr,,Geriatric Medicine,4402
+Betsi Cadwaladr,,Gynaecology,20442
+Betsi Cadwaladr,,Learning Disability,170
+Betsi Cadwaladr,,Medical Oncology,881
+Betsi Cadwaladr,,Nephrology,2160
+Betsi Cadwaladr,,Neurology,1639
+Betsi Cadwaladr,,Old Age Psychiatry,8021
+Betsi Cadwaladr,,Ophthalmology,31908
+Betsi Cadwaladr,,Oral Surgery,8050
+Betsi Cadwaladr,,Orthodontics,650
+Betsi Cadwaladr,,Paediatric Dermatology,137
+Betsi Cadwaladr,,Paediatric Gastroenterology,23
+Betsi Cadwaladr,,Paediatric Neurology,1
+Betsi Cadwaladr,,Paediatric Rheumatology Service,2
+Betsi Cadwaladr,,Paediatric Surgery,231
+Betsi Cadwaladr,,Paediatrics,13392
+Betsi Cadwaladr,,Pain Management,3763
+Betsi Cadwaladr,,Palliative Medicine,56
+Betsi Cadwaladr,,Plastic Surgery,1183
+Betsi Cadwaladr,,Psychotherapy,473
+Betsi Cadwaladr,,Radiology,744
+Betsi Cadwaladr,,Rehabilitation,36082
+Betsi Cadwaladr,,Respiratory Medicine,8940
+Betsi Cadwaladr,,Respiratory Physiology,5544
+Betsi Cadwaladr,,Restorative Dentistry,17
+Betsi Cadwaladr,,Rheumatology,13275
+Betsi Cadwaladr,,Trauma & Orthopaedics,15843
+Betsi Cadwaladr,,Urology,13805
+Cardiff & Vale,,Accident & Emergency,6
+Cardiff & Vale,,Adult Mental Illness,54
+Cardiff & Vale,,All specialties,227725
+Cardiff & Vale,,Allied Health Professional Services,5
+Cardiff & Vale,,Anaesthetics,2409
+Cardiff & Vale,,Cardiology,12139
+Cardiff & Vale,,Cardiothoracic Surgery,1148
+Cardiff & Vale,,Clinical Genetics,1
+Cardiff & Vale,,Clinical Haematology,4253
+Cardiff & Vale,,Clinical Immunology And Allergy,1137
+Cardiff & Vale,,Clinical Neurophysiology,82
+Cardiff & Vale,,Clinical Oncology,7
+Cardiff & Vale,,Clinical Pharmacology,384
+Cardiff & Vale,,Dental Medicine Specialties,1525
+Cardiff & Vale,,Dermatology,20457
+Cardiff & Vale,,"Ear, Nose and Throat",16667
+Cardiff & Vale,,Gastroenterology,11316
+Cardiff & Vale,,General Medicine,6185
+Cardiff & Vale,,General Surgery,22430
+Cardiff & Vale,,Geriatric Medicine,2598
+Cardiff & Vale,,Gynaecology,17110
+Cardiff & Vale,,Infectious Diseases,55
+Cardiff & Vale,,Midwifery,5908
+Cardiff & Vale,,Nephrology,1285
+Cardiff & Vale,,Neurology,5638
+Cardiff & Vale,,Neurosurgery,2369
+Cardiff & Vale,,Obstetrics,1853
+Cardiff & Vale,,Ophthalmology,15196
+Cardiff & Vale,,Oral Surgery,13126
+Cardiff & Vale,,Orthodontics,1049
+Cardiff & Vale,,Paediatric Dentistry,1761
+Cardiff & Vale,,Paediatric Neurology,233
+Cardiff & Vale,,Paediatric Surgery,1323
+Cardiff & Vale,,Paediatrics,6668
+Cardiff & Vale,,Palliative Medicine,244
+Cardiff & Vale,,Plastic Surgery,1
+Cardiff & Vale,,Radiology,644
+Cardiff & Vale,,Rehabilitation,4255
+Cardiff & Vale,,Respiratory Medicine,6377
+Cardiff & Vale,,Restorative Dentistry,2259
+Cardiff & Vale,,Rheumatology,2661
+Cardiff & Vale,,Trauma & Orthopaedics,27831
+Cardiff & Vale,,Urology,7076
+Cwm Taf Morgannwg,,Adult Mental Illness,21100
+Cwm Taf Morgannwg,,All specialties,224020
+Cwm Taf Morgannwg,,Anaesthetics,2264
+Cwm Taf Morgannwg,,Audiological Medicine,166
+Cwm Taf Morgannwg,,Cardiology,15194
+Cwm Taf Morgannwg,,Chemical Pathology,193
+Cwm Taf Morgannwg,,Child & Adolescent Psychiatry,3801
+Cwm Taf Morgannwg,,Clinical Haematology,2841
+Cwm Taf Morgannwg,,Clinical Physiology,14
+Cwm Taf Morgannwg,,Clinical Psychology,97
+Cwm Taf Morgannwg,,Dermatology,12431
+Cwm Taf Morgannwg,,"Ear, Nose and Throat",15877
+Cwm Taf Morgannwg,,Endocrinology,410
+Cwm Taf Morgannwg,,Forensic Psychiatry,1
+Cwm Taf Morgannwg,,Gastroenterology,4310
+Cwm Taf Morgannwg,,General Medicine,12624
+Cwm Taf Morgannwg,,General Surgery,17444
+Cwm Taf Morgannwg,,Geriatric Medicine,1078
+Cwm Taf Morgannwg,,Gynaecology,19350
+Cwm Taf Morgannwg,,Learning Disability,19
+Cwm Taf Morgannwg,,Midwifery,314
+Cwm Taf Morgannwg,,Nephrology,726
+Cwm Taf Morgannwg,,Neurology,2291
+Cwm Taf Morgannwg,,Neurosurgery,1
+Cwm Taf Morgannwg,,Obstetrics,3497
+Cwm Taf Morgannwg,,Old Age Psychiatry,4187
+Cwm Taf Morgannwg,,Ophthalmology,13384
+Cwm Taf Morgannwg,,Oral Surgery,7248
+Cwm Taf Morgannwg,,Orthodontics,511
+Cwm Taf Morgannwg,,Orthoptics,3
+Cwm Taf Morgannwg,,Paediatrics,13022
+Cwm Taf Morgannwg,,Palliative Medicine,238
+Cwm Taf Morgannwg,,Plastic Surgery,2
+Cwm Taf Morgannwg,,Psychotherapy,190
+Cwm Taf Morgannwg,,Radiology,1134
+Cwm Taf Morgannwg,,Rehabilitation,1028
+Cwm Taf Morgannwg,,Respiratory Medicine,6526
+Cwm Taf Morgannwg,,Restorative Dentistry,236
+Cwm Taf Morgannwg,,Rheumatology,7172
+Cwm Taf Morgannwg,,Trauma & Orthopaedics,21121
+Cwm Taf Morgannwg,,Urology,11975
+Hywel Dda,,Accident & Emergency,7
+Hywel Dda,,Adult Mental Illness,1649
+Hywel Dda,,All specialties,180055
+Hywel Dda,,Allied Health Professional Services,1658
+Hywel Dda,,Anaesthetics,189
+Hywel Dda,,Audiological Medicine,50
+Hywel Dda,,Cardiology,9999
+Hywel Dda,,Chemical Pathology,422
+Hywel Dda,,Child & Adolescent Psychiatry,215
+Hywel Dda,,Clinical Haematology,3152
+Hywel Dda,,Clinical Neurophysiology,204
+Hywel Dda,,Clinical Oncology,570
+Hywel Dda,,Dermatology,12582
+Hywel Dda,,"Ear, Nose and Throat",9654
+Hywel Dda,,Endocrinology,1936
+Hywel Dda,,Gastroenterology,10422
+Hywel Dda,,General Medicine,6162
+Hywel Dda,,General Surgery,28338
+Hywel Dda,,Geriatric Medicine,1823
+Hywel Dda,,Gynaecology,12460
+Hywel Dda,,Learning Disability,57
+Hywel Dda,,Medical Oncology,798
+Hywel Dda,,Midwifery,2783
+Hywel Dda,,Nephrology,945
+Hywel Dda,,Neurology,3272
+Hywel Dda,,Obstetrics,3154
+Hywel Dda,,Old Age Psychiatry,498
+Hywel Dda,,Ophthalmology,17280
+Hywel Dda,,Oral Surgery,5
+Hywel Dda,,Paediatric Neurology,138
+Hywel Dda,,Paediatric Plastic Surgery,4
+Hywel Dda,,Paediatrics,7182
+Hywel Dda,,Pain Management,1608
+Hywel Dda,,Palliative Medicine,9
+Hywel Dda,,Radiology,305
+Hywel Dda,,Rehabilitation,4
+Hywel Dda,,Respiratory Medicine,5593
+Hywel Dda,,Rheumatology,2868
+Hywel Dda,,Trauma & Orthopaedics,23222
+Hywel Dda,,Urology,8838
+Powys,,Adult Mental Illness,727
+Powys,,All specialties,24008
+Powys,,Cardiology,2326
+Powys,,Child & Adolescent Psychiatry,920
+Powys,,Clinical Haematology,270
+Powys,,Dermatology,390
+Powys,,"Ear, Nose and Throat",1857
+Powys,,Endocrinology,34
+Powys,,General Medicine,123
+Powys,,General Surgery,1527
+Powys,,Geriatric Medicine,190
+Powys,,Gynaecology,1475
+Powys,,Learning Disability,47
+Powys,,Midwifery,1240
+Powys,,Nephrology,76
+Powys,,Neurology,1
+Powys,,Old Age Psychiatry,1003
+Powys,,Ophthalmology,3640
+Powys,,Oral Surgery,771
+Powys,,Orthodontics,46
+Powys,,Paediatrics,1289
+Powys,,Pain Management,1314
+Powys,,Palliative Medicine,230
+Powys,,Podiatric Surgery,106
+Powys,,Rheumatology,467
+Powys,,Trauma & Orthopaedics,1812
+Powys,,Urology,2127
+Swansea Bay,,Adult Mental Illness,5761
+Swansea Bay,,All specialties,233438
+Swansea Bay,,Anaesthetics,6061
+Swansea Bay,,Cardiology,10917
+Swansea Bay,,Cardiothoracic Surgery,1330
+Swansea Bay,,Chemical Pathology,373
+Swansea Bay,,Child & Adolescent Psychiatry,4548
+Swansea Bay,,Clinical Genetics,94
+Swansea Bay,,Clinical Haematology,2802
+Swansea Bay,,Clinical Oncology,2692
+Swansea Bay,,Clinical Psychology,45
+Swansea Bay,,Dental Medicine Specialties,124
+Swansea Bay,,Dermatology,14236
+Swansea Bay,,"Ear, Nose and Throat",10000
+Swansea Bay,,Endocrinology,4339
+Swansea Bay,,Forensic Psychiatry,1
+Swansea Bay,,Gastroenterology,12051
+Swansea Bay,,General Medicine,4450
+Swansea Bay,,General Surgery,20814
+Swansea Bay,,Genito Urinary Medicine,2
+Swansea Bay,,Geriatric Medicine,2575
+Swansea Bay,,Gynaecology,14424
+Swansea Bay,,Learning Disability,280
+Swansea Bay,,Medical Oncology,1342
+Swansea Bay,,Nephrology,2816
+Swansea Bay,,Neurology,7007
+Swansea Bay,,Neurosurgery,3
+Swansea Bay,,Obstetrics,339
+Swansea Bay,,Old Age Psychiatry,2823
+Swansea Bay,,Ophthalmology,12802
+Swansea Bay,,Oral Surgery,7728
+Swansea Bay,,Orthodontics,1357
+Swansea Bay,,Paediatric Neurology,383
+Swansea Bay,,Paediatrics,6566
+Swansea Bay,,Pain Management,3330
+Swansea Bay,,Palliative Medicine,640
+Swansea Bay,,Plastic Surgery,12063
+Swansea Bay,,Psychotherapy,5421
+Swansea Bay,,Radiology,1502
+Swansea Bay,,Rehabilitation,380
+Swansea Bay,,Respiratory Medicine,6451
+Swansea Bay,,Restorative Dentistry,1062
+Swansea Bay,,Rheumatology,3776
+Swansea Bay,,Trauma & Orthopaedics,29720
+Swansea Bay,,Urology,8008
+Wales,,Accident & Emergency,34
+Wales,,Adult Mental Illness,74193
+Wales,,All specialties,1582171
+Wales,,Allied Health Professional Services,4883
+Wales,,Anaesthetics,18144
+Wales,,Audiological Medicine,216
+Wales,,Audiology,17
+Wales,,Cardiology,87444
+Wales,,Cardiothoracic Surgery,3561
+Wales,,Chemical Pathology,2528
+Wales,,Child & Adolescent Psychiatry,27903
+Wales,,Clinical Genetics,189
+Wales,,Clinical Haematology,29682
+Wales,,Clinical Immunology And Allergy,1137
+Wales,,Clinical Neurophysiology,3040
+Wales,,Clinical Oncology,13077
+Wales,,Clinical Pharmacology,576
+Wales,,Clinical Physiology,14
+Wales,,Clinical Psychology,142
+Wales,,Dementia Assessment Service,5332
+Wales,,Dental Medicine Specialties,1649
+Wales,,Dermatology,99368
+Wales,,"Ear, Nose and Throat",84561
+Wales,,Endocrinology,17729
+Wales,,Forensic Psychiatry,436
+Wales,,Gastroenterology,62398
+Wales,,General Medicine,40204
+Wales,,General Surgery,149149
+Wales,,Genito Urinary Medicine,3
+Wales,,Geriatric Medicine,16789
+Wales,,Gynaecology,105083
+Wales,,Infectious Diseases,162
+Wales,,Learning Disability,2016
+Wales,,Medical Oncology,3021
+Wales,,Medical Opthalmology,23
+Wales,,Midwifery,16601
+Wales,,Nephrology,9814
+Wales,,Neurology,27636
+Wales,,Neurosurgery,2373
+Wales,,Obstetrics,17563
+Wales,,Old Age Psychiatry,20035
+Wales,,Ophthalmology,124336
+Wales,,Optometry,1167
+Wales,,Oral Surgery,43169
+Wales,,Orthodontics,4668
+Wales,,Orthoptics,3
+Wales,,Paediatric Dentistry,1761
+Wales,,Paediatric Dermatology,137
+Wales,,Paediatric Diabetic Medicine,64
+Wales,,Paediatric Epilepsy,612
+Wales,,Paediatric Gastroenterology,23
+Wales,,Paediatric Inherited Metabolic Medicine,24
+Wales,,Paediatric Neurology,830
+Wales,,Paediatric Plastic Surgery,4
+Wales,,Paediatric Rheumatology Service,2
+Wales,,Paediatric Surgery,1554
+Wales,,Paediatrics,55944
+Wales,,Pain Management,11381
+Wales,,Palliative Medicine,1423
+Wales,,Plastic Surgery,13249
+Wales,,Podiatric Surgery,106
+Wales,,Psychotherapy,6084
+Wales,,Radiology,5868
+Wales,,Rehabilitation,41749
+Wales,,Respiratory Medicine,46294
+Wales,,Respiratory Physiology,5927
+Wales,,Restorative Dentistry,3692
+Wales,,Rheumatology,36423
+Wales,,Trauma & Orthopaedics,160994
+Wales,,Urology,65958

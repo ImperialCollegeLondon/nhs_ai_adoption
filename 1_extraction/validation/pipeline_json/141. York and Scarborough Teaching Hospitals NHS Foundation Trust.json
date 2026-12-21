@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 0,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": 1,
+  "q1_2_how_many_ai_systems_deployed_extra": "NHS tenant version of MS Co-Pilot",
+  "q1_3_ai_system_info": [
+    {
+      "model_name": "MS Co-Pilot (NHS tenant version)",
+      "model_purpose": null,
+      "usage_type": "Operational",
+      "status": "deployed",
+      "departments": "Various throughout the Trust",
+      "deployment_date": "April 2025",
+      "creator_organization": "Microsoft",
+      "architecture": "LLM",
+      "coding_language_and_packages": "Built into 365",
+      "input_nature": "Various - we are piloting to 500 users",
+      "output_nature": "Various use cases",
+      "validation_method": "Currently in pilot phase",
+      "monitoring_measures": "None",
+      "cost_information": "Free at present as part of NHS Tenant",
+      "budget_source": "Digital",
+      "regulation_and_certification": null
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": false,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "No",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "No - still in pilot phase",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": false,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "No",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "The Trust has an AI ethics committee that reports to the Digital senior leadership team",
+  "q5_2_governance_policy_for_use_of_ai": true,
+  "q5_2_governance_policy_for_use_of_ai_extra": null,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": false,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": null,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": false,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": null
+}

@@ -1,0 +1,162 @@
+org_name,ods_code,nation,method,catchment_deprivation,hq_deprivation,ohid_imd2025,catchment_population,n_areas,coverage
+Airedale NHS Foundation Trust,RCF,England,"OHID trust catchment (MSOA21, 2024)",20.74678356429959,34.88322839474152,22.2,177911.0,133.0,1.0
+Alder Hey Children's NHS Foundation Trust,RBS,England,"OHID trust catchment (MSOA21, 2024)",34.8890845735039,42.536504286787064,32.5,193512.0,634.0,1.0
+Ashford and St Peter's Hospitals NHS Foundation Trust,RTK,England,"OHID trust catchment (MSOA21, 2024)",12.168969313238705,11.951561996779388,12.8,322386.0,378.0,1.0
+"Barking, Havering and Redbridge University Hospitals NHS Trust",RF4,England,"OHID trust catchment (MSOA21, 2024)",21.65904666729979,17.063034509462458,22.0,603287.0,504.0,0.9995095952006601
+Barnsley Hospital NHS Foundation Trust,RFF,England,"OHID trust catchment (MSOA21, 2024)",28.283646640253938,30.00411464519213,28.6,218237.0,206.0,1.0
+Barts Health NHS Trust,R1H,England,"OHID trust catchment (MSOA21, 2024)",25.85936349763356,27.52155655976227,26.8,1019252.0,1502.0,0.9932022903292446
+Bedfordshire Hospitals NHS Foundation Trust,RC9,England,"OHID trust catchment (MSOA21, 2024)",17.963095200316495,26.092169648724255,20.1,622561.0,400.0,1.0
+Birmingham Women's and Children's NHS Foundation Trust,RQ3,England,"OHID trust catchment (MSOA21, 2024)",31.995770981778147,38.10821623448962,32.7,305239.0,751.0,1.0
+Blackpool Teaching Hospitals NHS Foundation Trust,RXL,England,"OHID trust catchment (MSOA21, 2024)",30.2714532492021,45.48705725513819,29.9,291179.0,254.0,1.0
+Bolton NHS Foundation Trust,RMC,England,"OHID trust catchment (MSOA21, 2024)",30.45728293500679,31.13011120848548,31.1,306923.0,278.0,1.0
+Bradford Teaching Hospitals NHS Foundation Trust,RAE,England,"OHID trust catchment (MSOA21, 2024)",36.08937200125887,34.88322839474152,39.0,398841.0,278.0,1.0
+Buckinghamshire Healthcare NHS Trust,RXQ,England,"OHID trust catchment (MSOA21, 2024)",10.254170659458188,10.17756612184796,12.3,411542.0,339.0,1.0
+Calderdale and Huddersfield NHS Foundation Trust,RWY,England,"OHID trust catchment (MSOA21, 2024)",24.773597960698638,25.358402535773,25.9,383749.0,218.0,1.0
+Cambridge University Hospitals NHS Foundation Trust,RGT,England,"OHID trust catchment (MSOA21, 2024)",12.809429475390665,14.69245271558839,12.6,581800.0,756.0,0.9996838401055699
+Chelsea and Westminster Hospital NHS Foundation Trust,RQM,England,"OHID trust catchment (MSOA21, 2024)",19.36648850816105,21.22988761857182,20.5,574981.0,1042.0,0.9998956596138362
+Chesterfield Royal Hospital NHS Foundation Trust,RFS,England,"OHID trust catchment (MSOA21, 2024)",20.326612031335397,24.96043261201144,21.7,243122.0,191.0,1.0
+Countess of Chester Hospital NHS Foundation Trust,RJR,England,"OHID trust catchment (MSOA21, 2024)",18.747884798943407,18.115142197970684,18.0,193724.0,175.0,1.0
+County Durham and Darlington NHS Foundation Trust,RXP,England,"OHID trust catchment (MSOA21, 2024)",24.984061152149717,25.71620211042761,27.2,432423.0,290.0,1.0
+Croydon Health Services NHS Trust,RJ6,England,"OHID trust catchment (MSOA21, 2024)",22.045990600288636,22.6756722582814,22.4,252582.0,294.0,1.0
+Dartford and Gravesham NHS Trust,RN7,England,"OHID trust catchment (MSOA21, 2024)",18.999007667951116,19.46682796653819,19.5,297235.0,324.0,1.0
+Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,RP5,England,"OHID trust catchment (MSOA21, 2024)",27.245554628648453,30.49772315880599,28.1,381533.0,264.0,1.0
+Dorset County Hospital NHS Foundation Trust,RBD,England,"OHID trust catchment (MSOA21, 2024)",18.13293771488135,15.779218880446384,18.7,196626.0,144.0,1.0
+East and North Hertfordshire NHS Trust,RWH,England,"OHID trust catchment (MSOA21, 2024)",13.490685678863569,19.857026501223743,14.0,423166.0,426.0,1.0
+East Cheshire NHS Trust,RJN,England,"OHID trust catchment (MSOA21, 2024)",12.836594855972946,14.55519282211208,12.9,117984.0,121.0,1.0
+East Kent Hospitals University NHS Foundation Trust,RVV,England,"OHID trust catchment (MSOA21, 2024)",22.069552800623715,16.837653010387317,23.9,613321.0,254.0,1.0
+East Lancashire Hospitals NHS Trust,RXR,England,"OHID trust catchment (MSOA21, 2024)",31.47740454822607,36.19481978142368,33.2,450431.0,302.0,1.0
+East Suffolk and North Essex NHS Foundation Trust,RDE,England,"OHID trust catchment (MSOA21, 2024)",19.595042414095097,16.686054168849445,20.7,675022.0,328.0,0.9879965984751684
+East Sussex Healthcare NHS Trust,RXC,England,"OHID trust catchment (MSOA21, 2024)",21.7299576078035,34.57192434789178,23.9,334510.0,182.0,1.0
+Epsom and St Helier University Hospitals NHS Trust,RVR,England,"OHID trust catchment (MSOA21, 2024)",12.505683115948464,14.079589859897553,12.2,347322.0,417.0,1.0
+Frimley Health NHS Foundation Trust,RDU,England,"OHID trust catchment (MSOA21, 2024)",11.998112420819908,8.153045697329377,12.1,645956.0,440.0,1.0
+Gateshead Health NHS Foundation Trust,RR7,England,"OHID trust catchment (MSOA21, 2024)",26.827026141800072,28.340326975328495,27.8,162720.0,273.0,1.0
+George Eliot Hospital NHS Trust,RLT,England,"OHID trust catchment (MSOA21, 2024)",20.32782587241542,23.631202528429434,21.6,168424.0,186.0,1.0
+Gloucestershire Hospitals NHS Foundation Trust,RTE,England,"OHID trust catchment (MSOA21, 2024)",14.956538666274117,14.232300594982204,15.4,582928.0,267.0,1.0
+Great Ormond Street Hospital for Children NHS Foundation Trust,RP4,England,"OHID trust catchment (MSOA21, 2024)",19.760571378597685,20.026171159393993,22.0,154010.0,1447.0,0.9979329873192984
+Great Western Hospitals NHS Foundation Trust,RN3,England,"OHID trust catchment (MSOA21, 2024)",15.354299809544342,18.6123039969756,15.4,358953.0,150.0,1.0
+Guy's and St Thomas' NHS Foundation Trust,RJ1,England,"OHID trust catchment (MSOA21, 2024)",21.73450856694861,25.384398857174407,20.7,883733.0,2507.0,0.99881439721875
+Hampshire Hospitals NHS Foundation Trust,RN5,England,"OHID trust catchment (MSOA21, 2024)",11.56014733400176,12.87538424074934,11.9,461538.0,350.0,1.0
+Harrogate and District NHS Foundation Trust,RCD,England,"OHID trust catchment (MSOA21, 2024)",11.606155868054579,14.763832747623994,11.4,180978.0,232.0,1.0
+Homerton University Hospital NHS Foundation Trust,RQX,England,"OHID trust catchment (MSOA21, 2024)",30.188074309620347,32.56071419678429,29.9,283863.0,495.0,0.982214717494282
+Hull University Teaching Hospitals NHS Trust,RWA,England,"OHID trust catchment (MSOA21, 2024)",27.017447665103496,40.63107646144015,25.7,547895.0,254.0,1.0
+Imperial College Healthcare NHS Trust,RYJ,England,"OHID trust catchment (MSOA21, 2024)",21.8830931068145,19.99017473413517,23.2,670641.0,1715.0,0.9993651900629893
+Isle of Wight NHS Trust,R1F,England,"OHID trust catchment (MSOA21, 2024)",22.685377687252874,23.34852979805461,24.6,113727.0,18.0,1.0
+James Paget University Hospitals NHS Foundation Trust,RGP,England,"OHID trust catchment (MSOA21, 2024)",27.26712384396569,33.29233555810582,28.4,200508.0,117.0,1.0
+Kettering General Hospital NHS Foundation Trust,RNQ,England,"OHID trust catchment (MSOA21, 2024)",19.1270703244169,19.61968704412052,18.2,294880.0,158.0,1.0
+King's College Hospital NHS Foundation Trust,RJZ,England,"OHID trust catchment (MSOA21, 2024)",20.113619105728418,25.384398857174407,18.9,704033.0,1412.0,0.9996975488678672
+Kingston Hospital NHS Foundation Trust,RAX,England,"OHID trust catchment (MSOA21, 2024)",10.880490775626752,11.4780304495034,10.8,329845.0,349.0,1.0
+Lancashire Teaching Hospitals NHS Foundation Trust,RXN,England,"OHID trust catchment (MSOA21, 2024)",21.598585404292727,29.614644727005977,21.7,462544.0,344.0,1.0
+Leeds Teaching Hospitals NHS Trust,RR8,England,"OHID trust catchment (MSOA21, 2024)",27.818195914446605,27.68480163502236,25.2,886594.0,738.0,1.0
+Lewisham and Greenwich NHS Trust,RJ2,England,"OHID trust catchment (MSOA21, 2024)",23.213842604936794,26.74339636805933,22.3,498482.0,462.0,0.9997813839399428
+Liverpool Heart and Chest Hospital NHS Foundation Trust,RBQ,England,"OHID trust catchment (MSOA21, 2024)",28.76920439899647,42.536504286787064,25.9,48547.0,305.0,1.0
+Liverpool University Hospitals NHS Foundation Trust,REM,England,"OHID trust catchment (MSOA21, 2024)",37.53386232665743,42.536504286787064,32.8,493156.0,512.0,1.0
+Liverpool Women's NHS Foundation Trust,REP,England,"OHID trust catchment (MSOA21, 2024)",40.71679576614324,42.536504286787064,35.7,98003.0,301.0,1.0
+London North West University Healthcare NHS Trust,R1K,England,"OHID trust catchment (MSOA21, 2024)",19.90919074779405,25.649944149121666,23.4,613710.0,914.0,1.0
+Maidstone and Tunbridge Wells NHS Trust,RWF,England,"OHID trust catchment (MSOA21, 2024)",14.188411434769662,16.693501932187214,15.6,515572.0,390.0,1.0
+Manchester University NHS Foundation Trust,R0A,England,"OHID trust catchment (MSOA21, 2024)",30.742049101495613,39.82080742975592,29.2,1201881.0,942.0,1.0
+Medway NHS Foundation Trust,RPA,England,"OHID trust catchment (MSOA21, 2024)",24.523052290105298,24.06391908269791,25.0,309126.0,238.0,1.0
+Mersey and West Lancashire Teaching Hospitals NHS Trust,RBN,England,"OHID trust catchment (MSOA21, 2024)",29.122635163384498,43.16548272593496,26.7,569196.0,457.0,1.0
+Mid and South Essex NHS Foundation Trust,RAJ,England,"OHID trust catchment (MSOA21, 2024)",17.34687587294591,22.64538234539249,18.3,1058349.0,528.0,0.999533453023725
+Mid Cheshire Hospitals NHS Foundation Trust,RBT,England,"OHID trust catchment (MSOA21, 2024)",17.117383541029334,14.55519282211208,17.7,255132.0,172.0,1.0
+Mid Yorkshire Hospitals NHS Trust,RXF,England,"OHID trust catchment (MSOA21, 2024)",26.724564794666133,27.369309972093987,27.4,515115.0,385.0,1.0
+Milton Keynes University Hospital NHS Foundation Trust,RD8,England,"OHID trust catchment (MSOA21, 2024)",16.31891570755401,17.966091662120487,17.3,287569.0,195.0,1.0
+Moorfields Eye Hospital NHS Foundation Trust,RP6,England,"OHID trust catchment (MSOA21, 2024)",21.22285800686449,27.448605092651785,22.3,155219.0,1469.0,0.9979169747272458
+Norfolk and Norwich University Hospitals NHS Foundation Trust,RM1,England,"OHID trust catchment (MSOA21, 2024)",18.962560393045504,13.136998417092562,18.9,602784.0,245.0,1.0
+North Bristol NHS Trust,RVJ,England,"OHID trust catchment (MSOA21, 2024)",17.016934537166385,26.38432331125628,15.9,494307.0,544.0,1.0
+North Cumbria Integrated Care NHS Foundation Trust,RNN,England,"OHID trust catchment (MSOA21, 2024)",21.591508320362074,22.981325960775173,22.9,255521.0,54.0,1.0
+North Tees and Hartlepool NHS Foundation Trust,RVW,England,"OHID trust catchment (MSOA21, 2024)",29.26736834915045,34.960676467762084,31.2,266541.0,174.0,1.0
+North West Anglia NHS Foundation Trust,RGN,England,"OHID trust catchment (MSOA21, 2024)",18.603308924067242,27.88069812468172,19.1,512563.0,220.0,1.0
+Northampton General Hospital NHS Trust,RNS,England,"OHID trust catchment (MSOA21, 2024)",18.80362051681609,17.60152903098383,17.7,368791.0,178.0,1.0
+Northern Care Alliance NHS Foundation Trust,RM3,England,"OHID trust catchment (MSOA21, 2024)",31.66350848468806,34.33304038495716,31.9,761490.0,683.0,1.0
+Northern Lincolnshire and Goole NHS Foundation Trust,RJL,England,"OHID trust catchment (MSOA21, 2024)",25.089985167517213,31.342407130725793,26.4,360516.0,226.0,1.0
+Northumbria Healthcare NHS Foundation Trust,RTF,England,"OHID trust catchment (MSOA21, 2024)",22.316810129781366,22.17242512012236,22.1,373891.0,270.0,1.0
+Nottingham University Hospitals NHS Trust,RX1,England,"OHID trust catchment (MSOA21, 2024)",22.182465612996875,34.85831456293181,22.3,874741.0,587.0,1.0
+Oxford University Hospitals NHS Foundation Trust,RTH,England,"OHID trust catchment (MSOA21, 2024)",12.083268944999146,16.43546613143378,11.9,862644.0,800.0,1.0
+Portsmouth Hospitals University NHS Trust,RHU,England,"OHID trust catchment (MSOA21, 2024)",19.32622129244485,27.274293878690585,19.6,566298.0,346.0,1.0
+Queen Victoria Hospital NHS Foundation Trust,RPC,England,"OHID trust catchment (MSOA21, 2024)",15.977971315951232,7.735725079789699,16.5,152767.0,574.0,1.0
+Royal Berkshire NHS Foundation Trust,RHW,England,"OHID trust catchment (MSOA21, 2024)",11.83357715043187,19.74339741624428,11.7,471554.0,258.0,1.0
+Royal Cornwall Hospitals NHS Trust,REF,England,"OHID trust catchment (MSOA21, 2024)",22.775195707241952,23.063352023779007,22.2,419263.0,121.0,1.0
+Royal Devon University Healthcare NHS Foundation Trust,RH8,England,"OHID trust catchment (MSOA21, 2024)",17.105452381236695,16.232291100034242,18.5,587125.0,335.0,0.9905437551667707
+Royal Free London NHS Foundation Trust,RAL,England,"OHID trust catchment (MSOA21, 2024)",21.19479774677762,20.026171159393993,24.2,864573.0,1138.0,0.9997999412544262
+Royal National Orthopaedic Hospital NHS Trust,RAN,England,"OHID trust catchment (MSOA21, 2024)",17.47618292774487,15.122929423475076,18.7,66666.0,1211.0,0.9984424142579003
+Royal Papworth Hospital NHS Foundation Trust,RGM,England,"OHID trust catchment (MSOA21, 2024)",15.947412526695656,14.69245271558839,16.5,103340.0,591.0,0.9997871558212883
+Royal Surrey County Hospital NHS Foundation Trust,RA2,England,"OHID trust catchment (MSOA21, 2024)",9.664585557110739,9.447317615001545,10.0,331707.0,515.0,1.0
+Royal United Hospitals Bath NHS Foundation Trust,RD1,England,"OHID trust catchment (MSOA21, 2024)",13.23784204127388,11.738251197731811,13.6,403442.0,274.0,1.0
+Salisbury NHS Foundation Trust,RNZ,England,"OHID trust catchment (MSOA21, 2024)",14.068028241685818,13.427684331152104,14.4,225312.0,360.0,1.0
+Sandwell and West Birmingham Hospitals NHS Trust,RXK,England,"OHID trust catchment (MSOA21, 2024)",36.99197510944072,35.10112444207642,37.1,398837.0,516.0,1.0
+Sheffield Children's NHS Foundation Trust,RCU,England,"OHID trust catchment (MSOA21, 2024)",27.55670757566884,27.292290067760614,29.6,138459.0,398.0,1.0
+Sheffield Teaching Hospitals NHS Foundation Trust,RHQ,England,"OHID trust catchment (MSOA21, 2024)",26.131970839787698,27.292290067760614,26.7,640596.0,743.0,1.0
+Sherwood Forest Hospitals NHS Foundation Trust,RK5,England,"OHID trust catchment (MSOA21, 2024)",23.712063278644802,26.403706343126068,23.9,331528.0,255.0,1.0
+The Shrewsbury and Telford Hospital NHS Trust,RXW,England,"OHID trust catchment (MSOA21, 2024)",19.514426626336355,17.105013294711824,20.3,393080.0,133.0,1.0
+Somerset NHS Foundation Trust,RH5,England,"OHID trust catchment (MSOA21, 2024)",18.555936038280137,18.579305857975008,19.4,460033.0,264.0,0.9999108839012855
+South Tees Hospitals NHS Foundation Trust,RTR,England,"OHID trust catchment (MSOA21, 2024)",27.397922204414467,40.38096358348702,29.1,474923.0,368.0,1.0
+South Tyneside and Sunderland NHS Foundation Trust,R0B,England,"OHID trust catchment (MSOA21, 2024)",30.143520833923684,30.691123656397973,32.1,423846.0,352.0,1.0
+South Warwickshire NHS Foundation Trust,RJC,England,"OHID trust catchment (MSOA21, 2024)",12.133397223673299,11.990352020479571,12.1,275785.0,258.0,1.0
+St George's University Hospitals NHS Foundation Trust,RJ7,England,"OHID trust catchment (MSOA21, 2024)",16.01219051386682,16.63510112625388,15.5,519792.0,945.0,0.9999095873914808
+Stockport NHS Foundation Trust,RWJ,England,"OHID trust catchment (MSOA21, 2024)",20.667635023894857,21.09180270121974,19.2,290128.0,300.0,1.0
+Surrey and Sussex Healthcare NHS Trust,RTP,England,"OHID trust catchment (MSOA21, 2024)",12.88126023845153,11.25663898674268,13.4,364211.0,267.0,1.0
+Tameside and Glossop Integrated Care NHS Foundation Trust,RMP,England,"OHID trust catchment (MSOA21, 2024)",30.30741403340381,31.66438354827743,29.6,186017.0,190.0,1.0
+The Christie NHS Foundation Trust,RBV,England,"OHID trust catchment (MSOA21, 2024)",23.46893706368999,39.82080742975592,23.2,49174.0,520.0,1.0
+The Clatterbridge Cancer Centre NHS Foundation Trust,REN,England,"OHID trust catchment (MSOA21, 2024)",30.491429382522355,29.793185169639305,27.4,12751.0,272.0,1.0
+The Dudley Group NHS Foundation Trust,RNA,England,"OHID trust catchment (MSOA21, 2024)",24.885552388334958,24.400061779375367,24.6,356412.0,353.0,1.0
+The Hillingdon Hospitals NHS Foundation Trust,RAS,England,"OHID trust catchment (MSOA21, 2024)",19.290008428716245,18.397991224296938,21.9,230923.0,289.0,1.0
+The Newcastle Upon Tyne Hospitals NHS Foundation Trust,RTD,England,"OHID trust catchment (MSOA21, 2024)",26.36939196401451,29.949040297866716,26.3,694829.0,421.0,1.0
+The Princess Alexandra Hospital NHS Trust,RQW,England,"OHID trust catchment (MSOA21, 2024)",15.1495853516721,21.329900949843225,15.6,229725.0,178.0,1.0
+The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust,RCX,England,"OHID trust catchment (MSOA21, 2024)",24.41880255514839,23.883172476433945,25.1,204041.0,144.0,1.0
+The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,RL1,England,"OHID trust catchment (MSOA21, 2024)",17.198279958094613,17.105013294711824,17.9,51587.0,238.0,1.0
+The Rotherham NHS Foundation Trust,RFR,England,"OHID trust catchment (MSOA21, 2024)",29.72892228926951,29.7412722569901,31.0,213635.0,202.0,1.0
+The Royal Marsden NHS Foundation Trust,RPY,England,"OHID trust catchment (MSOA21, 2024)",13.595307413332517,21.22988761857182,13.7,60068.0,723.0,1.0
+The Royal Orthopaedic Hospital NHS Foundation Trust,RRJ,England,"OHID trust catchment (MSOA21, 2024)",26.60935202570352,38.10821623448962,26.1,67616.0,555.0,1.0
+The Royal Wolverhampton NHS Trust,RL4,England,"OHID trust catchment (MSOA21, 2024)",26.398703806942855,32.53454664580778,27.0,471141.0,458.0,1.0
+The Walton Centre NHS Foundation Trust,RET,England,"OHID trust catchment (MSOA21, 2024)",30.412638999600574,42.536504286787064,27.8,35716.0,312.0,1.0
+Torbay and South Devon Health Care NHS Foundation Trust,RA9,England,"OHID trust catchment (MSOA21, 2024)",21.52101735378313,28.21644415986614,22.1,239766.0,141.0,0.999720638944599
+United Lincolnshire Hospitals NHS Trust,RWD,England,"OHID trust catchment (MSOA21, 2024)",20.845083861461895,26.78136226950926,23.3,489901.0,217.0,1.0
+University College London Hospitals NHS Foundation Trust,RRV,England,"OHID trust catchment (MSOA21, 2024)",21.71498711539637,20.026171159393993,23.2,593718.0,2336.0,0.9982799235297382
+University Hospital Southampton NHS Foundation Trust,RHM,England,"OHID trust catchment (MSOA21, 2024)",17.83262294803295,26.88257812054491,17.8,653121.0,571.0,1.0
+University Hospitals Birmingham NHS Foundation Trust,RRK,England,"OHID trust catchment (MSOA21, 2024)",30.87794057180069,38.10821623448962,30.9,1120250.0,903.0,1.0
+University Hospitals Bristol and Weston NHS Foundation Trust,RA7,England,"OHID trust catchment (MSOA21, 2024)",20.427881104437184,26.38432331125628,19.1,653474.0,630.0,0.999853114433037
+University Hospitals Coventry and Warwickshire NHS Trust,RKB,England,"OHID trust catchment (MSOA21, 2024)",21.28698703952703,26.03264564318033,22.5,548537.0,502.0,1.0
+University Hospitals Dorset NHS Foundation Trust,R0D,England,"OHID trust catchment (MSOA21, 2024)",15.581325659393142,18.24514880947864,16.1,503085.0,170.0,1.0
+University Hospitals of Derby and Burton NHS Foundation Trust,RTG,England,"OHID trust catchment (MSOA21, 2024)",19.269988363174527,26.78383416374533,20.3,790874.0,566.0,1.0
+University Hospitals of Leicester NHS Trust,RWE,England,"OHID trust catchment (MSOA21, 2024)",19.424590313110468,30.85077790324766,21.1,962860.0,635.0,1.0
+University Hospitals of Morecambe Bay NHS Foundation Trust,RTX,England,"OHID trust catchment (MSOA21, 2024)",20.909397421616543,18.89198790984516,20.0,292302.0,188.0,1.0
+University Hospitals of North Midlands NHS Trust,RJE,England,"OHID trust catchment (MSOA21, 2024)",22.97058374580313,34.85016334275963,22.9,657503.0,398.0,1.0
+University Hospitals Plymouth NHS Trust,RK9,England,"OHID trust catchment (MSOA21, 2024)",22.73812095862035,26.74908324303701,21.9,479713.0,249.0,0.9997540800823623
+University Hospitals Sussex NHS Foundation Trust,RYR,England,"OHID trust catchment (MSOA21, 2024)",16.380849521345574,17.31081442525097,16.7,941698.0,404.0,1.0
+Walsall Healthcare NHS Trust,RBK,England,"OHID trust catchment (MSOA21, 2024)",31.10779826556439,32.17597533610296,31.5,260255.0,322.0,1.0
+Warrington and Halton Teaching Hospitals NHS Foundation Trust,RWW,England,"OHID trust catchment (MSOA21, 2024)",22.474185938968336,19.102023684135343,21.2,211343.0,185.0,1.0
+West Hertfordshire Hospitals NHS Trust,RWG,England,"OHID trust catchment (MSOA21, 2024)",12.339243824682683,15.49077357963076,13.0,383429.0,356.0,1.0
+West Suffolk NHS Foundation Trust,RGR,England,"OHID trust catchment (MSOA21, 2024)",15.806427183959212,16.21440034628166,16.9,249205.0,166.0,1.0
+Whittington Health NHS Trust,RKE,England,"OHID trust catchment (MSOA21, 2024)",24.0823236124341,27.448605092651785,25.3,195579.0,344.0,0.9993255361221393
+Wirral University Teaching Hospital NHS Foundation Trust,RBL,England,"OHID trust catchment (MSOA21, 2024)",28.324650280258552,29.793185169639305,26.6,285862.0,228.0,1.0
+Worcestershire Acute Hospitals NHS Trust,RWP,England,"OHID trust catchment (MSOA21, 2024)",18.005661867902294,20.556707919227044,17.8,498001.0,254.0,1.0
+"Wrightington, Wigan and Leigh NHS Foundation Trust",RRF,England,"OHID trust catchment (MSOA21, 2024)",24.71745954082787,25.922569493887337,24.8,283643.0,686.0,1.0
+Wye Valley NHS Trust,RLQ,England,"OHID trust catchment (MSOA21, 2024)",18.43879950429362,18.91623873320159,18.8,172340.0,128.0,1.0
+York and Scarborough Teaching Hospitals NHS Foundation Trust,RCB,England,"OHID trust catchment (MSOA21, 2024)",15.901907747745536,11.810765903199158,17.0,485660.0,386.0,1.0
+Aneurin Bevan Health Board,,Wales,"Health board area (LSOAs, unweighted)",24.97322686762378,27.276517596860685,,,368.0,
+Betsi Cadwaladr University Health Board,,Wales,"Health board area (LSOAs, unweighted)",19.779988127761687,18.3525092612227,,,423.0,
+Cardiff & Vale University Health Board,,Wales,"Health board area (LSOAs, unweighted)",21.760791029508027,23.81254032619445,,,293.0,
+Cwm Taf Morgannwg University Health Board,,Wales,"Health board area (LSOAs, unweighted)",26.804336246938135,27.30159914517987,,,278.0,
+Hywel Dda Health Board,,Wales,"Health board area (LSOAs, unweighted)",21.30417923180806,22.164978269966937,,,229.0,
+Powys Teaching Health Board,,Wales,"Health board area (LSOAs, unweighted)",17.47175662082273,17.350534665351482,,,79.0,
+Swansea Bay University Health Board,,Wales,"Health board area (LSOAs, unweighted)",24.680809136305697,28.03591706182188,,,239.0,
+Belfast Health and Social Care Trust,,Northern Ireland,"HSC trust area (SOAs, unweighted)",50.819133264166226,55.48762251712829,,,183.0,
+Northern Health and Social Care Trust,,Northern Ireland,"HSC trust area (SOAs, unweighted)",40.073207462775386,35.94093435253465,,,228.0,
+South Eastern Health and Social Care Trust,,Northern Ireland,"HSC trust area (SOAs, unweighted)",38.75001993180546,29.500533368302182,,,180.0,
+Southern Health and Social Care Trust,,Northern Ireland,"HSC trust area (SOAs, unweighted)",45.60177563537532,41.831160493199235,,,157.0,
+Western Health and Social Care Trust,,Northern Ireland,"HSC trust area (SOAs, unweighted)",58.077050776677915,62.310842986626255,,,142.0,
+NHS Ayrshire and Arran,,Scotland,"Health board area (data zones, population-weighted)",24.55151726203423,20.521546814369415,,367450.0,502.0,
+NHS Borders,,Scotland,"Health board area (data zones, population-weighted)",15.873829923160178,15.866198349765943,,116490.0,143.0,
+NHS Dumfries and Galloway,,Scotland,"Health board area (data zones, population-weighted)",18.949573770743953,18.94920476589121,,146810.0,201.0,
+NHS Fife,,Scotland,"Health board area (data zones, population-weighted)",19.874926667454478,19.71577230932644,,370620.0,494.0,
+NHS Forth Valley,,Scotland,"Health board area (data zones, population-weighted)",19.01294881103891,15.512192786632616,,303290.0,407.0,
+NHS Grampian,,Scotland,"Health board area (data zones, population-weighted)",13.440088547750799,14.931271680589536,,578830.0,749.0,
+NHS Greater Glasgow and Clyde,,Scotland,"Health board area (data zones, population-weighted)",26.413191476695104,31.920089483210816,,1166520.0,1458.0,
+NHS Highland,,Scotland,"Health board area (data zones, population-weighted)",17.62858265355065,17.68607470043791,,321870.0,437.0,
+NHS Lanarkshire,,Scotland,"Health board area (data zones, population-weighted)",23.6746054514055,20.971668889093277,,664690.0,878.0,
+NHS Lothian,,Scotland,"Health board area (data zones, population-weighted)",16.1845253446158,14.665640877288949,,889950.0,1083.0,
+NHS Orkney,,Scotland,"Health board area (data zones, population-weighted)",13.741143232616633,13.746702983437451,,21870.0,29.0,
+NHS Shetland,,Scotland,"Health board area (data zones, population-weighted)",13.401900007693408,13.364828359671192,,22910.0,30.0,
+NHS Tayside,,Scotland,"Health board area (data zones, population-weighted)",19.6690893679265,27.75062873491228,,413560.0,529.0,
+NHS Western Isles,,Scotland,"Health board area (data zones, population-weighted)",17.21958389722608,17.186569946950932,,26340.0,36.0,
+Velindre University NHS Trust,RQF,,Registered address (national specialist),27.30159914517987,27.30159914517987,,,,

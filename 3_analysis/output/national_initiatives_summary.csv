@@ -1,0 +1,17 @@
+metric,deployments,of,pct,organisations,products
+group: stroke,49.0,343,14.3,48.0,2.0
+group: aidf_cxr,36.0,343,10.5,35.0,2.0
+group: copilot,41.0,343,12.0,41.0,1.0
+group: award (excluding products counted above),47.0,343,13.7,37.0,9.0
+national initiatives combined,173.0,343,50.4,100.0,14.0
+sensitivity: award Phase 4 only,171.0,343,49.9,100.0,12.0
+sensitivity: plus withheld stroke tools,175.0,343,51.0,101.0,16.0
+sensitivity: clinical deployments only,129.0,257,50.2,82.0,12.0
+chest X-ray AI (AIDF products),36.0,343,10.5,35.0,2.0
+chest and lung imaging (chest X-ray + lung CT),53.0,343,15.5,47.0,7.0
+AI Award Phase 4 awards,,16,,,8.0
+AI Award Phase 4 awards out of scope (primary care),,16,,,2.0
+AI Award Phase 4 products found deployed,79.0,343,23.0,56.0,8.0
+"England: responders with a routinely admitting stroke team, with stroke AI",37.0,75,49.3,37.0,
+"Wales: responding boards with a routinely admitting stroke team, with e-Stroke",4.0,5,80.0,4.0,
+Wales: boards with a routinely admitting stroke team (all),,6,,5.0,

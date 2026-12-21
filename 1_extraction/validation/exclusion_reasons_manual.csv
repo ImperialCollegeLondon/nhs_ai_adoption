@@ -1,0 +1,12 @@
+sample_id,org_name,ai_name,status_in_response,category,reason
+M08,Mid and South Essex NHS Foundation Trust,MS Teams Intelligent Recap,Deployed,merged,Microsoft Copilot feature; harmonised into the trust's single Microsoft Copilot row (R1)
+M19,NHS Lothian,AI Physiotherapist,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Wysa,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Hip fracture management,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Veye Lung,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,BraveCX Triage,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Chest AI solution suite,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,RITA,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,IcoBrain,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,CXR Insight,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Sleep Apnoea Detector,Abandoned,not_current,trust reports the system as abandoned; not in use at the time of the FOI

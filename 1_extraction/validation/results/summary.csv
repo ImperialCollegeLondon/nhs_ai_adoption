@@ -1,0 +1,75 @@
+column,domain,metric,value,n
+as extracted,systems,systems in hand extraction,54.0,54
+as extracted,systems,systems in pipeline,65.0,65
+as extracted,systems,recall (%),100.0,54
+as extracted,systems,precision (%),83.077,65
+as extracted,systems,F1 (%),90.756,65
+as extracted,matched fields,status agrees (%),94.444,54
+as extracted,matched fields,"setting agrees, both stated (%)",93.023,43
+as extracted,matched fields,creator type agrees (%),85.185,54
+as extracted,matched fields,"deployment year exact, both dated (%)",100.0,12
+as extracted,matched fields,"departments identical, both given (%)",95.0,20
+as extracted,matched fields,"departments overlap, both given (%)",100.0,20
+as extracted,matched fields,"vendor agrees, both on list (%)",100.0,29
+as extracted,matched fields,"product agrees, both on list (%)",100.0,39
+as extracted,counts,deployed systems listed: exact (%),94.737,19
+as extracted,counts,deployed systems listed: within 1 (%),94.737,19
+as extracted,counts,in-development systems listed: exact (%),89.474,19
+as extracted,counts,in-development systems listed: within 1 (%),100.0,19
+as extracted,counts,"stated number deployed: exact, both given (%)",88.889,18
+as extracted,counts,"stated number in development: exact, both given (%)",100.0,16
+as extracted,yes/no items,patient_data_used_for_training: agreement (%),94.737,19
+as extracted,yes/no items,patient_data_used_for_training: kappa,0.908,19
+as extracted,yes/no items,patient_data_collected_for_training: agreement (%),100.0,19
+as extracted,yes/no items,patient_data_collected_for_training: kappa,1.0,19
+as extracted,yes/no items,data_shared_with_third_parties: agreement (%),100.0,19
+as extracted,yes/no items,data_shared_with_third_parties: kappa,1.0,19
+as extracted,yes/no items,ppi_before_deployment: agreement (%),100.0,19
+as extracted,yes/no items,ppi_before_deployment: kappa,1.0,19
+as extracted,yes/no items,ppi_ongoing: agreement (%),100.0,19
+as extracted,yes/no items,ppi_ongoing: kappa,1.0,19
+as extracted,yes/no items,policy_ai_use: agreement (%),100.0,19
+as extracted,yes/no items,policy_ai_use: kappa,1.0,19
+as extracted,yes/no items,policy_performance_evaluation: agreement (%),94.737,19
+as extracted,yes/no items,policy_performance_evaluation: kappa,0.877,19
+as extracted,yes/no items,policy_bias_monitoring: agreement (%),94.737,19
+as extracted,yes/no items,policy_bias_monitoring: kappa,0.877,19
+as extracted,yes/no items,all eight items: agreement (%),98.026,152
+as extracted,yes/no items,all eight items: kappa,0.964,152
+after exclusion,systems,systems in hand extraction,54.0,54
+after exclusion,systems,systems in pipeline,54.0,54
+after exclusion,systems,recall (%),100.0,54
+after exclusion,systems,precision (%),100.0,54
+after exclusion,systems,F1 (%),100.0,54
+after exclusion,matched fields,status agrees (%),94.444,54
+after exclusion,matched fields,"setting agrees, both stated (%)",93.023,43
+after exclusion,matched fields,creator type agrees (%),85.185,54
+after exclusion,matched fields,"deployment year exact, both dated (%)",100.0,12
+after exclusion,matched fields,"departments identical, both given (%)",95.0,20
+after exclusion,matched fields,"departments overlap, both given (%)",100.0,20
+after exclusion,matched fields,"vendor agrees, both on list (%)",100.0,29
+after exclusion,matched fields,"product agrees, both on list (%)",100.0,39
+after exclusion,counts,deployed systems listed: exact (%),94.737,19
+after exclusion,counts,deployed systems listed: within 1 (%),100.0,19
+after exclusion,counts,in-development systems listed: exact (%),89.474,19
+after exclusion,counts,in-development systems listed: within 1 (%),100.0,19
+after exclusion,counts,"stated number deployed: exact, both given (%)",88.889,18
+after exclusion,counts,"stated number in development: exact, both given (%)",100.0,16
+after exclusion,yes/no items,patient_data_used_for_training: agreement (%),94.737,19
+after exclusion,yes/no items,patient_data_used_for_training: kappa,0.908,19
+after exclusion,yes/no items,patient_data_collected_for_training: agreement (%),100.0,19
+after exclusion,yes/no items,patient_data_collected_for_training: kappa,1.0,19
+after exclusion,yes/no items,data_shared_with_third_parties: agreement (%),100.0,19
+after exclusion,yes/no items,data_shared_with_third_parties: kappa,1.0,19
+after exclusion,yes/no items,ppi_before_deployment: agreement (%),100.0,19
+after exclusion,yes/no items,ppi_before_deployment: kappa,1.0,19
+after exclusion,yes/no items,ppi_ongoing: agreement (%),100.0,19
+after exclusion,yes/no items,ppi_ongoing: kappa,1.0,19
+after exclusion,yes/no items,policy_ai_use: agreement (%),100.0,19
+after exclusion,yes/no items,policy_ai_use: kappa,1.0,19
+after exclusion,yes/no items,policy_performance_evaluation: agreement (%),94.737,19
+after exclusion,yes/no items,policy_performance_evaluation: kappa,0.877,19
+after exclusion,yes/no items,policy_bias_monitoring: agreement (%),94.737,19
+after exclusion,yes/no items,policy_bias_monitoring: kappa,0.877,19
+after exclusion,yes/no items,all eight items: agreement (%),98.026,152
+after exclusion,yes/no items,all eight items: kappa,0.964,152

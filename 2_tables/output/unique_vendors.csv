@@ -1,0 +1,142 @@
+canonical_vendor,n_total,n_deployments,n_pilots,first_deployment_date,first_pilot_date,unique_trusts,unique_products,products,creator_types,country
+Microsoft,77,48,29,2023-06-01,2024-07-01,69,6,Foundry IQ | GitHub Copilot | Microsoft Copilot | Microsoft Dragon Copilot | Microsoft Dragon Medical One | Microsoft Teams Premium,commercial,United States
+Brainomix,34,34,0,2020-06-01,,34,1,Brainomix e-Stroke,commercial,United Kingdom
+Harrison.ai (Annalise.ai),34,27,7,2023-07-01,2023-11-01,30,2,Annalise CT Brain | Annalise CXR,commercial,Australia
+Qure.ai,15,12,3,2020-04-01,2023-07-01,15,2,Qure.ai qCT | Qure.ai qXR,commercial,India
+RapidAI (iSchemaView),15,15,0,2020-07-01,,15,1,RapidAI,commercial,United States
+Skin Analytics,15,12,3,2022-03-01,2024-02-01,15,1,Skin Analytics DERM,commercial,United Kingdom
+Heidi Health,14,2,12,2025-05-01,2024-11-01,14,1,Heidi Health,commercial,Australia
+Gleamer,14,7,7,2023-08-01,2024-06-01,13,2,Gleamer BoneAge | Gleamer BoneView,commercial,France
+HeartFlow,14,13,1,2019-07-01,,14,1,HeartFlow FFRCT,commercial,United States
+Aidence,12,12,0,2019-07-01,,12,1,Aidence Veye,commercial,Netherlands
+Visiana (BoneXpert),10,10,0,2016-07-01,,10,1,BoneXpert,commercial,Denmark
+Radiobotics,9,3,6,2023-06-01,2025-03-01,9,1,RBfracture,commercial,Denmark
+Ibex Medical Analytics,9,7,2,2021-10-01,,9,1,Ibex Galen,commercial,Israel
+GSTT,8,3,5,2024-08-01,2021-07-01,1,8,GSTT_AutoSegCT | GSTT_Dental | GSTT_DidNotAttend | GSTT_EndominerAI | GSTT_OsteoAI | GSTT_OsteoHand | GSTT_ScaphX | GSTT_Spirometry,in-house,United Kingdom
+Epic Systems,7,5,2,2023-11-01,2025-01-01,6,3,Encompass (Epic EHR) | Epic Nebula ADS | Epic Nebula DNA,commercial,United States
+deepc,7,6,1,2024-10-01,,7,1,deepcOS,commercial,Germany
+Medtronic,7,5,2,2023-07-01,2022-07-01,7,2,GI Genius | UNiD Hub Adaptive Spine Intelligence,commercial,Ireland
+Lucida Medical,6,3,3,2024-07-01,2024-08-01,6,1,Lucida Medical Pi,commercial,United Kingdom
+33n,6,1,5,,2024-09-01,6,1,CLEARNotes,commercial,United Kingdom
+DeepHealth,6,5,1,2023-07-01,2019-07-01,6,2,Deephealth | Kheiron Mia,commercial,United States
+Chelsea & Westminster,5,0,5,,,1,5,CW_AutomatedDischargeSummary | CW_Dora | CW_NeoAI | CW_OcciAI | CW_PIPPRA,in-house,United Kingdom
+Alder Hey,4,3,1,2020-07-01,,1,4,AlderHey_AICoding | AlderHey_Admissions | AlderHey_ED | AlderHey_WNB,in-house,United Kingdom
+CTMUHB,4,4,0,2021-12-01,,1,4,CTMUHB_CCLLM | CTMUHB_EDAttendancePrediction | CTMUHB_LLM | CTMUHB_LibreAutoCoder,in-house,United Kingdom
+DrDoctor (VitalHub),4,3,1,2022-07-01,2025-01-01,4,1,DrDoctor,commercial,United Kingdom
+Oracle,4,0,4,,2025-06-01,4,1,Oracle Clinical AI Agent,commercial,United States
+Radformation,4,4,0,2023-03-01,,4,2,Limbus Contour | RadFormation,commercial,United States
+System C,4,2,2,2019-07-01,2019-07-01,3,2,CareFlow Ambient AI | CareFlow Vitals,commercial,United Kingdom
+Ufonia,4,2,2,2023-07-01,2025-11-01,4,1,Ufonia Dora,commercial,United Kingdom
+Aidoc,3,2,1,2023-05-01,2025-03-01,3,1,Aidoc,commercial,Israel
+T-Pro,3,1,2,2025-05-01,2025-10-01,3,1,T-Pro,commercial,Ireland
+Fraiya,3,0,3,,2025-01-01,3,1,FraiyaScan,commercial,United Kingdom
+C2-Ai (Camgenium),3,2,1,,,3,1,C2-Ai,commercial,United Kingdom
+Accurx,3,1,2,2026-01-01,2025-09-01,3,1,Accurx Scribe,commercial,United Kingdom
+MVision AI,3,2,1,,2024-07-01,3,1,MVision AI,commercial,Finland
+Lyrebird Health,2,1,1,2024-09-01,,2,1,Lyrebird AI Scribe,commercial,Australia
+University of Essex,2,0,2,,,1,2,ESNEFT_OutpatientScheduler | ESNEFT_TheatreScheduler,university,United Kingdom
+Olympus,2,2,0,2024-05-01,,2,1,ENDO-AID CADe,commercial,Japan
+CogStack,2,1,1,2017-07-01,,2,1,CogStack,in-house,United Kingdom
+Lunit,2,0,2,,2024-02-01,2,2,Lunit INSIGHT CXR | Lunit INSIGHT MMG,commercial,South Korea
+Nue Health,2,1,1,2024-04-01,2023-12-01,2,1,Nue Health,commercial,United Kingdom
+Sanome,2,0,2,,,2,2,Sanome Digital Twin | Sanome MEMORI,commercial,United Kingdom
+SimConverse,2,0,2,,2024-08-01,2,1,SimConverse,commercial,Australia
+Eolas,2,1,1,,2025-11-01,2,1,Eolas Medical,commercial,United Kingdom
+Philips,2,2,0,2024-06-01,,2,1,SmartSpeed,commercial,Netherlands
+AZmed,2,2,0,2022-07-01,,2,1,AZmed Rayvolve,commercial,France
+Jigsaw Medical,2,0,2,,,2,1,Jigsaw AI Clinical Coding,commercial,United Kingdom
+Doccla,2,1,1,2024-05-01,2025-07-01,2,1,Doccla Virtual Ward Platform,commercial,United Kingdom
+Paige AI,2,2,0,2023-07-01,,2,1,Paige Prostate,commercial,United States
+MBI Health,2,1,1,2025-10-01,,2,1,Luna Rova,commercial,United Kingdom
+GE Healthcare,2,2,0,2024-07-01,,2,2,GE Apex | GE Healthcare Aurora SPECT/CT* gamma camera,commercial,United States
+IBM,2,0,2,,,1,2,IBM AWS Citizen Engagement Model | IBM Celonis,commercial,United States
+Rotherham,2,1,1,2024-10-01,,1,2,Rotherham_AIHub | Rotherham_AIPatientSummaries,in-house,United Kingdom
+MIM Software,2,1,1,,,2,2,Lesion ID Pro | MIM,commercial,United States
+Visiopharm,2,0,2,,,1,2,Ki67 APP | Qualitopix,commercial,Denmark
+Canon Medical Systems,2,2,0,2021-09-01,,2,2,Canon | Computed tomography,commercial,Japan
+Netcall,2,1,1,2025-04-01,,2,2,Converse CX | Netcall DNA Predictor,commercial,United Kingdom
+Dictate IT,2,1,1,2023-06-01,,2,1,DictateIT,commercial,United Kingdom
+Siemens Healthineers,2,2,0,2022-05-01,,2,1,Siemens Deep Resolve,commercial,Germany
+Tortus AI,2,1,1,2024-06-01,2025-09-01,2,1,TORTUS AI Scribe,commercial,United Kingdom
+Etiometry,1,0,1,,,1,1,Etiometry,commercial,United States
+Medwise AI,1,0,1,,,1,1,MedwiseAI,commercial,United Kingdom
+Otter.ai,1,1,0,2025-01-01,,1,1,OtterAI,commercial,United States
+Brainlab,1,0,1,,2025-03-01,1,1,Elements,commercial,Germany
+Freshworks,1,1,0,2022-04-01,,1,1,Freshservice AI agent,commercial,United States
+MyCardium,1,0,1,,2025-04-01,1,1,1CMR,commercial,United Kingdom
+Smart Soft Healthcare,1,0,1,,,1,1,CoLumbo,commercial,Bulgaria
+Current Health,1,1,0,2019-07-01,,1,1,Current Health Remote Monitoring,commercial,United Kingdom
+contextflow,1,0,1,,,1,1,Context Flow ADVANCE Chest CT,commercial,Austria
+Cambridge University Hospitals,1,1,0,2024-07-01,,1,1,OSAIRIS,in-house,United Kingdom
+Isansys Lifecare,1,1,0,2019-07-01,,1,1,Patient Status Engine (PSE),commercial,United Kingdom
+G2 Speech,1,0,1,,2025-09-01,1,1,SpeechAmbient,commercial,Netherlands
+42 Technology,1,0,1,,2025-07-01,1,1,Neocam,commercial,United Kingdom
+HLH Group,1,1,0,2024-07-01,,1,1,HLH Lung Cancer Screening Programme,commercial,United Kingdom
+Dosium,1,0,1,,,1,1,Dosium,commercial,United Kingdom
+Pontiro,1,0,1,,,1,1,Pontiro Pilot,commercial,United Kingdom
+Cardiff,1,0,1,,,1,1,Cardiff_Scoliosis,in-house,United Kingdom
+ESNEFT,1,0,1,,,1,1,ESNEFT_DNAPredictor,in-house,United Kingdom
+Deep Medical,1,1,0,2025-07-01,,1,1,Deep Medical,commercial,United Kingdom
+MWL,1,0,1,,,1,1,MWL_Homecare_AI,in-house,United Kingdom
+InPhase,1,0,1,,,1,1,InPhase AI Summarisation,commercial,United Kingdom
+BodyVision,1,1,0,2023-05-01,,1,1,Lung Vision,commercial,Israel
+Lancashire Teaching Hospital,1,0,1,,,1,1,Lancashire_LLM,in-house,United Kingdom
+Mediaire,1,1,0,2025-07-01,,1,1,Mediaire mdprostate,commercial,Germany
+Quibim,1,0,1,,2026-01-01,1,1,QP-Prostate,commercial,Spain
+The Evidence Company,1,0,1,,2025-10-01,1,1,The Evidence Company Agent,commercial,United Kingdom
+Eyeonic,1,0,1,,2025-07-01,1,1,Eyeonic,commercial,Australia
+ICHT,1,0,1,,,1,1,ICHT_DidNotAttend,in-house,United Kingdom
+Koios,1,0,1,,2026-01-01,1,1,Koios Thyroid,commercial,United States
+DALS,1,0,1,,2025-09-01,1,1,Helptalk,commercial,United Kingdom
+Optellum,1,0,1,,2026-01-01,1,1,Optellum VNC,commercial,United Kingdom
+Metalynx,1,0,1,,,1,1,AIVAL,commercial,United Kingdom
+Intersystems,1,0,1,,,1,1,TAPFLO (TrakCare Artificial Intelligence Patient Flow Optimisation),commercial,United States
+Cascader Limited,1,0,1,,2025-05-01,1,1,Cascader AI Platform,commercial,United Kingdom
+Indica,1,0,1,,,1,1,Halo PD-L1 AI,commercial,United States
+Illumina (Emedgene),1,0,1,,,1,1,Emedgene,commercial,United States
+DentalWings,1,1,0,,,1,1,CoDiagnostiX,commercial,Canada
+Kiestra,1,1,0,,,1,1,MRSA Application,commercial,Netherlands
+Owkin,1,0,1,,,1,1,Owkin BRCA Detection Tool,commercial,France
+Axana,1,0,1,,,1,1,NextGen MDT,commercial,United Kingdom
+Acquillant,1,1,0,,,1,1,OMOM VueSmart,commercial,China
+Augnito,1,0,1,,,1,1,Omni AI Scribe,commercial,India
+Panakeia,1,0,1,,,1,1,PanProfiler Breast,commercial,United Kingdom
+Pangaea Data,1,0,1,,,1,1,Pallux,commercial,United Kingdom
+CO2 Analytics,1,1,0,,,1,1,CO2 AI,commercial,United States
+Bering,1,0,1,,,1,1,BraveNGT,commercial,United Kingdom
+QioT,1,0,1,,,1,1,Childhood Asthma Management,commercial,United Kingdom
+Google DeepMind,1,0,1,,2016-07-01,1,1,DeepMind AI / RETFound,commercial,United Kingdom
+ARTIQ,1,0,1,,,1,1,ARTIQ,commercial,Belgium
+Blackford Analysis,1,1,0,,,1,1,Blackford,commercial,United Kingdom
+Ultromics,1,1,0,2023-07-01,,1,1,EchoGo,commercial,United Kingdom
+imagicle,1,0,1,,,1,1,iMagicle,commercial,Italy
+Nicolab,1,0,1,,,1,1,StrokeViewer,commercial,Netherlands
+Questar,1,1,0,,,1,1,TrafficLog Fleet Telematics,commercial,Israel
+Quantium,1,0,1,,,1,1,Quail,commercial,Australia
+PainChek,1,0,1,,,1,1,PainChek,commercial,Australia
+Ibex Innovations,1,0,1,,,1,1,Ibex BoneDensity,commercial,United Kingdom
+King's College London,1,0,1,,,1,1,MIDI brain MRI,university,United Kingdom
+Royal Papworth,1,0,1,,2021-07-01,1,1,Papworth_CFMonitoring,in-house,United Kingdom
+Synthesia Limited,1,1,0,2024-01-01,,1,1,Synthesia,commercial,United Kingdom
+Circle Cardiovascular Imaging,1,1,0,2023-01-01,,1,1,Circle AI,commercial,Canada
+Royal United Hospitals Bath,1,0,1,,2023-07-01,1,1,RUBath_CTPA,in-house,United Kingdom
+RetInSight GmbH,1,0,1,,,1,1,Retinsight,commercial,Austria
+SimFlow,1,0,1,,,1,1,SimFlow,commercial,United Kingdom
+Royal Cornwall,1,0,1,,,1,1,RoyalCornwall_CARES,in-house,United Kingdom
+Krisp Technologies Inc.,1,0,1,,,1,1,Krisp AI Meeting Assistant,commercial,United States
+Solventum,1,1,0,2024-08-01,,1,1,Follow Up Finder,commercial,United States
+RaySearch Laboratories,1,1,0,2023-03-01,,1,1,RayStation auto-segmentation,commercial,Sweden
+The Christie,1,1,0,2025-07-01,,1,1,Christie_AutoContouring,in-house,United Kingdom
+Somerset,1,0,1,,,1,1,Somerset_EDAdmissionPrediction,in-house,United Kingdom
+UCLH,1,1,0,2024-02-01,,1,1,MiADE,in-house,United Kingdom
+3Mensio,1,1,0,,,1,1,3Mensio,commercial,Netherlands
+Primum Digital Ltd,1,1,0,2024-07-01,,1,1,CrossCover,commercial,United Kingdom
+Agfa HealthCare,1,1,0,2019-04-01,,1,1,AGFA Imaging,commercial,Belgium
+Stryker,1,1,0,,,1,1,BluePrint,commercial,United States
+Beamtree,1,1,0,,,1,1,Beamtree RippleDown,commercial,Australia
+Cydar Medical,1,1,0,,,1,1,Cydar,commercial,United Kingdom
+Feops,1,1,0,,,1,1,Feops HEARTguide,commercial,Belgium
+Mobius MD,1,1,0,,,1,1,Mobius,commercial,United States
+West Hertfordshire,1,0,1,,,1,1,WestHerts_DischargeAI,in-house,United Kingdom
+Epro,1,0,1,,,1,1,Epro Scribe,commercial,United Kingdom
+Deontics,1,1,0,,,1,1,Deontics,commercial,United Kingdom

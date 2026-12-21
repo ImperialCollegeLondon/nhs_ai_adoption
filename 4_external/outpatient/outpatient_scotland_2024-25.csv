@@ -1,0 +1,548 @@
+org_code_or_name,specialty_code,specialty_name,count
+S08000015,A1,General Medicine,8829
+S08000015,A2,Cardiology,9200
+S08000015,A6,Infectious Diseases,1094
+S08000015,A7,Dermatology,29766
+S08000015,A8,Endocrinology & Diabetes,10224
+S08000015,A9,Gastroenterology,5643
+S08000015,AB,Geriatric Medicine,3889
+S08000015,AD,Medical Oncology,4762
+S08000015,AF,Paediatrics,14166
+S08000015,AG,Renal Medicine,8022
+S08000015,AH,Neurology,6515
+S08000015,AP,Rehabilitation Medicine,414
+S08000015,AQ,Respiratory Medicine,12973
+S08000015,AR,Rheumatology,7445
+S08000015,C1,General Surgery,66627
+S08000015,C3,Anaesthetics,1444
+S08000015,C5,"Ear, Nose & Throat (ENT)",26080
+S08000015,C7,Ophthalmology,61858
+S08000015,C8,Trauma and Orthopaedic Surgery,56543
+S08000015,C9,Plastic Surgery,2068
+S08000015,CA,Paediatric Surgery,571
+S08000015,CB,Urology,14363
+S08000015,D5,Orthodontics,3416
+S08000015,D6,Restorative Dentistry,1118
+S08000015,E1,General Practice,203
+S08000015,F2,Gynaecology,23278
+S08000015,F3,Obstetrics,13809
+S08000015,G1,General Psychiatry (Mental Illness),9327
+S08000015,G2,Child & Adolescent Psychiatry,773
+S08000015,G3,Forensic Psychiatry,336
+S08000015,G4,Psychiatry of Old Age,3129
+S08000015,G5,Learning Disability,1503
+S08000015,H1,Clinical Radiology,732
+S08000015,H2,Clinical Oncology,17922
+S08000015,J4,Haematology,16604
+S08000016,A1,General Medicine,5904
+S08000016,A2,Cardiology,3688
+S08000016,A3,Clinical Genetics,10
+S08000016,A7,Dermatology,11272
+S08000016,A8,Endocrinology & Diabetes,2567
+S08000016,A9,Gastroenterology,3496
+S08000016,AB,Geriatric Medicine,1468
+S08000016,AD,Medical Oncology,920
+S08000016,AF,Paediatrics,4064
+S08000016,AG,Renal Medicine,1530
+S08000016,AH,Neurology,5600
+S08000016,AM,Palliative Medicine,72
+S08000016,AQ,Respiratory Medicine,4416
+S08000016,AR,Rheumatology,3690
+S08000016,C1,General Surgery,8052
+S08000016,C3,Anaesthetics,634
+S08000016,C5,"Ear, Nose & Throat (ENT)",7990
+S08000016,C7,Ophthalmology,9564
+S08000016,C8,Trauma and Orthopaedic Surgery,18487
+S08000016,CA,Paediatric Surgery,254
+S08000016,CB,Urology,6032
+S08000016,D3,Oral Surgery,3642
+S08000016,D5,Orthodontics,1106
+S08000016,E1,General Practice,78
+S08000016,F2,Gynaecology,6181
+S08000016,F3,Obstetrics,3338
+S08000016,G1,General Psychiatry (Mental Illness),28264
+S08000016,G2,Child & Adolescent Psychiatry,6571
+S08000016,G4,Psychiatry of Old Age,7297
+S08000016,G5,Learning Disability,3575
+S08000016,H2,Clinical Oncology,1398
+S08000016,J4,Haematology,3838
+S08000017,A2,Cardiology,3760
+S08000017,A6,Infectious Diseases,701
+S08000017,A7,Dermatology,11411
+S08000017,A8,Endocrinology & Diabetes,5892
+S08000017,A9,Gastroenterology,3706
+S08000017,AB,Geriatric Medicine,1409
+S08000017,AF,Paediatrics,11822
+S08000017,AG,Renal Medicine,3105
+S08000017,AH,Neurology,3580
+S08000017,AM,Palliative Medicine,120
+S08000017,AP,Rehabilitation Medicine,638
+S08000017,AQ,Respiratory Medicine,2692
+S08000017,AR,Rheumatology,7305
+S08000017,C1,General Surgery,23298
+S08000017,C3,Anaesthetics,874
+S08000017,C5,"Ear, Nose & Throat (ENT)",10820
+S08000017,C7,Ophthalmology,7678
+S08000017,C8,Trauma and Orthopaedic Surgery,24042
+S08000017,CB,Urology,6954
+S08000017,D5,Orthodontics,1698
+S08000017,F2,Gynaecology,7180
+S08000017,F3,Obstetrics,6910
+S08000017,G1,General Psychiatry (Mental Illness),183
+S08000017,G4,Psychiatry of Old Age,812
+S08000017,G5,Learning Disability,77
+S08000017,H2,Clinical Oncology,10444
+S08000017,J4,Haematology,9962
+S08000017,R5,Physiotherapy,416
+S08000019,A1,General Medicine,25749
+S08000019,A2,Cardiology,10934
+S08000019,A6,Infectious Diseases,1381
+S08000019,A7,Dermatology,13630
+S08000019,A8,Endocrinology & Diabetes,10650
+S08000019,A9,Gastroenterology,16155
+S08000019,AB,Geriatric Medicine,1825
+S08000019,AF,Paediatrics,19400
+S08000019,AG,Renal Medicine,7770
+S08000019,AH,Neurology,12204
+S08000019,AP,Rehabilitation Medicine,30
+S08000019,AQ,Respiratory Medicine,8648
+S08000019,AR,Rheumatology,9576
+S08000019,C1,General Surgery,57944
+S08000019,C3,Anaesthetics,1225
+S08000019,C5,"Ear, Nose & Throat (ENT)",19286
+S08000019,C7,Ophthalmology,19980
+S08000019,C8,Trauma and Orthopaedic Surgery,52992
+S08000019,C9,Plastic Surgery,4706
+S08000019,CA,Paediatric Surgery,748
+S08000019,CB,Urology,20893
+S08000019,D5,Orthodontics,16388
+S08000019,F2,Gynaecology,18378
+S08000019,F3,Obstetrics,23074
+S08000019,G1,General Psychiatry (Mental Illness),59146
+S08000019,G2,Child & Adolescent Psychiatry,696
+S08000019,G3,Forensic Psychiatry,1269
+S08000019,G4,Psychiatry of Old Age,16988
+S08000019,G5,Learning Disability,1485
+S08000019,H2,Clinical Oncology,19305
+S08000019,J4,Haematology,16361
+S08000020,A1,General Medicine,5878
+S08000020,A2,Cardiology,14551
+S08000020,A3,Clinical Genetics,1857
+S08000020,A6,Infectious Diseases,3379
+S08000020,A7,Dermatology,15552
+S08000020,A8,Endocrinology & Diabetes,9712
+S08000020,A9,Gastroenterology,20068
+S08000020,AB,Geriatric Medicine,1223
+S08000020,AD,Medical Oncology,7594
+S08000020,AF,Paediatrics,10744
+S08000020,AG,Renal Medicine,8354
+S08000020,AH,Neurology,17610
+S08000020,AM,Palliative Medicine,329
+S08000020,AP,Rehabilitation Medicine,928
+S08000020,AQ,Respiratory Medicine,14016
+S08000020,AR,Rheumatology,9795
+S08000020,C1,General Surgery,62937
+S08000020,C3,Anaesthetics,5352
+S08000020,C4,Cardiothoracic Surgery,1642
+S08000020,C5,"Ear, Nose & Throat (ENT)",14638
+S08000020,C6,Neurosurgery,3656
+S08000020,C7,Ophthalmology,47211
+S08000020,C8,Trauma and Orthopaedic Surgery,53013
+S08000020,C9,Plastic Surgery,12100
+S08000020,CA,Paediatric Surgery,2234
+S08000020,CB,Urology,15479
+S08000020,D3,Oral Surgery,521
+S08000020,D5,Orthodontics,2817
+S08000020,D6,Restorative Dentistry,4485
+S08000020,E1,General Practice,3102
+S08000020,F2,Gynaecology,27960
+S08000020,F3,Obstetrics,8138
+S08000020,G1,General Psychiatry (Mental Illness),16899
+S08000020,G2,Child & Adolescent Psychiatry,2907
+S08000020,G3,Forensic Psychiatry,726
+S08000020,G4,Psychiatry of Old Age,4450
+S08000020,G5,Learning Disability,708
+S08000020,G6,Psychotherapy,679
+S08000020,H2,Clinical Oncology,18796
+S08000020,J3,Chemical Pathology,1040
+S08000020,J4,Haematology,27429
+S08000020,J5,Immunology,607
+S08000022,A1,General Medicine,8990
+S08000022,A2,Cardiology,5210
+S08000022,A3,Clinical Genetics,462
+S08000022,A6,Infectious Diseases,616
+S08000022,A7,Dermatology,15596
+S08000022,A8,Endocrinology & Diabetes,6003
+S08000022,A9,Gastroenterology,4299
+S08000022,AB,Geriatric Medicine,3007
+S08000022,AF,Paediatrics,15337
+S08000022,AG,Renal Medicine,8137
+S08000022,AH,Neurology,7976
+S08000022,AP,Rehabilitation Medicine,1587
+S08000022,AQ,Respiratory Medicine,6237
+S08000022,AR,Rheumatology,6003
+S08000022,AV,Clinical Neurophysiology,2382
+S08000022,C1,General Surgery,44156
+S08000022,C3,Anaesthetics,1153
+S08000022,C5,"Ear, Nose & Throat (ENT)",17388
+S08000022,C6,Neurosurgery,790
+S08000022,C7,Ophthalmology,31144
+S08000022,C8,Trauma and Orthopaedic Surgery,32903
+S08000022,C9,Plastic Surgery,956
+S08000022,CA,Paediatric Surgery,732
+S08000022,CB,Urology,5099
+S08000022,D3,Oral Surgery,10738
+S08000022,D5,Orthodontics,12733
+S08000022,D6,Restorative Dentistry,1860
+S08000022,E1,General Practice,2585
+S08000022,F2,Gynaecology,15322
+S08000022,F3,Obstetrics,11686
+S08000022,G1,General Psychiatry (Mental Illness),10395
+S08000022,G2,Child & Adolescent Psychiatry,3250
+S08000022,G3,Forensic Psychiatry,0
+S08000022,G4,Psychiatry of Old Age,3349
+S08000022,G5,Learning Disability,224
+S08000022,G6,Psychotherapy,0
+S08000022,H2,Clinical Oncology,22390
+S08000022,J3,Chemical Pathology,1062
+S08000022,J4,Haematology,14766
+S08000022,R2,Clinical psychology,248
+S08000022,T3,Mental health nursing,15
+S08000024,A1,General Medicine,63770
+S08000024,A2,Cardiology,38763
+S08000024,A3,Clinical Genetics,1251
+S08000024,A6,Infectious Diseases,30201
+S08000024,A7,Dermatology,52373
+S08000024,A8,Endocrinology & Diabetes,50521
+S08000024,A9,Gastroenterology,49914
+S08000024,AB,Geriatric Medicine,5770
+S08000024,AD,Medical Oncology,33118
+S08000024,AF,Paediatrics,24914
+S08000024,AG,Renal Medicine,12110
+S08000024,AH,Neurology,31308
+S08000024,AM,Palliative Medicine,1100
+S08000024,AP,Rehabilitation Medicine,6857
+S08000024,AQ,Respiratory Medicine,49107
+S08000024,AR,Rheumatology,31275
+S08000024,AV,Clinical Neurophysiology,1998
+S08000024,C1,General Surgery,112537
+S08000024,C3,Anaesthetics,5376
+S08000024,C4,Cardiothoracic Surgery,7188
+S08000024,C5,"Ear, Nose & Throat (ENT)",17764
+S08000024,C6,Neurosurgery,12326
+S08000024,C7,Ophthalmology,73603
+S08000024,C8,Trauma and Orthopaedic Surgery,59772
+S08000024,C9,Plastic Surgery,36986
+S08000024,CA,Paediatric Surgery,3172
+S08000024,CB,Urology,22964
+S08000024,D3,Oral Surgery,11315
+S08000024,D4,Oral Medicine,660
+S08000024,D5,Orthodontics,9585
+S08000024,D6,Restorative Dentistry,4460
+S08000024,D8,Paediatric Dentistry,7096
+S08000024,E1,General Practice,288
+S08000024,F2,Gynaecology,48518
+S08000024,F3,Obstetrics,79069
+S08000024,F4,Community Sexual & Reproductive Health,13750
+S08000024,G1,General Psychiatry (Mental Illness),34506
+S08000024,G2,Child & Adolescent Psychiatry,17075
+S08000024,G3,Forensic Psychiatry,2434
+S08000024,G4,Psychiatry of Old Age,3344
+S08000024,G5,Learning Disability,144
+S08000024,H1,Clinical Radiology,306
+S08000024,H2,Clinical Oncology,35309
+S08000024,J4,Haematology,38568
+S08000024,J5,Immunology,678
+S08000024,R2,Clinical psychology,352
+S08000024,R3,Dietetics,1334
+S08000024,R4,Occupational Therapy,15
+S08000024,R5,Physiotherapy,21492
+S08000024,R6,Speech and Language Therapy,269
+S08000024,RJ,Orthoptics,2219
+S08000025,A1,General Medicine,1273
+S08000025,A2,Cardiology,728
+S08000025,A3,Clinical Genetics,20
+S08000025,A7,Dermatology,872
+S08000025,A8,Endocrinology & Diabetes,146
+S08000025,AF,Paediatrics,322
+S08000025,AG,Renal Medicine,324
+S08000025,AH,Neurology,264
+S08000025,AR,Rheumatology,306
+S08000025,C1,General Surgery,4466
+S08000025,C3,Anaesthetics,332
+S08000025,C5,"Ear, Nose & Throat (ENT)",806
+S08000025,C7,Ophthalmology,2448
+S08000025,C8,Trauma and Orthopaedic Surgery,3374
+S08000025,CA,Paediatric Surgery,102
+S08000025,D3,Oral Surgery,454
+S08000025,F2,Gynaecology,1466
+S08000026,A1,General Medicine,3706
+S08000026,A3,Clinical Genetics,30
+S08000026,A7,Dermatology,530
+S08000026,A8,Endocrinology & Diabetes,20
+S08000026,AF,Paediatrics,1560
+S08000026,AG,Renal Medicine,330
+S08000026,AH,Neurology,324
+S08000026,AR,Rheumatology,1286
+S08000026,C1,General Surgery,7906
+S08000026,C3,Anaesthetics,708
+S08000026,C5,"Ear, Nose & Throat (ENT)",1282
+S08000026,C7,Ophthalmology,2160
+S08000026,C8,Trauma and Orthopaedic Surgery,180
+S08000026,CA,Paediatric Surgery,142
+S08000026,E1,General Practice,50
+S08000026,F2,Gynaecology,1990
+S08000026,F3,Obstetrics,82
+S08000026,G1,General Psychiatry (Mental Illness),95
+S08000026,G2,Child & Adolescent Psychiatry,71
+S08000028,A1,General Medicine,2850
+S08000028,A7,Dermatology,2235
+S08000028,A8,Endocrinology & Diabetes,127
+S08000028,AF,Paediatrics,1017
+S08000028,AG,Renal Medicine,126
+S08000028,AH,Neurology,222
+S08000028,AQ,Respiratory Medicine,1049
+S08000028,AR,Rheumatology,1035
+S08000028,AV,Clinical Neurophysiology,170
+S08000028,C1,General Surgery,2804
+S08000028,C5,"Ear, Nose & Throat (ENT)",1385
+S08000028,C7,Ophthalmology,3689
+S08000028,C8,Trauma and Orthopaedic Surgery,6067
+S08000028,CB,Urology,376
+S08000028,D5,Orthodontics,125
+S08000028,F2,Gynaecology,2071
+S08000028,F3,Obstetrics,1583
+S08000028,G1,General Psychiatry (Mental Illness),1572
+S08000028,G2,Child & Adolescent Psychiatry,26
+S08000028,H2,Clinical Oncology,30
+S08000029,A1,General Medicine,184
+S08000029,A2,Cardiology,12834
+S08000029,A3,Clinical Genetics,439
+S08000029,A6,Infectious Diseases,5868
+S08000029,A7,Dermatology,77333
+S08000029,A8,Endocrinology & Diabetes,11790
+S08000029,A9,Gastroenterology,22846
+S08000029,AB,Geriatric Medicine,6986
+S08000029,AD,Medical Oncology,10076
+S08000029,AF,Paediatrics,31984
+S08000029,AG,Renal Medicine,8556
+S08000029,AH,Neurology,14342
+S08000029,AQ,Respiratory Medicine,7447
+S08000029,AR,Rheumatology,9478
+S08000029,C1,General Surgery,57308
+S08000029,C3,Anaesthetics,19301
+S08000029,C5,"Ear, Nose & Throat (ENT)",31738
+S08000029,C6,Neurosurgery,80
+S08000029,C7,Ophthalmology,60396
+S08000029,C8,Trauma and Orthopaedic Surgery,72989
+S08000029,C9,Plastic Surgery,5951
+S08000029,CA,Paediatric Surgery,1276
+S08000029,CB,Urology,45882
+S08000029,D5,Orthodontics,14594
+S08000029,F2,Gynaecology,33441
+S08000029,F3,Obstetrics,28007
+S08000029,G1,General Psychiatry (Mental Illness),16980
+S08000029,G2,Child & Adolescent Psychiatry,5154
+S08000029,G3,Forensic Psychiatry,729
+S08000029,G4,Psychiatry of Old Age,5747
+S08000029,G5,Learning Disability,1105
+S08000029,H2,Clinical Oncology,10716
+S08000029,J4,Haematology,26475
+S08000030,A1,General Medicine,5260
+S08000030,A2,Cardiology,11283
+S08000030,A3,Clinical Genetics,1194
+S08000030,A6,Infectious Diseases,2348
+S08000030,A7,Dermatology,37695
+S08000030,A8,Endocrinology & Diabetes,12746
+S08000030,A9,Gastroenterology,34311
+S08000030,AB,Geriatric Medicine,3341
+S08000030,AC,Homeopathy,756
+S08000030,AF,Paediatrics,25575
+S08000030,AG,Renal Medicine,12236
+S08000030,AH,Neurology,16399
+S08000030,AM,Palliative Medicine,273
+S08000030,AQ,Respiratory Medicine,13080
+S08000030,AR,Rheumatology,14653
+S08000030,AV,Clinical Neurophysiology,3210
+S08000030,C1,General Surgery,57040
+S08000030,C3,Anaesthetics,16185
+S08000030,C5,"Ear, Nose & Throat (ENT)",20949
+S08000030,C6,Neurosurgery,5116
+S08000030,C7,Ophthalmology,78410
+S08000030,C8,Trauma and Orthopaedic Surgery,50627
+S08000030,C9,Plastic Surgery,17437
+S08000030,CA,Paediatric Surgery,2748
+S08000030,CB,Urology,14387
+S08000030,D3,Oral Surgery,10181
+S08000030,D4,Oral Medicine,2457
+S08000030,D5,Orthodontics,11704
+S08000030,D6,Restorative Dentistry,19288
+S08000030,D8,Paediatric Dentistry,2832
+S08000030,DE,Special Care Dentistry,791
+S08000030,E1,General Practice,1748
+S08000030,F2,Gynaecology,32176
+S08000030,F3,Obstetrics,13389
+S08000030,G1,General Psychiatry (Mental Illness),17358
+S08000030,G2,Child & Adolescent Psychiatry,2251
+S08000030,G3,Forensic Psychiatry,0
+S08000030,G4,Psychiatry of Old Age,5732
+S08000030,G5,Learning Disability,1264
+S08000030,G6,Psychotherapy,115
+S08000030,H2,Clinical Oncology,33846
+S08000030,J4,Haematology,18684
+S08000031,A1,General Medicine,6840
+S08000031,A2,Cardiology,61569
+S08000031,A3,Clinical Genetics,102
+S08000031,A6,Infectious Diseases,18028
+S08000031,A7,Dermatology,139822
+S08000031,A8,Endocrinology & Diabetes,79519
+S08000031,A9,Gastroenterology,46687
+S08000031,AB,Geriatric Medicine,26830
+S08000031,AC,Homeopathy,950
+S08000031,AD,Medical Oncology,70497
+S08000031,AF,Paediatrics,15018
+S08000031,AG,Renal Medicine,35776
+S08000031,AH,Neurology,58527
+S08000031,AJ,Integrative Care,11386
+S08000031,AM,Palliative Medicine,311
+S08000031,AP,Rehabilitation Medicine,4420
+S08000031,AQ,Respiratory Medicine,84152
+S08000031,AR,Rheumatology,68889
+S08000031,AV,Clinical Neurophysiology,8518
+S08000031,AW,Allergy,1233
+S08000031,C1,General Surgery,169144
+S08000031,C3,Anaesthetics,6252
+S08000031,C4,Cardiothoracic Surgery,114
+S08000031,C5,"Ear, Nose & Throat (ENT)",79488
+S08000031,C6,Neurosurgery,10817
+S08000031,C7,Ophthalmology,195731
+S08000031,C8,Trauma and Orthopaedic Surgery,186588
+S08000031,C9,Plastic Surgery,35847
+S08000031,CA,Paediatric Surgery,4147
+S08000031,CB,Urology,52392
+S08000031,CC,Intensive Care Medicine,202
+S08000031,D3,Oral Surgery,11931
+S08000031,D4,Oral Medicine,6806
+S08000031,D5,Orthodontics,9686
+S08000031,D6,Restorative Dentistry,12792
+S08000031,D8,Paediatric Dentistry,4194
+S08000031,F2,Gynaecology,67072
+S08000031,F3,Obstetrics,62970
+S08000031,G1,General Psychiatry (Mental Illness),49922
+S08000031,G2,Child & Adolescent Psychiatry,84
+S08000031,G3,Forensic Psychiatry,823
+S08000031,G4,Psychiatry of Old Age,19462
+S08000031,G5,Learning Disability,2236
+S08000031,G6,Psychotherapy,1459
+S08000031,H1,Clinical Radiology,1427
+S08000031,H2,Clinical Oncology,74710
+S08000031,J3,Chemical Pathology,4242
+S08000031,J4,Haematology,61419
+S08000031,J5,Immunology,1110
+S08000031,RH,Optometry,1021
+S08000032,A1,General Medicine,7087
+S08000032,A2,Cardiology,13967
+S08000032,A6,Infectious Diseases,4997
+S08000032,A7,Dermatology,42068
+S08000032,A8,Endocrinology & Diabetes,14428
+S08000032,A9,Gastroenterology,12882
+S08000032,AB,Geriatric Medicine,9793
+S08000032,AD,Medical Oncology,22388
+S08000032,AF,Paediatrics,29566
+S08000032,AG,Renal Medicine,17078
+S08000032,AH,Neurology,12451
+S08000032,AQ,Respiratory Medicine,21342
+S08000032,AR,Rheumatology,17226
+S08000032,C1,General Surgery,69793
+S08000032,C3,Anaesthetics,2363
+S08000032,C5,"Ear, Nose & Throat (ENT)",32836
+S08000032,C7,Ophthalmology,77456
+S08000032,C8,Trauma and Orthopaedic Surgery,68102
+S08000032,C9,Plastic Surgery,13866
+S08000032,CA,Paediatric Surgery,1032
+S08000032,CB,Urology,27408
+S08000032,D5,Orthodontics,3649
+S08000032,F2,Gynaecology,38146
+S08000032,F3,Obstetrics,9736
+S08000032,G1,General Psychiatry (Mental Illness),18346
+S08000032,G2,Child & Adolescent Psychiatry,2344
+S08000032,G3,Forensic Psychiatry,224
+S08000032,G4,Psychiatry of Old Age,6001
+S08000032,G5,Learning Disability,2656
+S08000032,G6,Psychotherapy,409
+S08000032,H2,Clinical Oncology,0
+S08000032,J4,Haematology,33889
+S27000001,AM,Palliative Medicine,157
+S27000001,C7,Ophthalmology,685
+S27000001,CB,Urology,209
+S27000001,G1,General Psychiatry (Mental Illness),20
+S27000001,G4,Psychiatry of Old Age,824
+S27000001,G5,Learning Disability,286
+S92000003,A1,General Medicine,74477
+S92000003,A2,Cardiology,101768
+S92000003,A3,Clinical Genetics,3182
+S92000003,A6,Infectious Diseases,35152
+S92000003,A7,Dermatology,253814
+S92000003,A8,Endocrinology & Diabetes,114223
+S92000003,A9,Gastroenterology,115590
+S92000003,AB,Geriatric Medicine,38092
+S92000003,AC,Homeopathy,1231
+S92000003,AD,Medical Oncology,75880
+S92000003,AF,Paediatrics,133004
+S92000003,AG,Renal Medicine,66305
+S92000003,AH,Neurology,99071
+S92000003,AJ,Integrative Care,5693
+S92000003,AM,Palliative Medicine,1621
+S92000003,AP,Rehabilitation Medicine,11241
+S92000003,AQ,Respiratory Medicine,117671
+S92000003,AR,Rheumatology,101766
+S92000003,AV,Clinical Neurophysiology,8139
+S92000003,AW,Allergy,1233
+S92000003,C1,General Surgery,378845
+S92000003,C3,Anaesthetics,34924
+S92000003,C4,Cardiothoracic Surgery,9582
+S92000003,C5,"Ear, Nose & Throat (ENT)",158261
+S92000003,C6,Neurosurgery,17029
+S92000003,C7,Ophthalmology,389422
+S92000003,C8,Trauma and Orthopaedic Surgery,369855
+S92000003,C9,Plastic Surgery,68965
+S92000003,CA,Paediatric Surgery,12819
+S92000003,CB,Urology,118555
+S92000003,CC,Intensive Care Medicine,101
+S92000003,D3,Oral Surgery,41097
+S92000003,D4,Oral Medicine,9923
+S92000003,D5,Orthodontics,58969
+S92000003,D6,Restorative Dentistry,41980
+S92000003,D8,Paediatric Dentistry,14057
+S92000003,DE,Special Care Dentistry,678
+S92000003,E1,General Practice,5782
+S92000003,F2,Gynaecology,169653
+S92000003,F3,Obstetrics,147537
+S92000003,F4,Community Sexual & Reproductive Health,9081
+S92000003,G1,General Psychiatry (Mental Illness),229686
+S92000003,G2,Child & Adolescent Psychiatry,37112
+S92000003,G3,Forensic Psychiatry,5726
+S92000003,G4,Psychiatry of Old Age,69660
+S92000003,G5,Learning Disability,14522
+S92000003,G6,Psychotherapy,2648
+S92000003,H1,Clinical Radiology,1232
+S92000003,H2,Clinical Oncology,122669
+S92000003,J3,Chemical Pathology,3172
+S92000003,J4,Haematology,138990
+S92000003,J5,Immunology,1305
+S92000003,R2,Clinical psychology,547
+S92000003,R3,Dietetics,667
+S92000003,R4,Occupational Therapy,10
+S92000003,R5,Physiotherapy,17440
+S92000003,R6,Speech and Language Therapy,166
+S92000003,RH,Optometry,513
+S92000003,RJ,Orthoptics,2219
+S92000003,T3,Mental health nursing,15
+SB0801,A2,Cardiology,7868
+SB0801,A7,Dermatology,94
+SB0801,AQ,Respiratory Medicine,1852
+SB0801,C1,General Surgery,1178
+SB0801,C3,Anaesthetics,272
+SB0801,C4,Cardiothoracic Surgery,10106
+SB0801,C7,Ophthalmology,24814
+SB0801,C8,Trauma and Orthopaedic Surgery,18142

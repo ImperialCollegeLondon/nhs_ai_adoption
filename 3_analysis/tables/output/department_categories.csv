@@ -1,0 +1,35 @@
+group,department,instances,deployed_instances,organisations_deployed
+Clinical specialty,Radiology,204,155,86
+Clinical specialty,Stroke,42,41,39
+Clinical specialty,Emergency department,28,15,12
+Clinical specialty,Cardiology,19,17,15
+Clinical specialty,Pathology,17,11,11
+Clinical specialty,Radiotherapy,17,15,12
+Clinical specialty,Dermatology,16,12,12
+Clinical specialty,Paediatrics,12,4,4
+Clinical specialty,Respiratory,10,3,3
+Clinical specialty,Endoscopy,9,8,8
+Clinical specialty,Ophthalmology,9,1,1
+Clinical specialty,Surgery,8,1,1
+Clinical specialty,Oncology,6,0,0
+Clinical specialty,Orthopaedics,5,2,2
+Clinical specialty,Urology,4,2,2
+Clinical specialty,Genetics,3,0,0
+Clinical specialty,Maternity,3,0,0
+Clinical specialty,Neurology,3,1,1
+Clinical specialty,Anaesthetics,2,0,0
+Clinical specialty,Dental,2,1,1
+Clinical specialty,Rheumatology,2,0,0
+Clinical specialty,Gastroenterology,1,1,1
+Clinical specialty,Haematology,1,1,1
+Clinical specialty,Histology,1,1,1
+Clinical specialty,ICU,1,0,0
+Clinical specialty,Neurosurgery,1,0,0
+Clinical specialty,Phlebotomy,1,0,0
+Virtual wards,Virtual wards,3,2,2
+Organisation-wide,Organisation-wide,121,65,48
+Corporate,Administrative,47,24,21
+Corporate,Education,2,0,0
+Corporate,Human Resources,1,1,1
+Corporate,Research and development,1,1,1
+Unknown,Unknown,22,14,3

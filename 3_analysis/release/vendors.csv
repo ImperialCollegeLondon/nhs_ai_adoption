@@ -1,0 +1,142 @@
+﻿vendor,country,creator_types,n_products,products,n_organisations,n_deployed,n_in_development
+33n,United Kingdom,commercial,1,CLEARNotes,6,1,5
+3Mensio,Netherlands,commercial,1,3Mensio,1,1,0
+42 Technology,United Kingdom,commercial,1,Neocam,1,0,1
+ARTIQ,Belgium,commercial,1,ARTIQ,1,0,1
+AZmed,France,commercial,1,AZmed Rayvolve,2,2,0
+Accurx,United Kingdom,commercial,1,Accurx Scribe,3,1,2
+Acquillant,China,commercial,1,OMOM VueSmart,1,1,0
+Agfa HealthCare,Belgium,commercial,1,AGFA Imaging,1,1,0
+Aidence,Netherlands,commercial,1,Aidence Veye,12,12,0
+Aidoc,Israel,commercial,1,Aidoc,3,2,1
+Alder Hey,United Kingdom,in-house,4,AlderHey_AICoding | AlderHey_Admissions | AlderHey_ED | AlderHey_WNB,1,3,1
+Augnito,India,commercial,1,Omni AI Scribe,1,0,1
+Axana,United Kingdom,commercial,1,NextGen MDT,1,0,1
+Beamtree,Australia,commercial,1,Beamtree RippleDown,1,1,0
+Bering,United Kingdom,commercial,1,BraveNGT,1,0,1
+Blackford Analysis,United Kingdom,commercial,1,Blackford,1,1,0
+BodyVision,Israel,commercial,1,Lung Vision,1,1,0
+Brainlab,Germany,commercial,1,Elements,1,0,1
+Brainomix,United Kingdom,commercial,1,Brainomix e-Stroke,34,34,0
+C2-Ai (Camgenium),United Kingdom,commercial,1,C2-Ai,3,2,1
+CO2 Analytics,United States,commercial,1,CO2 AI,1,1,0
+CTMUHB,United Kingdom,in-house,4,CTMUHB_CCLLM | CTMUHB_EDAttendancePrediction | CTMUHB_LLM | CTMUHB_LibreAutoCoder,1,4,0
+Cambridge University Hospitals,United Kingdom,in-house,1,OSAIRIS,1,1,0
+Canon Medical Systems,Japan,commercial,2,Canon | Computed tomography,2,2,0
+Cardiff,United Kingdom,in-house,1,Cardiff_Scoliosis,1,0,1
+Cascader Limited,United Kingdom,commercial,1,Cascader AI Platform,1,0,1
+Chelsea & Westminster,United Kingdom,in-house,5,CW_AutomatedDischargeSummary | CW_Dora | CW_NeoAI | CW_OcciAI | CW_PIPPRA,1,0,5
+Circle Cardiovascular Imaging,Canada,commercial,1,Circle AI,1,1,0
+CogStack,United Kingdom,in-house,1,CogStack,2,1,1
+Current Health,United Kingdom,commercial,1,Current Health Remote Monitoring,1,1,0
+Cydar Medical,United Kingdom,commercial,1,Cydar,1,1,0
+DALS,United Kingdom,commercial,1,Helptalk,1,0,1
+Deep Medical,United Kingdom,commercial,1,Deep Medical,1,1,0
+DeepHealth,United States,commercial,2,Deephealth | Kheiron Mia,6,5,1
+DentalWings,Canada,commercial,1,CoDiagnostiX,1,1,0
+Deontics,United Kingdom,commercial,1,Deontics,1,1,0
+Dictate IT,United Kingdom,commercial,1,DictateIT,2,1,1
+Doccla,United Kingdom,commercial,1,Doccla Virtual Ward Platform,2,1,1
+Dosium,United Kingdom,commercial,1,Dosium,1,0,1
+DrDoctor (VitalHub),United Kingdom,commercial,1,DrDoctor,4,3,1
+ESNEFT,United Kingdom,in-house,1,ESNEFT_DNAPredictor,1,0,1
+Eolas,United Kingdom,commercial,1,Eolas Medical,2,1,1
+Epic Systems,United States,commercial,3,Encompass (Epic EHR) | Epic Nebula ADS | Epic Nebula DNA,6,5,2
+Epro,United Kingdom,commercial,1,Epro Scribe,1,0,1
+Etiometry,United States,commercial,1,Etiometry,1,0,1
+Eyeonic,Australia,commercial,1,Eyeonic,1,0,1
+Feops,Belgium,commercial,1,Feops HEARTguide,1,1,0
+Fraiya,United Kingdom,commercial,1,FraiyaScan,3,0,3
+Freshworks,United States,commercial,1,Freshservice AI agent,1,1,0
+G2 Speech,Netherlands,commercial,1,SpeechAmbient,1,0,1
+GE Healthcare,United States,commercial,2,GE Apex | GE Healthcare Aurora SPECT/CT* gamma camera,2,2,0
+GSTT,United Kingdom,in-house,8,GSTT_AutoSegCT | GSTT_Dental | GSTT_DidNotAttend | GSTT_EndominerAI | GSTT_OsteoAI | GSTT_OsteoHand | GSTT_ScaphX | GSTT_Spirometry,1,3,5
+Gleamer,France,commercial,2,Gleamer BoneAge | Gleamer BoneView,13,7,7
+Google DeepMind,United Kingdom,commercial,1,DeepMind AI / RETFound,1,0,1
+HLH Group,United Kingdom,commercial,1,HLH Lung Cancer Screening Programme,1,1,0
+Harrison.ai (Annalise.ai),Australia,commercial,2,Annalise CT Brain | Annalise CXR,30,27,7
+HeartFlow,United States,commercial,1,HeartFlow FFRCT,14,13,1
+Heidi Health,Australia,commercial,1,Heidi Health,14,2,12
+IBM,United States,commercial,2,IBM AWS Citizen Engagement Model | IBM Celonis,1,0,2
+ICHT,United Kingdom,in-house,1,ICHT_DidNotAttend,1,0,1
+Ibex Innovations,United Kingdom,commercial,1,Ibex BoneDensity,1,0,1
+Ibex Medical Analytics,Israel,commercial,1,Ibex Galen,9,7,2
+Illumina (Emedgene),United States,commercial,1,Emedgene,1,0,1
+InPhase,United Kingdom,commercial,1,InPhase AI Summarisation,1,0,1
+Indica,United States,commercial,1,Halo PD-L1 AI,1,0,1
+Intersystems,United States,commercial,1,TAPFLO (TrakCare Artificial Intelligence Patient Flow Optimisation),1,0,1
+Isansys Lifecare,United Kingdom,commercial,1,Patient Status Engine (PSE),1,1,0
+Jigsaw Medical,United Kingdom,commercial,1,Jigsaw AI Clinical Coding,2,0,2
+Kiestra,Netherlands,commercial,1,MRSA Application,1,1,0
+King's College London,United Kingdom,university,1,MIDI brain MRI,1,0,1
+Koios,United States,commercial,1,Koios Thyroid,1,0,1
+Krisp Technologies Inc.,United States,commercial,1,Krisp AI Meeting Assistant,1,0,1
+Lancashire Teaching Hospital,United Kingdom,in-house,1,Lancashire_LLM,1,0,1
+Lucida Medical,United Kingdom,commercial,1,Lucida Medical Pi,6,3,3
+Lunit,South Korea,commercial,2,Lunit INSIGHT CXR | Lunit INSIGHT MMG,2,0,2
+Lyrebird Health,Australia,commercial,1,Lyrebird AI Scribe,2,1,1
+MBI Health,United Kingdom,commercial,1,Luna Rova,2,1,1
+MIM Software,United States,commercial,2,Lesion ID Pro | MIM,2,1,1
+MVision AI,Finland,commercial,1,MVision AI,3,2,1
+MWL,United Kingdom,in-house,1,MWL_Homecare_AI,1,0,1
+Mediaire,Germany,commercial,1,Mediaire mdprostate,1,1,0
+Medtronic,Ireland,commercial,2,GI Genius | UNiD Hub Adaptive Spine Intelligence,7,5,2
+Medwise AI,United Kingdom,commercial,1,MedwiseAI,1,0,1
+Metalynx,United Kingdom,commercial,1,AIVAL,1,0,1
+Microsoft,United States,commercial,6,Foundry IQ | GitHub Copilot | Microsoft Copilot | Microsoft Dragon Copilot | Microsoft Dragon Medical One | Microsoft Teams Premium,69,48,29
+Mobius MD,United States,commercial,1,Mobius,1,1,0
+MyCardium,United Kingdom,commercial,1,1CMR,1,0,1
+Netcall,United Kingdom,commercial,2,Converse CX | Netcall DNA Predictor,2,1,1
+Nicolab,Netherlands,commercial,1,StrokeViewer,1,0,1
+Nue Health,United Kingdom,commercial,1,Nue Health,2,1,1
+Olympus,Japan,commercial,1,ENDO-AID CADe,2,2,0
+Optellum,United Kingdom,commercial,1,Optellum VNC,1,0,1
+Oracle,United States,commercial,1,Oracle Clinical AI Agent,4,0,4
+Otter.ai,United States,commercial,1,OtterAI,1,1,0
+Owkin,France,commercial,1,Owkin BRCA Detection Tool,1,0,1
+Paige AI,United States,commercial,1,Paige Prostate,2,2,0
+PainChek,Australia,commercial,1,PainChek,1,0,1
+Panakeia,United Kingdom,commercial,1,PanProfiler Breast,1,0,1
+Pangaea Data,United Kingdom,commercial,1,Pallux,1,0,1
+Philips,Netherlands,commercial,1,SmartSpeed,2,2,0
+Pontiro,United Kingdom,commercial,1,Pontiro Pilot,1,0,1
+Primum Digital Ltd,United Kingdom,commercial,1,CrossCover,1,1,0
+QioT,United Kingdom,commercial,1,Childhood Asthma Management,1,0,1
+Quantium,Australia,commercial,1,Quail,1,0,1
+Questar,Israel,commercial,1,TrafficLog Fleet Telematics,1,1,0
+Quibim,Spain,commercial,1,QP-Prostate,1,0,1
+Qure.ai,India,commercial,2,Qure.ai qCT | Qure.ai qXR,15,12,3
+Radformation,United States,commercial,2,Limbus Contour | RadFormation,4,4,0
+Radiobotics,Denmark,commercial,1,RBfracture,9,3,6
+RapidAI (iSchemaView),United States,commercial,1,RapidAI,15,15,0
+RaySearch Laboratories,Sweden,commercial,1,RayStation auto-segmentation,1,1,0
+RetInSight GmbH,Austria,commercial,1,Retinsight,1,0,1
+Rotherham,United Kingdom,in-house,2,Rotherham_AIHub | Rotherham_AIPatientSummaries,1,1,1
+Royal Cornwall,United Kingdom,in-house,1,RoyalCornwall_CARES,1,0,1
+Royal Papworth,United Kingdom,in-house,1,Papworth_CFMonitoring,1,0,1
+Royal United Hospitals Bath,United Kingdom,in-house,1,RUBath_CTPA,1,0,1
+Sanome,United Kingdom,commercial,2,Sanome Digital Twin | Sanome MEMORI,2,0,2
+Siemens Healthineers,Germany,commercial,1,Siemens Deep Resolve,2,2,0
+SimConverse,Australia,commercial,1,SimConverse,2,0,2
+SimFlow,United Kingdom,commercial,1,SimFlow,1,0,1
+Skin Analytics,United Kingdom,commercial,1,Skin Analytics DERM,15,12,3
+Smart Soft Healthcare,Bulgaria,commercial,1,CoLumbo,1,0,1
+Solventum,United States,commercial,1,Follow Up Finder,1,1,0
+Somerset,United Kingdom,in-house,1,Somerset_EDAdmissionPrediction,1,0,1
+Stryker,United States,commercial,1,BluePrint,1,1,0
+Synthesia Limited,United Kingdom,commercial,1,Synthesia,1,1,0
+System C,United Kingdom,commercial,2,CareFlow Ambient AI | CareFlow Vitals,3,2,2
+T-Pro,Ireland,commercial,1,T-Pro,3,1,2
+The Christie,United Kingdom,in-house,1,Christie_AutoContouring,1,1,0
+The Evidence Company,United Kingdom,commercial,1,The Evidence Company Agent,1,0,1
+Tortus AI,United Kingdom,commercial,1,TORTUS AI Scribe,2,1,1
+UCLH,United Kingdom,in-house,1,MiADE,1,1,0
+Ufonia,United Kingdom,commercial,1,Ufonia Dora,4,2,2
+Ultromics,United Kingdom,commercial,1,EchoGo,1,1,0
+University of Essex,United Kingdom,university,2,ESNEFT_OutpatientScheduler | ESNEFT_TheatreScheduler,1,0,2
+Visiana (BoneXpert),Denmark,commercial,1,BoneXpert,10,10,0
+Visiopharm,Denmark,commercial,2,Ki67 APP | Qualitopix,1,0,2
+West Hertfordshire,United Kingdom,in-house,1,WestHerts_DischargeAI,1,0,1
+contextflow,Austria,commercial,1,Context Flow ADVANCE Chest CT,1,0,1
+deepc,Germany,commercial,1,deepcOS,7,6,1
+imagicle,Italy,commercial,1,iMagicle,1,0,1

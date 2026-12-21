@@ -1,0 +1,30 @@
+column,description
+org_name,Organisation surveyed
+nation,"England, Scotland, Wales or Northern Ireland"
+ods_code,NHS ODS code (England; most devolved organisations have none)
+org_type,NHS England acute typology (Small/Medium/Large/Teaching/Specialist/Multi-Service); devolved organisations assigned by the authors on the same scheme
+responded,1 if the organisation answered the FOI request
+foi_outcome,Outcome of the FOI request: responded (including partial replies); refused: cost limit (section 12 of the FOI Act); refused: cybersecurity; no reply
+num_ai_deployed,"AI systems deployed, from the FOI response and public sources; blank for non-responders"
+num_ai_in_development,"AI systems in development, including pilots; blank for non-responders"
+q4_patient_data_used_for_training,"Item 4. Local patient data used to train or fine-tune AI: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q5_patient_data_collected_for_training,"Item 5. Patient data collected specifically to train AI: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q6_patient_data_shared_with_third_parties,"Item 6. Patient data shared, or planned to be shared, with third-party developers: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q8_ppi_before_deployment,"Item 8. Patient or public engagement before deployment: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q9_ppi_ongoing,"Item 9. Ongoing patient or public engagement: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q10_named_responsibility_for_ai,"Item 10. A named role, team or committee responsible for AI: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q11a_policy_ai_use,"Item 11a. Governance policy covering AI use: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q11b_policy_performance_evaluation,"Item 11b. Governance policy covering evaluation after deployment: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+q11c_policy_bias_monitoring,"Item 11c. Governance policy covering monitoring for bias: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+governance_score,"Number of the three AI governance policies in place, 0-3 (items 11a-c); blank if none was answered"
+beds,Average daily available overnight beds (England KH03 Q3 2025/26) or the devolved nation's published count; see beds_source
+beds_source,"Source of the bed count: England KH03 or the devolved nation's own publication, which count beds differently"
+league_score,"NHS England acute league table composite score, Q2 2025/26 (LOWER is better); England acute trusts only"
+league_rank,League-table rank (1 = best)
+league_segment,NHS Oversight Framework segment (1 best to 5)
+dma_2025,2025 Digital Maturity Assessment overall score (England only)
+n_departments_with_ai,"Number of department categories with a deployed system, counting Organisation-wide as one; unspecified departments are left out"
+departments_with_ai,Names of the departments counted in n_departments_with_ai
+n_ai_organisation_wide,Deployed systems used organisation-wide
+n_ai_department_specific,Deployed systems tied to a specific department (not organisation-wide)
+ai_per_department_with_ai,"n_ai_department_specific divided by the number of departments with AI, excluding Organisation-wide; blank if none"

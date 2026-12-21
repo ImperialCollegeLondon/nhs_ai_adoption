@@ -1,0 +1,27 @@
+org_name,nation,beds,period,source
+Belfast,Northern Ireland,2188.9,Apr 2022-Mar 2023,"DoH NI Hospital Statistics inpatient and day case activity 2024/25, pre-encompass tables"
+Northern,Northern Ireland,1039.7,Apr 2022-Mar 2023,"DoH NI Hospital Statistics inpatient and day case activity 2024/25, pre-encompass tables"
+South Eastern,Northern Ireland,1036.1,Apr 2022-Mar 2023,"DoH NI Hospital Statistics inpatient and day case activity 2024/25, pre-encompass tables"
+Southern,Northern Ireland,955.1,Apr 2022-Mar 2023,"DoH NI Hospital Statistics inpatient and day case activity 2024/25, pre-encompass tables"
+Western,Northern Ireland,907.1,Apr 2022-Mar 2023,"DoH NI Hospital Statistics inpatient and day case activity 2024/25, pre-encompass tables"
+Ayrshire and Arran,Scotland,1370.5,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Borders,Scotland,352.5,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Dumfries and Galloway,Scotland,621.2,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Fife,Scotland,1140.5,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Forth Valley,Scotland,1172.7,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Grampian,Scotland,1694.3,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Greater Glasgow and Clyde,Scotland,5445.8,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Highland,Scotland,1007.6,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Lanarkshire,Scotland,1982.9,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Lothian,Scotland,2992.9,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Orkney,Scotland,50.0,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Shetland,Scotland,48.1,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Tayside,Scotland,1664.1,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Western Isles,Scotland,95.1,Oct-Dec 2025,"PHS NHS Beds information in Scotland, quarterly (resource modified 2026-05-26)"
+Aneurin Bevan,Wales,1829.6,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)
+Betsi Cadwaladr,Wales,2171.3,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)
+Cardiff and Vale,Wales,1794.1,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)
+Cwm Taf Morgannwg,Wales,1786.0,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)
+Hywel Dda,Wales,1175.0,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)
+Powys,Wales,195.8,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)
+Swansea Bay,Wales,1463.1,Apr 2023-Mar 2024,StatsWales HLTH0310 (figures revised January 2025)

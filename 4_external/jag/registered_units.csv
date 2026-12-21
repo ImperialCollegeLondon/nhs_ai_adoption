@@ -1,0 +1,509 @@
+Country,Region,Sector,Adult/Paediatric,Type of service,Organisation,Service,Sites,Service.1,Status
+England,East of England,Acute / large,Adult,Not set,Bedfordshire Hospitals NHS Foundation Trust,Bedford Hospital,,Bedford Hospital,Accredited
+England,East of England,Acute / large,Adult,Not set,Bedfordshire Hospitals NHS Foundation Trust,Luton & Dunstable Hospital,,Luton & Dunstable Hospital,Accredited
+England,East of England,Acute / large,Adult,Not set,Cambridge University Hospitals NHS Foundation Trust,Addenbrooke's Hospital,,Addenbrooke's Hospital,Accredited
+England,East of England,Acute / large,Paediatric,Not set,Cambridge University Hospitals NHS Foundation Trust,Addenbrooke's Hospital - paediatrics,,Addenbrooke's Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,Cambridge University Hospitals NHS Foundation Trust,NIHR Cambridge Clinical Research Facility,,NIHR Cambridge Clinical Research Facility,Deferred
+England,East of England,Independent non-acute,Adult,Not set,Chartwell Private Hospitals Ltd,Chartwell Private Hospital,,Chartwell Private Hospital,Not awarded
+England,East of England,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle St Edmunds Hospital,,Circle St Edmunds Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Saxon Clinic,,Circle The Saxon Clinic,Accredited
+England,East of England,Acute / large,Adult,Not set,East And North Hertfordshire Teaching NHS Trust,East and North Hertfordshire NHS Trust,"Lister Hospital, Queen Elizabeth I I Hospital",East and North Hertfordshire NHS Trust  Lister HospitalQueen Elizabeth I I Hospital,Accredited
+England,East of England,Non-acute / small,Adult,Not set,East Suffolk And North Essex NHS Foundation Trust,Clacton Community Diagnostic Centre,,Clacton Community Diagnostic Centre,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,East Suffolk And North Essex NHS Foundation Trust,Colchester General Hospital,,Colchester General Hospital,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,East Suffolk And North Essex NHS Foundation Trust,Ipswich Hospital,,Ipswich Hospital,Not awarded
+England,East of England,Independent non-acute,Adult,Not set,Eastwood Endoscopy Centre,Eastwood Community Endoscopy Centre,,Eastwood Community Endoscopy Centre,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Inhealth Limited,Braintree Community Hospital,,Braintree Community Hospital,Accredited
+England,East of England,Acute / large,Adult,Not set,James Paget University Hospitals NHS Foundation Trust,James Paget Hospital,,James Paget Hospital,Accredited
+England,East of England,Acute / large,Adult,Not set,Mid And South Essex NHS Foundation Trust,Basildon University Hospital,,Basildon University Hospital,Accredited
+England,East of England,Acute / large,Adult,Not set,Mid And South Essex NHS Foundation Trust,Broomfield Hospital,,Broomfield Hospital,Accredited
+England,East of England,Acute / large,Adult,Not set,Mid And South Essex NHS Foundation Trust,Southend Hospital,,Southend Hospital,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,Milton Keynes University Hospital NHS Foundation Trust,Milton Keynes Hospital,,Milton Keynes Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Nexendo Healthcare,Peterborough Community Endoscopy,,Peterborough Community Endoscopy,Accredited
+England,East of England,Acute / large,Adult,Not set,Norfolk And Norwich University Hospitals NHS Foundation Trust,Norfolk & Norwich University Hospital,,Norfolk & Norwich University Hospital,Undergoing JAG onsite assessment
+England,East of England,Acute / large,Paediatric,Not set,Norfolk And Norwich University Hospitals NHS Foundation Trust,Norfolk & Norwich University Hospital - paediatrics,,Norfolk & Norwich University Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,North West Anglia NHS Foundation Trust,Hinchingbrooke Hospital,,Hinchingbrooke Hospital,Deferred
+England,East of England,Acute / large,Adult,Not set,North West Anglia NHS Foundation Trust,Peterborough City Hospital,,Peterborough City Hospital,Deferred
+England,East of England,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Brentwood Hospital,,Nuffield Health Brentwood Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Cambridge Hospital,,Nuffield Health Cambridge Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Ipswich Hospital,,Nuffield Health Ipswich Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,OSD Healthcare,One Stop Healthcare,,One Stop Healthcare,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Blakelands NHS Treatment Centre,,Blakelands NHS Treatment Centre,Undergoing self-assessment/not assessed
+England,East of England,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Oaks Hospital,,Oaks Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Pinehill Hospital,,Pinehill Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Rivers Hospital,,Rivers Hospital,Accredited
+England,East of England,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Cambridge Lea Hospital,,Spire Cambridge Lea Hospital,Undergoing self-assessment/not assessed
+England,East of England,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Harpenden,,Spire Harpenden,Undergoing self-assessment/not assessed
+England,East of England,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Hartswood Hospital,,Spire Hartswood Hospital,Undergoing self-assessment/not assessed
+England,East of England,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Norwich,,Spire Norwich,Undergoing JAG onsite assessment
+England,East of England,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Wellesley Hospital,,Spire Wellesley Hospital,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,The Princess Alexandra Hospital NHS Trust,Princess Alexandra Hospital,,Princess Alexandra Hospital,Not awarded
+England,East of England,Acute / large,Adult,Not set,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",North Cambridgeshire and Queen Elizabeth Hospitals,"North Cambridgeshire Hospital, The Queen Elizabeth Hospital, King's Lynn","North Cambridgeshire and Queen Elizabeth Hospitals  North Cambridgeshire HospitalThe Queen Elizabeth Hospital, King's Lynn",Accredited
+England,East of England,Acute / large,Adult,Not set,West Hertfordshire Teaching Hospitals NHS Trust,Hemel Hempstead and Watford General Hospitals,"Hemel Hempstead Hospital, Watford General Hospital",Hemel Hempstead and Watford General Hospitals  Hemel Hempstead HospitalWatford General Hospital,Accredited
+England,East of England,Acute / large,Paediatric,Not set,West Hertfordshire Teaching Hospitals NHS Trust,Watford General Hospital - paediatrics,,Watford General Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,East of England,Acute / large,Adult,Not set,West Suffolk NHS Foundation Trust,West Suffolk Hospital,,West Suffolk Hospital,Deferred
+England,London,Acute / large,Adult,Not set,"Barking, Havering And Redbridge University Hospitals NHS Trust",Queen's and King George Hospitals,"King George Hospital, Queen's Hospital",Queen's and King George Hospitals  King George HospitalQueen's Hospital,Accredited
+England,London,Non-acute / small,Adult,Not set,Barts Health NHS Trust,Mile End Hospital,,Mile End Hospital,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Barts Health NHS Trust,Newham University Hospital,,Newham University Hospital,Undergoing self-assessment/not assessed
+England,London,Acute / large,Paediatric,Not set,Barts Health NHS Trust,Paediatric Endoscopy Service at Royal London,,Paediatric Endoscopy Service at Royal London,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Barts Health NHS Trust,Royal London Hospital,,Royal London Hospital,Accredited
+England,London,Acute / large,Adult,Not set,Barts Health NHS Trust,Whipps Cross University Hospital,,Whipps Cross University Hospital,Deferred
+England,London,Independent non-acute,Adult,Not set,Bupa Group,BUPA Cromwell Hospital,,BUPA Cromwell Hospital,Deferred
+England,London,Independent non-acute,Paediatric,Not set,Bupa Group,BUPA Cromwell Hospital - paediatrics,,BUPA Cromwell Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,Chase Lodge Health LTD,Chase Lodge Hospital Endoscopy Service,,Chase Lodge Hospital Endoscopy Service,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Chelsea And Westminster Hospital NHS Foundation Trust,Chelsea & Westminster Hospital,,Chelsea & Westminster Hospital,Accredited
+England,London,Independent non-acute,Paediatric,Not set,Chelsea And Westminster Hospital NHS Foundation Trust,Chelsea & Westminster Hospital - paediatric,,Chelsea & Westminster Hospital - paediatric,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Chelsea And Westminster Hospital NHS Foundation Trust,West Middlesex University Hospital,,West Middlesex University Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Blackheath Hospital,,Circle Blackheath Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Hendon Hospital,,Circle Hendon Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Kings Oak Hospital,,Circle Kings Oak Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Shirley Oaks Hospital,,Circle Shirley Oaks Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Clementine Churchill Hospital,,Circle The Clementine Churchill Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The London Independent Hospital,,Circle The London Independent Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,"Cleveland Clinic London, Ltd",Cleveland Clinic,,Cleveland Clinic,Accredited
+England,London,Independent non-acute,Adult,Not set,Community Health and Eyecare Ltd,CHEC Ilford,,CHEC Ilford,Undergoing self-assessment/not assessed
+England,London,Non-acute / small,Adult,Not set,Cora Health Diagnostics,West London Clinic,,West London Clinic,Accredited
+England,London,Acute / large,Adult,Not set,Croydon Health Services NHS Trust,Croydon University Hospital,,Croydon University Hospital,Undergoing JAG onsite assessment
+England,London,Acute / large,Adult,Not set,Epsom And St Helier University Hospitals NHS Trust,Epsom & St Helier Hospitals,"St Helier Hospital, Epsom Hospital",Epsom & St Helier Hospitals  Epsom HospitalSt Helier Hospital,Accredited
+England,London,Acute / large,Paediatric,Not set,Epsom And St Helier University Hospitals NHS Trust,Epsom & St Helier Hospitals - Paediatrics,"Epsom Hospital - Paediatrics, St Helier Hospital - Paediatrics",Epsom & St Helier Hospitals - Paediatrics  Epsom Hospital - PaediatricsSt Helier Hospital - Paediatrics,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,Epsomedical Group,Epsomedical Limited,"Cobham Day Surgery Hospital, Epsom Day Surgery Limited",Epsomedical Limited  Cobham Day Surgery HospitalEpsom Day Surgery Limited,Deferred
+England,London,Acute / large,Paediatric,Not set,Great Ormond Street Hospital For Children NHS Foundation Trust,Great Ormond Street Hospital Central London Site,,Great Ormond Street Hospital Central London Site,Undergoing self-assessment/not assessed
+England,London,Acute / large,Paediatric,Not set,Guy'S And St Thomas' NHS Foundation Trust,Evelina London Children's Hospital,,Evelina London Children's Hospital,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Guy'S And St Thomas' NHS Foundation Trust,Guy's Hospital,,Guy's Hospital,Not awarded
+England,London,Acute / large,Adult,Not set,Guy'S And St Thomas' NHS Foundation Trust,St Thomas' Hospital,,St Thomas' Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,HCA International,London Bridge Hospital,,London Bridge Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,HCA International,The Lister Hospital,,The Lister Hospital,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,HCA International,The Princess Grace Hospital,,The Princess Grace Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,HCA International,The Wellington Hospital,,The Wellington Hospital,Deferred
+England,London,Acute / large,Adult,Not set,Homerton Healthcare NHS Foundation Trust,Homerton University Hospital,,Homerton University Hospital,Accredited
+England,London,Acute / large,Adult,Not set,Imperial College Healthcare NHS Trust,Imperial College Healthcare NHS Trust Service,"St Mary's Hospital (HQ), Charing Cross Hospital, Hammersmith Hospital",Imperial College Healthcare NHS Trust Service  Charing Cross HospitalHammersmith HospitalSt Mary's Hospital (HQ),Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,King's College Hospital NHS Foundation Trust,King's College Hospital,,King's College Hospital,Accredited
+England,London,Acute / large,Paediatric,Not set,King's College Hospital NHS Foundation Trust,King's College Hospital - paediatrics,,King's College Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,King's College Hospital NHS Foundation Trust,"Princess Royal University Hospital, Farnborough",,"Princess Royal University Hospital, Farnborough",Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Kingston And Richmond NHS Foundation Trust,Kingston Hospital,,Kingston Hospital,Accredited
+England,London,Non-acute / small,Adult,Not set,Leeds And York Partnership NHS Foundation Trust,The Grange Medical Centre,,The Grange Medical Centre,Accredited
+England,London,Acute / large,Adult,Not set,Lewisham And Greenwich NHS Trust,"Queen Elizabeth Hospital, Woolwich",,"Queen Elizabeth Hospital, Woolwich",Accredited
+England,London,Acute / large,Adult,Not set,Lewisham And Greenwich NHS Trust,University Hospital Lewisham,,University Hospital Lewisham,Accredited
+England,London,Acute / large,Paediatric,Not set,Lewisham And Greenwich NHS Trust,University Hospital Lewisham - paediatrics,,University Hospital Lewisham - paediatrics,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,London North West University Healthcare NHS Trust,London North West University Healthcare NHS Trust,"Ealing Hospital, Central Middlesex Hospital, St Marks Hospital",London North West University Healthcare NHS Trust  Central Middlesex HospitalEaling HospitalSt Marks Hospital,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Paediatric,Not set,London North West University Healthcare NHS Trust,Paediatric Gastroenterology,,Paediatric Gastroenterology,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,Lycahealth Limited,Orpington Endoscopy Centre,,Orpington Endoscopy Centre,Undergoing JAG onsite assessment
+England,London,Independent non-acute,Adult,Not set,Mayo Clinic Healthcare,Mayo Clinic,,Mayo Clinic,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Highgate Hospital,,Nuffield Health Highgate Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Parkside Hospital,,Nuffield Health Parkside Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health The Holly Hospital,,Nuffield Health The Holly Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,OneWelbeck Endoscopy Centre,OneWelbeck Endoscopy Centre,,OneWelbeck Endoscopy Centre,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,OneWelbeck Surgery Centre,OneWelbeck Surgery Centre,,OneWelbeck Surgery Centre,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,"Practice Plus Group Hospital, Ilford",,"Practice Plus Group Hospital, Ilford",Accredited
+England,London,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Ashtead Hospital,,Ashtead Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,North Downs Hospital,,North Downs Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Springfield Hospital,,Springfield Hospital,Accredited
+England,London,Acute / large,Adult,Not set,Royal Free London NHS Foundation Trust,Chase Farm Hospital,,Chase Farm Hospital,Undergoing self-assessment/not assessed
+England,London,Non-acute / small,Adult,Not set,Royal Free London NHS Foundation Trust,Finchley Memorial Hospital - Community Diagnostic Centre - Endoscopy,,Finchley Memorial Hospital - Community Diagnostic Centre - Endoscopy,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Royal Free London NHS Foundation Trust,North Middlesex Hospital,,North Middlesex Hospital,Not awarded
+England,London,Acute / large,Adult,Not set,Royal Free London NHS Foundation Trust,Royal Free Hospital,,Royal Free Hospital,Not awarded
+England,London,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Bushey Hospital,,Spire Bushey Hospital,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Claremont Hospital,,Spire Claremont Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Spire Healthcare,Spire London East Hospital,,Spire London East Hospital,Accredited
+England,London,Independent non-acute,Adult,Not set,Spire Healthcare,Spire St Anthony's Hospital,,Spire St Anthony's Hospital,Undergoing self-assessment/not assessed
+England,London,Non-acute / small,Adult,Not set,St George's University Hospitals NHS Foundation Trust,Queen Mary's Hospital - Roehampton,,Queen Mary's Hospital - Roehampton,Accredited
+England,London,Acute / large,Adult,Not set,St George's University Hospitals NHS Foundation Trust,St George's Hospital (Tooting),,St George's Hospital (Tooting),Undergoing JAG onsite assessment
+England,London,Acute / large,Paediatric,Not set,St George's University Hospitals NHS Foundation Trust,St George's Hospital (Tooting) - paediatrics,,St George's Hospital (Tooting) - paediatrics,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,St John And St Elizabeth Hospital,St John and St Elizabeth Hospital,,St John and St Elizabeth Hospital,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,The Hillingdon Hospitals NHS Foundation Trust,Hillingdon Hospital,,Hillingdon Hospital,Undergoing self-assessment/not assessed
+England,London,Independent non-acute,Adult,Not set,The London Clinic,The London Clinic,,The London Clinic,Accredited
+England,London,Independent non-acute,Adult,Not set,The New Victoria Hospital Limited,New Victoria Hospital,,New Victoria Hospital,Accredited
+England,London,Acute / large,Adult,Not set,The Royal Marsden NHS Foundation Trust,The Royal Marsden Hospital,"The Royal Marsden Hospital (London), The Royal Marsden Hospital (Sutton)",The Royal Marsden Hospital  The Royal Marsden Hospital (London)The Royal Marsden Hospital (Sutton),Undergoing JAG onsite assessment
+England,London,Acute / large,Adult,Not set,University College London Hospitals NHS Foundation Trust,University College Hospital,,University College Hospital,Undergoing self-assessment/not assessed
+England,London,Acute / large,Adult,Not set,Whittington Health NHS Trust,Whittington Hospital,,Whittington Hospital,Accredited
+England,Midlands,Acute / large,Paediatric,Not set,Birmingham Women's And Children's NHS Foundation Trust,Birmingham Children's Hospital,,Birmingham Children's Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Cedar Park Healthcare,Cedar Park Healthcare,,Cedar Park Healthcare,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,Chesterfield Royal Hospital NHS Foundation Trust,Chesterfield Royal Hospital,,Chesterfield Royal Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Droitwich Spa Hospital,,Circle Droitwich Spa Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Meriden Hospital,,Circle The Meriden Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Park Hospital,,Circle The Park Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Priory Hospital,,Circle The Priory Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Three Shires Hospital,,Circle Three Shires Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Community Health and Eyecare Ltd,CHEC Endoscopy Nottingham,,CHEC Endoscopy Nottingham,Accredited
+England,Midlands,Acute / large,Adult,Not set,George Eliot Hospital NHS Trust,George Eliot Hospital,,George Eliot Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,HCA International,The Harborne Hospital,,The Harborne Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Inhealth Limited,InHealth North Solihull Community Diagnostic Centre (CDC),,InHealth North Solihull Community Diagnostic Centre (CDC),Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,Kettering General Hospital NHS Foundation Trust,Kettering General Hospital,,Kettering General Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,Northampton General Hospital NHS Trust,Northampton General Hospital (Acute),,Northampton General Hospital (Acute),Accredited
+England,Midlands,Acute / large,Paediatric,Not set,Nottingham University Hospitals NHS Trust,Nottingham Children's Hospital,,Nottingham Children's Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Non-acute / small,Adult,Not set,Nottingham University Hospitals NHS Trust,Nottingham UH service,"Nottingham NHS Treatment Centre, Nottingham University Hospitals NHS Trust - City Campus",Nottingham UH service  Nottingham NHS Treatment CentreNottingham University Hospitals NHS Trust - City Campus,Accredited
+England,Midlands,Acute / large,Adult,Not set,Nottingham University Hospitals NHS Trust,Queen's Medical Centre,,Queen's Medical Centre,Undergoing JAG onsite assessment
+England,Midlands,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Derby Hospital,,Nuffield Health Derby Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Hereford Hospital,,Nuffield Health Hereford Hospital,Undergoing JAG onsite assessment
+England,Midlands,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health North Staffordshire Hospital,,Nuffield Health North Staffordshire Hospital,Deferred
+England,Midlands,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Shrewsbury Hospital,,Nuffield Health Shrewsbury Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Warwickshire Hospital,,Nuffield Health Warwickshire Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Wolverhampton Hospital,,Nuffield Health Wolverhampton Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,Birmingham Hospital Edgbaston,,Birmingham Hospital Edgbaston,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Beacon Park Hospital,,Beacon Park Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Boston West and Fitzwilliam Hospitals service,"Fitzwilliam Hospital, Boston West Hospital",Boston West and Fitzwilliam Hospitals service  Boston West HospitalFitzwilliam Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Nottingham Woodthorpe Hospital,,Nottingham Woodthorpe Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,West Midlands Hospital,,West Midlands Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,Sandwell And West Birmingham Hospitals NHS Trust,Sandwell & West Birmingham Hospitals NHS Trust,"Sandwell General Hospital, City Hospital, Midland Metropolitan University Hospital",Sandwell & West Birmingham Hospitals NHS Trust  City HospitalMidland Metropolitan University HospitalSandwell General Hospital,Deferred
+England,Midlands,Non-acute / small,Adult,Not set,Sherwood Forest Hospitals NHS Foundation Trust,Mansfield Community Diagnostics Centre,,Mansfield Community Diagnostics Centre,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,Sherwood Forest Hospitals NHS Foundation Trust,Sherwood Forest Hospitals Trust,"King's Mill Hospital, Newark Hospital",Sherwood Forest Hospitals Trust  King's Mill HospitalNewark Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,South Warwickshire University NHS Foundation Trust,Warwick Hospital,,Warwick Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Leicester Hospital,,Spire Leicester Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Little Aston,,Spire Little Aston,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Nottingham,,Spire Nottingham,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Parkway Hospital,,Spire Parkway Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Independent non-acute,Adult,Not set,Spire Healthcare,Spire South Bank Hospital,,Spire South Bank Hospital,Accredited
+England,Midlands,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Yale Hospital,,Spire Yale Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,The Dudley Group NHS Foundation Trust,Russells Hall Hospital,,Russells Hall Hospital,Accredited
+England,Midlands,Acute / large,Paediatric,Not set,The Dudley Group NHS Foundation Trust,Russells Hall Hospital - paediatrics,,Russells Hall Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,The Royal Wolverhampton NHS Trust,The Royal Wolverhampton Hospitals NHS Trust,"Cannock Chase Hospital, New Cross Hospital",The Royal Wolverhampton Hospitals NHS Trust  Cannock Chase HospitalNew Cross Hospital,Undergoing JAG onsite assessment
+England,Midlands,Acute / large,Paediatric,Not set,The Shrewsbury And Telford Hospital NHS Trust,Royal Shrewsbury Hospital - paediatrics,,Royal Shrewsbury Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,The Shrewsbury And Telford Hospital NHS Trust,The Shrewsbury and Telford Hospital NHS Trust,"Royal Shrewsbury Hospital, Princess Royal Hospital, Telford","The Shrewsbury and Telford Hospital NHS Trust  Princess Royal Hospital, TelfordRoyal Shrewsbury Hospital",Accredited
+England,Midlands,Acute / large,Adult,Not set,United Lincolnshire Teaching Hospitals NHS Trust,United Lincolnshire Hospitals NHS Trust,"County Hospital Louth, Lincoln County Hospital, Pilgrim Hospital, Grantham & District Hospital",United Lincolnshire Hospitals NHS Trust  County Hospital LouthGrantham & District HospitalLincoln County HospitalPilgrim Hospital  Show More,Undergoing JAG onsite assessment
+England,Midlands,Acute / large,Adult,Not set,University Hospitals Birmingham NHS Foundation Trust,Birmingham Heartlands & Solihull Hospitals,"Heartlands Hospital, Solihull Hospital",Birmingham Heartlands & Solihull Hospitals  Heartlands HospitalSolihull Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,University Hospitals Birmingham NHS Foundation Trust,Good Hope Hospital,,Good Hope Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,University Hospitals Birmingham NHS Foundation Trust,"Queen Elizabeth Hospital, Birmingham",,"Queen Elizabeth Hospital, Birmingham",Accredited
+England,Midlands,Acute / large,Adult,Not set,University Hospitals Coventry And Warwickshire NHS Trust,"Hospital of St Cross and University Hospital, Coventry","University Hospital (Coventry), Hospital Of St Cross","Hospital of St Cross and University Hospital, Coventry  Hospital Of St CrossUniversity Hospital (Coventry)",Accredited
+England,Midlands,Acute / large,Paediatric,Not set,University Hospitals Of Derby And Burton NHS Foundation Trust,Derbyshire Children's Hospital,,Derbyshire Children's Hospital,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,University Hospitals Of Derby And Burton NHS Foundation Trust,University Hospitals of Derby and Burton Service,"Queen's Hospital, Burton Upon Trent, Sir Robert Peel Hospital, Royal Derby Hospital","University Hospitals of Derby and Burton Service  Queen's Hospital, Burton Upon TrentRoyal Derby HospitalSir Robert Peel Hospital",Accredited
+England,Midlands,Acute / large,Adult,Not set,University Hospitals of Leicester NHS Trust,Leicester General Hospital,,Leicester General Hospital,Not awarded
+England,Midlands,Acute / large,Paediatric,Not set,University Hospitals of Leicester NHS Trust,Leicester Royal Infirmary - paediatrics,,Leicester Royal Infirmary - paediatrics,Undergoing self-assessment/not assessed
+England,Midlands,Non-acute / small,Adult,Not set,University Hospitals of Leicester NHS Trust,University Hospitals Leicester Trust - Community,"Hinckley & District Hosp, St Lukes Hospital, Loughborough Hospital, Melton Mowbray Hospital",University Hospitals Leicester Trust - Community  Hinckley & District HospLoughborough HospitalMelton Mowbray Hospital St Lukes Hospital  Show More,Accredited
+England,Midlands,Acute / large,Adult,Not set,University Hospitals of Leicester NHS Trust,University Hospitals of Leicester service,"Glenfield Hospital, Leicester Royal Infirmary",University Hospitals of Leicester service  Glenfield HospitalLeicester Royal Infirmary,Accredited
+England,Midlands,Acute / large,Paediatric,Not set,University Hospitals Of North Midlands NHS Trust,Royal Stoke Children's Service,,Royal Stoke Children's Service,Undergoing self-assessment/not assessed
+England,Midlands,Acute / large,Adult,Not set,University Hospitals Of North Midlands NHS Trust,University Hospital of North Midlands NHS Trust,"County Hospital, Royal Stoke University Hospital",University Hospital of North Midlands NHS Trust  County HospitalRoyal Stoke University Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,Walsall Healthcare NHS Trust,Walsall Manor Hospital,,Walsall Manor Hospital,Accredited
+England,Midlands,Non-acute / small,Adult,Not set,Worcestershire Acute Hospitals NHS Trust,Kidderminster Hospital and Treatment Centre,,Kidderminster Hospital and Treatment Centre,Accredited
+England,Midlands,Acute / large,Adult,Not set,Worcestershire Acute Hospitals NHS Trust,Worcestershire Acute Hospitals NHS Trust,"Alexandra Hospital, Malvern Community Hospital, Worcestershire Royal Hospital",Worcestershire Acute Hospitals NHS Trust  Alexandra HospitalMalvern Community HospitalWorcestershire Royal Hospital,Accredited
+England,Midlands,Acute / large,Adult,Not set,Wye Valley NHS Trust,Wye Valley NHS Trust,"Ross on Wye Community Hospital, Hereford County Hospital",Wye Valley NHS Trust Hereford County HospitalRoss on Wye Community Hospital,Deferred
+England,North East and Yorkshire,Acute / large,Adult,Not set,Airedale NHS Foundation Trust,Airedale General Hospital,,Airedale General Hospital,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Barnsley Hospital NHS Foundation Trust,Barnsley District General Hospital,,Barnsley District General Hospital,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Bradford Teaching Hospitals NHS Foundation Trust,Bradford Royal Infirmary,,Bradford Royal Infirmary,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Calderdale And Huddersfield NHS Foundation Trust,Calderdale and Huddersfield NHS Foundation Trust,"Huddersfield Royal Infirmary, Calderdale Royal Hospital",Calderdale and Huddersfield NHS Foundation Trust Calderdale Royal HospitalHuddersfield Royal Infirmary,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Huddersfield Hospital,,Circle Huddersfield Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Duchy Hospital,,Circle The Duchy Hospital,Undergoing JAG onsite assessment
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Thornbury Hospital,,Circle Thornbury Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Woodlands Hospital,,Circle Woodlands Hospital,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Community Health and Eyecare Ltd,CHEC Newcastle,,CHEC Newcastle,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,County Durham And Darlington NHS Foundation Trust,Bishop Auckland Hospital,,Bishop Auckland Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,County Durham And Darlington NHS Foundation Trust,Darlington Memorial Hospital,,Darlington Memorial Hospital,Not awarded
+England,North East and Yorkshire,Acute / large,Adult,Not set,County Durham And Darlington NHS Foundation Trust,University Hospital Of North Durham,,University Hospital Of North Durham,Not awarded
+England,North East and Yorkshire,Acute / large,Adult,Not set,Doncaster And Bassetlaw Teaching Hospitals NHS Foundation Trust,Doncaster And Bassetlaw Hospitals NHS Foundation Trust,"Bassetlaw Hospital, Doncaster Royal Infirmary, Montagu Hospital",Doncaster And Bassetlaw Hospitals NHS Foundation Trust  Bassetlaw HospitalDoncaster Royal InfirmaryMontagu Hospital,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Gateshead Health NHS Foundation Trust,"Queen Elizabeth Hospital, Gateshead",,"Queen Elizabeth Hospital, Gateshead",Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Harrogate And District NHS Foundation Trust,Harrogate District Hospital,,Harrogate District Hospital,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Hull University Teaching Hospitals NHS Trust,Hull University Teaching Hospitals NHS Trust,"Hull Royal Infirmary, Castle Hill Hospital",Hull University Teaching Hospitals NHS Trust  Castle Hill HospitalHull Royal Infirmary,Undergoing JAG onsite assessment
+England,North East and Yorkshire,Acute / large,Paediatric,Not set,Leeds Teaching Hospitals NHS Trust,Leeds Children's Hospital,,Leeds Children's Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,Leeds Teaching Hospitals NHS Trust,Leeds Teaching Hospitals NHS Trust,"Leeds General Infirmary, St James's University Hospital",Leeds Teaching Hospitals NHS Trust  Leeds General InfirmarySt James's University Hospital,Undergoing JAG onsite assessment
+England,North East and Yorkshire,Acute / large,Adult,Not set,Mid Yorkshire Teaching NHS Trust,The Mid Yorkshire Hospitals NHS Trust,"Pontefract General Infirmary, Pinderfields General Hospital, Dewsbury & District Hospital",The Mid Yorkshire Hospitals NHS Trust  Dewsbury & District HospitalPinderfields General HospitalPontefract General Infirmary,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,North Cumbria Integrated Care NHS Foundation Trust,North Cumbria Integrated Care,"Cumberland Infirmary, West Cumberland Hospital",North Cumbria Integrated Care  Cumberland InfirmaryWest Cumberland Hospital,Accredited
+England,North East and Yorkshire,Acute / large,Paediatric,Not set,North Tees And Hartlepool NHS Foundation Trust,North Tees & Hartlepool Hospital - paediatrics,,North Tees & Hartlepool Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,North Tees And Hartlepool NHS Foundation Trust,University Hospitals of North Tees and Hartlepool,"University Hospital Of Hartlepool, University Hospital Of North Tees",University Hospitals of North Tees and Hartlepool  University Hospital Of HartlepoolUniversity Hospital Of North Tees,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Northern Lincolnshire And Goole NHS Foundation Trust,"Diana, Princess Of Wales Hospital",,"Diana, Princess Of Wales Hospital",Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,Northern Lincolnshire And Goole NHS Foundation Trust,Scunthorpe General Hospital,,Scunthorpe General Hospital,Accredited
+England,North East and Yorkshire,Non-acute / small,Adult,Not set,Northumbria Healthcare NHS Foundation Trust,Alnwick Infirmary,,Alnwick Infirmary,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,Northumbria Healthcare NHS Foundation Trust,Hexham General Hospital,,Hexham General Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,Northumbria Healthcare NHS Foundation Trust,North Tyneside General and Wansbeck General Hospitals,"Wansbeck Hospital, North Tyneside General Hospital, Northumbria Specialist Emergency Care Hospital",North Tyneside General and Wansbeck General Hospitals  North Tyneside General HospitalNorthumbria Specialist Emergency Care HospitalWansbeck Hospital,Deferred
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Newcastle-upon-Tyne Hospital,,Nuffield Health Newcastle-upon-Tyne Hospital,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Tees Hospital,,Nuffield Health Tees Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health York Hospital,,Nuffield Health York Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Phoenix Health Solutions Limited HQ,White Rose Surgery,,White Rose Surgery,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Cobalt Hospital,,Cobalt Hospital,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Tees Valley Hospital,,Tees Valley Hospital,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,The Yorkshire Clinic,,The Yorkshire Clinic,Accredited
+England,North East and Yorkshire,Acute / large,Paediatric,Not set,Sheffield Children's NHS Foundation Trust,Sheffield Children's Hospital,,Sheffield Children's Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield Teaching Hospitals NHS Foundation Trust,"Royal Hallamshire Hospital, Northern General Hospital",Sheffield Teaching Hospitals NHS Foundation Trust  Northern General HospitalRoyal Hallamshire Hospital,Deferred
+England,North East and Yorkshire,Acute / large,Adult,Not set,South Tees Hospitals NHS Foundation Trust,South Tees Hospitals NHS Foundation Trust,"Friarage Hospital Site, The James Cook University Hospital",South Tees Hospitals NHS Foundation Trust  Friarage Hospital SiteThe James Cook University Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,South Tyneside and Sunderland NHS Foundation Trust,South Tyneside and Sunderland Royal Hospitals,"South Tyneside District Hospital, Sunderland Royal Hospital",South Tyneside and Sunderland Royal Hospitals  South Tyneside District HospitalSunderland Royal Hospital,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Elland,,Spire Elland,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Hull & East Riding,,Spire Hull & East Riding,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Leeds Hospital,,Spire Leeds Hospital,Deferred
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Methley Park Hospital,,Spire Methley Park Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Washington Hospital,,Spire Washington Hospital,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,The Livingcare Group,Thorpe Park Clinic,,Thorpe Park Clinic,Accredited
+England,North East and Yorkshire,Acute / large,Paediatric,Not set,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,Great North Children's Hospital,,Great North Children's Hospital,Undergoing self-assessment/not assessed
+England,North East and Yorkshire,Acute / large,Adult,Not set,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,The Newcastle Upon Tyne NHS Trust,"Freeman Hospital, The Royal Victoria Infirmary",The Newcastle Upon Tyne NHS Trust  Freeman HospitalThe Royal Victoria Infirmary,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,The Rotherham NHS Foundation Trust,Rotherham District General Hospital,,Rotherham District General Hospital,Not awarded
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Tyneside Surgical Services Ltd,Tyneside Surgical Services,,Tyneside Surgical Services,Accredited
+England,North East and Yorkshire,Independent non-acute,Adult,Not set,Westcliffe Health Innovations Ltd,Eccleshill NHS Treatment Centre,,Eccleshill NHS Treatment Centre,Accredited
+England,North East and Yorkshire,Acute / large,Adult,Not set,York and Scarborough Teaching Hospitals NHS Foundation Trust,York and Scarborough Teaching Hospital Trust,"York Hospital, Scarborough General Hospital, Bridlington and District Hospital",York and Scarborough Teaching Hospital Trust  Bridlington and District HospitalScarborough General HospitalYork Hospital,Accredited
+England,North West,Acute / large,Paediatric,Not set,Alder Hey Children's NHS Foundation Trust,Alder Hey Children's Hospital,,Alder Hey Children's Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Alimentary Solutions Limited,Alimentary Solutions: Community Diagnostic Clinic,,Alimentary Solutions: Community Diagnostic Clinic,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Beacon Medical Services Group Limited,Beacon Medical Services - Parkway House,,Beacon Medical Services - Parkway House,Accredited
+England,North West,Acute / large,Adult,Not set,Blackpool Teaching Hospitals NHS Foundation Trust,Blackpool Victoria Hospital,,Blackpool Victoria Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,Bolton NHS Foundation Trust,Royal Bolton Hospital,,Royal Bolton Hospital,Deferred
+England,North West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Beardwood Hospital,,Circle Beardwood Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Fairfield Independent Hospital,,Circle Fairfield Independent Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Alexandra Hospital,,Circle The Alexandra Hospital,Undergoing JAG onsite assessment
+England,North West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Beaumont Hospital,,Circle The Beaumont Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Highfield Hospital,,Circle The Highfield Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Lancaster Hospital,,Circle The Lancaster Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Community Health and Eyecare Ltd,CHEC Accrington,,CHEC Accrington,Accredited
+England,North West,Acute / large,Adult,Not set,Countess Of Chester Hospital NHS Foundation Trust,Countess Of Chester Hospital,,Countess Of Chester Hospital,Deferred
+England,North West,Acute / large,Adult,Not set,East Cheshire NHS Trust,Macclesfield District General Hospital,,Macclesfield District General Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,East Lancashire Hospitals NHS Trust,East Lancashire Hospitals NHS Trust,"Burnley General Hospital, Royal Blackburn Hospital",East Lancashire Hospitals NHS Trust  Burnley General HospitalRoyal Blackburn Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Endocare Diagnostics,Endocare Diagnostics,,Endocare Diagnostics,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Lancashire Teaching Hospitals NHS Foundation Trust,Lancashire Teaching Hospitals NHS Foundation Trust,"Chorley & South Ribble Hospital, Royal Preston Hospital",Lancashire Teaching Hospitals NHS Foundation Trust  Chorley & South Ribble HospitalRoyal Preston Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Liverpool University Hospitals NHS Foundation Trust,Aintree University Hospital,,Aintree University Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,Liverpool University Hospitals NHS Foundation Trust,Liverpool University Hospitals NHS Foundation Trust,"The Royal Liverpool University Hospital, Broadgreen Hospital",Liverpool University Hospitals NHS Foundation Trust  Broadgreen HospitalThe Royal Liverpool University Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,Manchester University NHS Foundation Trust,Manchester Royal Infirmary,,Manchester Royal Infirmary,Undergoing JAG onsite assessment
+England,North West,Acute / large,Adult,Not set,Manchester University NHS Foundation Trust,North Manchester General Hospital,,North Manchester General Hospital,Accredited
+England,North West,Acute / large,Paediatric,Not set,Manchester University NHS Foundation Trust,Royal Manchester Children's Hospital,,Royal Manchester Children's Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Manchester University NHS Foundation Trust,Trafford General Hospital,,Trafford General Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,Manchester University NHS Foundation Trust,Wythenshawe Hospital,,Wythenshawe Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Mersey and West Lancashire Teaching Hospitals NHS Trust,Ormskirk and District General Hospital,,Ormskirk and District General Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Mersey and West Lancashire Teaching Hospitals NHS Trust,Southport and Formby District General Hospital,,Southport and Formby District General Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Mersey and West Lancashire Teaching Hospitals NHS Trust,St Helens & Whiston Hospitals Service,"Whiston Hospital, St Helens Hospital",St Helens & Whiston Hospitals Service St Helens HospitalWhiston Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,Mid Cheshire Hospitals NHS Foundation Trust,Leighton Hospital,,Leighton Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,North Cheshire and Mersey NHS Foundation Trust,Warrington and Halton General Hospitals,"Halton Hospital Nightingale Building, Warrington Hospital",Warrington and Halton General Hospitals  Halton Hospital Nightingale BuildingWarrington Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Northern Care Alliance NHS Foundation Trust,"Fairfield, Rochdale & The Royal Oldham Hospital","Fairfield General Hospital, Royal Oldham Hospital, Rochdale Infirmary","Fairfield, Rochdale & The Royal Oldham Hospital  Fairfield General HospitalRochdale InfirmaryRoyal Oldham Hospital",Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Northern Care Alliance NHS Foundation Trust,Salford Royal Hospital,,Salford Royal Hospital,Not awarded
+England,North West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Chester Hospital,,Nuffield Health Chester Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Leeds Hospital,,Nuffield Health Leeds Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Buckshaw Hospital,,Buckshaw Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Oaklands Hospital,,Oaklands Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Renacres Hospital,,Renacres Hospital,Accredited
+England,North West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Cheshire Hospital,,Spire Cheshire Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Fylde Coast Hospital,,Spire Fylde Coast Hospital,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Liverpool,,Spire Liverpool,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Manchester,,Spire Manchester,Accredited
+England,North West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Murrayfield Hospital,,Spire Murrayfield Hospital,Deferred
+England,North West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Regency Hospital,,Spire Regency Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Stockport NHS Foundation Trust,Stepping Hill Hospital,,Stepping Hill Hospital,Undergoing self-assessment/not assessed
+England,North West,Acute / large,Adult,Not set,Tameside And Glossop Integrated Care NHS Foundation Trust,Tameside General Hospital,,Tameside General Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,The Christie NHS Foundation Trust,The Christie,,The Christie,Accredited
+England,North West,Independent non-acute,Adult,Not set,The Livingcare Group,Fountain Medical Centre,,Fountain Medical Centre,Undergoing self-assessment/not assessed
+England,North West,Independent non-acute,Adult,Not set,The Livingcare Group,Northgate Medical Centre,,Northgate Medical Centre,Accredited
+England,North West,Acute / large,Adult,Not set,University Hospitals Of Morecambe Bay NHS Foundation Trust,University Hospitals of Morecambe Bay NHS Foundation Trust,"Royal Lancaster Infirmary, Furness General Hospital, Westmorland General Hospital",University Hospitals of Morecambe Bay NHS Foundation Trust  Furness General HospitalRoyal Lancaster InfirmaryWestmorland General Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,Wirral University Teaching Hospital NHS Foundation Trust,Arrowe Park Hospital,,Arrowe Park Hospital,Accredited
+England,North West,Acute / large,Adult,Not set,"Wrightington, Wigan And Leigh Teaching Hospitals NHS Foundation Trust",Leigh Infirmary,,Leigh Infirmary,Accredited
+England,North West,Acute / large,Adult,Not set,"Wrightington, Wigan And Leigh Teaching Hospitals NHS Foundation Trust",Royal Albert Edward Infirmary,,Royal Albert Edward Infirmary,Not awarded
+England,South East,Acute / large,Adult,Not set,Ashford And St Peter's Hospitals NHS Foundation Trust,St Peter's Hospital,,St Peter's Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Benenden Hospital,Benenden Hospital Trust,,Benenden Hospital Trust,Accredited
+England,South East,Acute / large,Adult,Not set,Buckinghamshire Healthcare NHS Trust,Wycombe General and Stoke Mandeville Hospitals,"Stoke Mandeville Hospital, Wycombe Hospital",Wycombe General and Stoke Mandeville Hospitals  Stoke Mandeville HospitalWycombe Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Chaucer Hospital,,Circle Chaucer Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Chelsfield Park Hospital,,Circle Chelsfield Park Hospital,Undergoing JAG onsite assessment
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Goring Hall Hospital,,Circle Goring Hall Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Mount Alvernia Hospital,,Circle Mount Alvernia Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Reading Hospital,,Circle Reading Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Chiltern Hospital,,Circle The Chiltern Hospital,Undergoing JAG onsite assessment
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Hampshire Clinic,,Circle The Hampshire Clinic,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Princess Margaret Hospital,,Circle The Princess Margaret Hospital,Undergoing JAG onsite assessment
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Runnymede Hospital,,Circle The Runnymede Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Sloane Hospital,,Circle The Sloane Hospital,Accredited
+England,South East,Acute / large,Adult,Not set,Dartford And Gravesham NHS Trust,Darent Valley Hospital and Queen Mary's Hospital,"Darent Valley Hospital, Queen Mary's Hospital Sidcup",Darent Valley Hospital and Queen Mary's Hospital  Darent Valley HospitalQueen Mary's Hospital Sidcup,Undergoing JAG onsite assessment
+England,South East,Acute / large,Adult,Not set,East Kent Hospitals University NHS Foundation Trust,East Kent Hospitals University NHS Foundation Trust - linked services,"William Harvey Hospital (Ashford), Queen Elizabeth The Queen Mother Hospital, Kent & Canterbury Hospital",East Kent Hospitals University NHS Foundation Trust - linked services  Kent & Canterbury HospitalQueen Elizabeth The Queen Mother HospitalWilliam Harvey Hospital (Ashford),Undergoing self-assessment/not assessed
+England,South East,Acute / large,Paediatric,Not set,East Kent Hospitals University NHS Foundation Trust,Queen Elizabeth The Queen Mother Hospital - paediatrics,,Queen Elizabeth The Queen Mother Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,East Sussex Healthcare NHS Trust,East Sussex Healthcare NHS Trust,"Conquest Hospital, Eastbourne District General Hospital",East Sussex Healthcare NHS Trust  Conquest HospitalEastbourne District General Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,East Sussex Healthcare NHS Trust,Sussex Premier Health,,Sussex Premier Health,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Frimley Health NHS Foundation Trust,Frimley Health NHS Foundation Trust,"Frimley Park Hospital, Wexham Park Hospital, Heatherwood Hospital",Frimley Health NHS Foundation Trust  Frimley Park HospitalHeatherwood HospitalWexham Park Hospital,Accredited
+England,South East,Non-acute / small,Adult,Not set,Hampshire And Isle Of Wight Healthcare NHS Foundation Trust,Lymington New Forest Hospital,,Lymington New Forest Hospital,Accredited
+England,South East,Acute / large,Adult,Not set,Hampshire Hospitals NHS Foundation Trust,Hampshire Hospitals NHS Foundation Trust,"Andover War Memorial Hospital, Basingstoke And North Hampshire Hospital, Royal Hampshire County Hospital",Hampshire Hospitals NHS Foundation Trust  Andover War Memorial HospitalBasingstoke And North Hampshire HospitalRoyal Hampshire County Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Inhealth Limited,InHealth Community Endoscopy Oxford and Bicester,"Oxfordshire Community Endoscopy Service, Inhealth - Bicester Community Health Clinic",InHealth Community Endoscopy Oxford and Bicester Inhealth - Bicester Community Health ClinicOxfordshire Community Endoscopy Service,Accredited
+England,South East,Acute / large,Adult,Not set,Isle Of Wight NHS Foundation Trust,"St Mary's Hospital, Isle of Wight",,"St Mary's Hospital, Isle of Wight",Deferred
+England,South East,Independent non-acute,Adult,Not set,Kims Hospital,KIMS Hospital,,KIMS Hospital,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Paediatric,Not set,Maidstone And Tunbridge Wells NHS Trust,Maidstone District General Hospital - paediatrics,,Maidstone District General Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Paediatric,Not set,Maidstone And Tunbridge Wells NHS Trust,Tunbridge Wells Hospital - paediatrics,,Tunbridge Wells Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Maidstone And Tunbridge Wells NHS Trust,Tunbridge Wells Hospital and Maidstone,"The Tunbridge Wells Hospital, The Maidstone Hospital",Tunbridge Wells Hospital and Maidstone  The Maidstone HospitalThe Tunbridge Wells Hospital,Accredited
+England,South East,Acute / large,Adult,Not set,Medway NHS Foundation Trust,Medway Maritime Hospital,,Medway Maritime Hospital,Not awarded
+England,South East,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Brighton Hospital,,Nuffield Health Brighton Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Guildford Hospital,,Nuffield Health Guildford Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Haywards Heath Hospital,,Nuffield Health Haywards Heath Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health The Manor Hospital Oxford,,Nuffield Health The Manor Hospital Oxford,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Tunbridge Wells Hospital,,Nuffield Health Tunbridge Wells Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Wessex Hospital,,Nuffield Health Wessex Hospital,Accredited
+England,South East,Acute / large,Paediatric,Not set,Oxford University Hospitals NHS Foundation Trust,John Radcliffe Childrens hospital,,John Radcliffe Childrens hospital,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Oxford University Hospitals NHS Foundation Trust,John Radcliffe Hospital,,John Radcliffe Hospital,Accredited
+England,South East,Acute / large,Adult,Not set,Oxford University Hospitals NHS Foundation Trust,The Horton General Hospital,,The Horton General Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Phoenix Hospital Group,One Ashford Hospital,,One Ashford Hospital,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Portsmouth Hospitals University NHS Trust,Queen Alexandra Hospital,,Queen Alexandra Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,"Practice Plus Group Hospital, Southampton",,"Practice Plus Group Hospital, Southampton",Accredited
+England,South East,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,"Practice Plus Group Surgical Centre, Gillingham",,"Practice Plus Group Surgical Centre, Gillingham",Accredited
+England,South East,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,"Practice Plus Group Surgical Centre, Portsmouth",,"Practice Plus Group Surgical Centre, Portsmouth",Accredited
+England,South East,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Glendon Wood,,Glendon Wood,Accredited
+England,South East,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,The Berkshire Independent Hospital,,The Berkshire Independent Hospital,Accredited
+England,South East,Acute / large,Paediatric,Not set,Royal Berkshire NHS Foundation Trust,Royal Berkshire Hospital - paediatrics,,Royal Berkshire Hospital - paediatrics,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Royal Berkshire NHS Foundation Trust,Royal Berkshire NHS Foundation Trust,"Royal Berkshire Hospital, West Berkshire Community Hospital",Royal Berkshire NHS Foundation Trust  Royal Berkshire HospitalWest Berkshire Community Hospital,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Royal Surrey NHS Foundation Trust,Royal Surrey County Hospital,,Royal Surrey County Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Clare Park,,Spire Clare Park,Accredited
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Dunedin Hospital,,Spire Dunedin Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Gatwick Park Hospital,,Spire Gatwick Park Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Montefiore Hospital,,Spire Montefiore Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Portsmouth,,Spire Portsmouth,Accredited
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Southampton Hospital,,Spire Southampton Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Thames Valley Hospital,,Spire Thames Valley Hospital,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,Surrey and Sussex Healthcare NHS Trust,East Surrey Hospital,"East Surrey Hospital, Crawley Hospital",East Surrey Hospital  Crawley HospitalEast Surrey Hospital,Accredited
+England,South East,Independent non-acute,Adult,Not set,The Royal Buckinghamshire Hospital LTD,Royal Buckinghamshire Hospital,,Royal Buckinghamshire Hospital,Undergoing self-assessment/not assessed
+England,South East,Independent non-acute,Adult,Not set,The Royal Buckinghamshire Hospital LTD,The Royal Buckinghamshire Hospital LTD,,The Royal Buckinghamshire Hospital LTD,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Paediatric,Not set,University Hospital Southampton NHS Foundation Trust,Southampton Children’s Hospital,,Southampton Children’s Hospital,Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,University Hospital Southampton NHS Foundation Trust,Southampton General Hospital,,Southampton General Hospital,Accredited
+England,South East,Acute / large,Adult,Not set,University Hospitals Sussex NHS Foundation Trust,Princess Royal and Sussex Hospitals Service,"Royal Sussex County Hospital, Princess Royal Hospital, Haywards Heath","Princess Royal and Sussex Hospitals Service  Princess Royal Hospital, Haywards HeathRoyal Sussex County Hospital",Undergoing self-assessment/not assessed
+England,South East,Acute / large,Adult,Not set,University Hospitals Sussex NHS Foundation Trust,St Richard's and Worthing Hospital service,"St Richard's Hospital, Worthing Hospital",St Richard's and Worthing Hospital service  St Richard's HospitalWorthing Hospital,Deferred
+England,South West,Acute / large,Paediatric,Not set,Bristol NHS Foundation Trust,Bristol Royal Hospital For Children,,Bristol Royal Hospital For Children,Undergoing self-assessment/not assessed
+England,South West,Acute / large,Adult,Not set,Bristol NHS Foundation Trust,Bristol Royal Infirmary,,Bristol Royal Infirmary,Undergoing self-assessment/not assessed
+England,South West,Non-acute / small,Adult,Not set,Bristol NHS Foundation Trust,South Bristol Community Hospital,,South Bristol Community Hospital,Undergoing JAG onsite assessment
+England,South West,Acute / large,Adult,Not set,Bristol NHS Foundation Trust,Southmead Hospital,,Southmead Hospital,Accredited
+England,South West,Acute / large,Adult,Not set,Bristol NHS Foundation Trust,Weston General Hospital,,Weston General Hospital,Undergoing self-assessment/not assessed
+England,South West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Bath Clinic,,Circle Bath Clinic,Undergoing JAG onsite assessment
+England,South West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Harbour Hospital,,Circle The Harbour Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle The Ridgeway Hospital,,Circle The Ridgeway Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Community Health and Eyecare Ltd,CHEC Basingstoke,,CHEC Basingstoke,Accredited
+England,South West,Acute / large,Adult,Not set,Dorset County Hospital NHS Foundation Trust,Dorset County Hospital,,Dorset County Hospital,Deferred
+England,South West,Non-acute / small,Adult,Not set,Dorset Healthcare University NHS Foundation Trust,Victoria Community Hospital,,Victoria Community Hospital,Accredited
+England,South West,Non-acute / small,Adult,Not set,Gloucestershire Hospitals NHS Foundation Trust,Cirencester Hospital,,Cirencester Hospital,Accredited
+England,South West,Non-acute / small,Adult,Not set,Gloucestershire Hospitals NHS Foundation Trust,Stroud General Hospital,,Stroud General Hospital,Deferred
+England,South West,Acute / large,Adult,Not set,Gloucestershire Hospitals NHS Foundation Trust,Gloucestershire Royal and Cheltenham General Hospitals,"Cheltenham General Hospital, Gloucestershire Royal Hospital",Gloucestershire Royal and Cheltenham General Hospitals  Cheltenham General HospitalGloucestershire Royal Hospital,Deferred
+England,South West,Acute / large,Adult,Not set,Great Western Hospitals NHS Foundation Trust,Great Western Hospital & West Swindon CDC,"The Great Western Hospital, West Swindon CDC",Great Western Hospital & West Swindon CDC  The Great Western HospitalWest Swindon CDC,Undergoing JAG onsite assessment
+England,South West,Independent non-acute,Adult,Not set,Inhealth Limited,Camborne and Redruth Community Diagnostic Centre (CDC),,Camborne and Redruth Community Diagnostic Centre (CDC),Undergoing self-assessment/not assessed
+England,South West,Independent non-acute,Adult,Not set,Inhealth Limited,North Bristol Community Diagnostic Centre,,North Bristol Community Diagnostic Centre,Accredited
+England,South West,Non-acute / small,Adult,Not set,Inhealth Limited,Somerset East Community Diagnostic Centre (CDC),,Somerset East Community Diagnostic Centre (CDC),Undergoing self-assessment/not assessed
+England,South West,Independent non-acute,Adult,Not set,Inhealth Limited,Suffolk Community Endoscopy Service,,Suffolk Community Endoscopy Service,Accredited
+England,South West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Bournemouth Hospital,,Nuffield Health Bournemouth Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Bristol Hospital,,Nuffield Health Bristol Hospital,Undergoing self-assessment/not assessed
+England,South West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Cheltenham Hospital,,Nuffield Health Cheltenham Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Exeter Hospital,,Nuffield Health Exeter Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Plymouth Hospital,,Nuffield Health Plymouth Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,Practice Plus Group Hospital Plymouth,,Practice Plus Group Hospital Plymouth,Accredited
+England,South West,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,"Practice Plus Group Hospital, Shepton Mallett",,"Practice Plus Group Hospital, Shepton Mallett",Undergoing JAG onsite assessment
+England,South West,Independent non-acute,Adult,Not set,Practice Plus Group Holdings,"Practice Plus Group Surgical Centre, Devizes and Hospital, Emersons Green service","Practice Plus Group Hospital - Emersons Green, Practice Plus Group Surgical Centre - Devizes","Practice Plus Group Surgical Centre, Devizes and Hospital, Emersons Green service Practice Plus Group Hospital - Emersons GreenPractice Plus Group Surgical Centre - Devizes",Undergoing JAG onsite assessment
+England,South West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Duchy Hospital,,Duchy Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Mount Stuart Hospital,,Mount Stuart Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,New Hall Hospital,,New Hall Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Ramsay Health Care UK Operations Limited,Winfield Hospital,,Winfield Hospital,Accredited
+England,South West,Acute / large,Adult,Not set,Royal Cornwall Hospitals NHS Trust,Royal Cornwall Hospitals NHS Trust,"West Cornwall Hospital (Penzance), Royal Cornwall Hospital (Treliske)",Royal Cornwall Hospitals NHS Trust Royal Cornwall Hospital (Treliske)West Cornwall Hospital (Penzance),Accredited
+England,South West,Acute / large,Adult,Not set,Royal Devon University Healthcare NHS Foundation Trust,Royal Devon University Healthcare NHS Foundation Trust - Eastern Services,"Tiverton And District Hospital, Royal Devon & Exeter Hospital (Wonford), Buttercup Unit, Nightingale Hospital","Royal Devon University Healthcare NHS Foundation Trust - Eastern Services  Buttercup Unit, Nightingale HospitalRoyal Devon & Exeter Hospital (Wonford)Tiverton And District Hospital",Undergoing JAG onsite assessment
+England,South West,Acute / large,Adult,Not set,Royal Devon University Healthcare NHS Foundation Trust,Royal Devon University Healthcare NHS Foundation Trust - Northern Services,,Royal Devon University Healthcare NHS Foundation Trust - Northern Services,Not awarded
+England,South West,Acute / large,Adult,Not set,Royal United Hospitals Bath NHS Foundation Trust,Royal United Hospital,,Royal United Hospital,Accredited
+England,South West,Acute / large,Adult,Not set,Salisbury NHS Foundation Trust,Salisbury District Hospital,,Salisbury District Hospital,Deferred
+England,South West,Acute / large,Adult,Not set,Somerset NHS Foundation Trust,Musgrove Park and Bridgwater Community Hospitals service,"Musgrove Park Hospital, Bridgwater Hospital",Musgrove Park and Bridgwater Community Hospitals service  Bridgwater HospitalMusgrove Park Hospital,Accredited
+England,South West,Acute / large,Adult,Not set,Somerset NHS Foundation Trust,Yeovil District Hospital,,Yeovil District Hospital,Accredited
+England,South West,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Bristol Hospital,,Spire Bristol Hospital,Undergoing self-assessment/not assessed
+England,South West,Independent non-acute,Adult,Not set,Sulis Hospital Bath,Sulis Hospital Bath,,Sulis Hospital Bath,Undergoing JAG onsite assessment
+England,South West,Acute / large,Adult,Not set,Torbay And South Devon NHS Foundation Trust,Torbay Hospital,,Torbay Hospital,Accredited
+England,South West,Acute / large,Adult,Not set,University Hospitals Dorset NHS Foundation Trust,Poole Hospital,,Poole Hospital,Undergoing JAG onsite assessment
+England,South West,Acute / large,Adult,Not set,University Hospitals Dorset NHS Foundation Trust,Royal Bournemouth Hospital,,Royal Bournemouth Hospital,Accredited
+England,South West,Acute / large,Adult,Not set,University Hospitals Plymouth NHS Trust,Derriford Hospital,,Derriford Hospital,Deferred
+Wales,Wales,Acute / large,Adult,Not set,Aneurin Bevan University LHB,Nevill Hall Hospital,,Nevill Hall Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Aneurin Bevan University LHB,Royal Gwent Hospital,,Royal Gwent Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Aneurin Bevan University LHB,Ystrad Fawr Hospital,,Ystrad Fawr Hospital,Accredited
+Wales,Wales,Acute / large,Adult,Not set,Betsi Cadwaladr University LHB,Glan Clwyd Hospital,,Glan Clwyd Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Betsi Cadwaladr University LHB,Wrexham Maelor Hospital,,Wrexham Maelor Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Betsi Cadwaladr University LHB,"Ysbyty Gwynedd, Bangor",,"Ysbyty Gwynedd, Bangor",Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Cardiff & Vale University Health Board,University Hospital of Wales and University Hospital LLandough,"University Hospital of Wales, University Hospital Llandough",University Hospital of Wales and University Hospital LLandough  University Hospital LlandoughUniversity Hospital of Wales,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Paediatric,Not set,Cardiff & Vale University Health Board,"University Hospital of Wales, Cardiff - paediatrics",,"University Hospital of Wales, Cardiff - paediatrics",Undergoing self-assessment/not assessed
+Wales,Wales,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Werndale Hospital,,Circle Werndale Hospital,Accredited
+Wales,Wales,Acute / large,Adult,Not set,Cwm Taf Morgannwg University Local Health Board,Prince Charles Hospital,,Prince Charles Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Cwm Taf Morgannwg University Local Health Board,Princess of Wales Hospital,,Princess of Wales Hospital,Not awarded
+Wales,Wales,Acute / large,Adult,Not set,Cwm Taf Morgannwg University Local Health Board,Royal Glamorgan Hospital,,Royal Glamorgan Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Hywel Dda University LHB,Bronglais General Hospital,,Bronglais General Hospital,Accredited
+Wales,Wales,Acute / large,Adult,Not set,Hywel Dda University LHB,Glangwili General Hospital,,Glangwili General Hospital,Accredited
+Wales,Wales,Acute / large,Adult,Not set,Hywel Dda University LHB,Prince Philip Hospital,,Prince Philip Hospital,Not awarded
+Wales,Wales,Acute / large,Adult,Not set,Hywel Dda University LHB,Withybush Hospital,,Withybush Hospital,Undergoing JAG onsite assessment
+Wales,Wales,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Cardiff Bay Hospital,,Nuffield Health Cardiff Bay Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Non-acute / small,Adult,Not set,Powys Teaching Local Health Board,Brecon War Memorial Hospital,,Brecon War Memorial Hospital,Not awarded
+Wales,Wales,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Cardiff Hospital,,Spire Cardiff Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Independent non-acute,Adult,Not set,St Josephs Private Hospital,St Joseph's Independent Hospital,,St Joseph's Independent Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Paediatric,Not set,Swansea Bay University Local Health Board,Morriston Hospital - Paediatrics,,Morriston Hospital - Paediatrics,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Swansea Bay University Local Health Board,Neath Port Talbot Hospital,,Neath Port Talbot Hospital,Undergoing self-assessment/not assessed
+Wales,Wales,Acute / large,Adult,Not set,Swansea Bay University Local Health Board,Singleton and Morriston Hospitals,"Singleton Hospital, Morriston Hospital",Singleton and Morriston Hospitals  Morriston HospitalSingleton Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Albyn Hospital,,Circle Albyn Hospital,Accredited
+Scotland,Scotland,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle King's Park Hospital,,Circle King's Park Hospital,Undergoing JAG onsite assessment
+Scotland,Scotland,Independent non-acute,Adult,Not set,Circle Health Group Limited,Circle Ross Hall Hospital,,Circle Ross Hall Hospital,Accredited
+Scotland,Scotland,Non-acute / small,Adult,Not set,National Waiting Times Centre,Golden Jubilee Hospital,,Golden Jubilee Hospital,Accredited
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Ayrshire & Arran,Ayr Hospital,,Ayr Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Ayrshire & Arran,University Hospital Crosshouse,,University Hospital Crosshouse,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Borders,Borders General Hospital,,Borders General Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Dumfries & Galloway,Dumfries and Galloway Royal Infirmary,,Dumfries and Galloway Royal Infirmary,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Fife,NHS Fife Hospitals,"Victoria Hospital, Queen Margaret Hospital",NHS Fife Hospitals  Queen Margaret HospitalVictoria Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Forth Valley,Forth Valley Royal,,Forth Valley Royal,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Grampian,Aberdeen Royal Infirmary,,Aberdeen Royal Infirmary,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Grampian,"Dr Gray's Hospital, Elgin",,"Dr Gray's Hospital, Elgin",Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Paediatric,Not set,NHS Grampian,Royal Aberdeen Children’s Hospital,,Royal Aberdeen Children’s Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Gartnavel General Hospital,,Gartnavel General Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Glasgow Royal Infirmary,,Glasgow Royal Infirmary,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Inverclyde Royal Hospital,,Inverclyde Royal Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,"New Victoria Hospital, Glasgow",,"New Victoria Hospital, Glasgow",Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Queen Elizabeth University Hospital,,Queen Elizabeth University Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Royal Alexandra Hospital,,Royal Alexandra Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Paediatric,Not set,NHS Greater Glasgow And Clyde,"Royal Hospital for Children, Glasgow",,"Royal Hospital for Children, Glasgow",Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Stobhill Hospital,,Stobhill Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Greater Glasgow And Clyde,Vale of Leven Hospital,,Vale of Leven Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Non-acute / small,Adult,Not set,NHS Highland,Belford Hospital,,Belford Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Non-acute / small,Adult,Not set,NHS Highland,Caithness General Hospital,,Caithness General Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Non-acute / small,Adult,Not set,NHS Highland,"Lorn and Island Hospital, Oban",,"Lorn and Island Hospital, Oban",Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Highland,Raigmore Hospital,,Raigmore Hospital,Accredited
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Lanarkshire,Hairmyres Hospital,,Hairmyres Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Lanarkshire,Monklands Hospital,,Monklands Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Lanarkshire,Wishaw General Hospital,,Wishaw General Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Non-acute / small,Adult,Not set,NHS Lothian,East Lothian Community Hospital,,East Lothian Community Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Non-acute / small,Adult,Not set,NHS Lothian,Leith Community Treatment Centre,,Leith Community Treatment Centre,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Paediatric,Not set,NHS Lothian,"Royal Hospital for Sick Children, Edinburgh",,"Royal Hospital for Sick Children, Edinburgh",Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Lothian,"Royal Infirmary, Edinburgh",,"Royal Infirmary, Edinburgh",Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Lothian,St John's Hospital,,St John's Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Lothian,Western General Hospital,,Western General Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Orkney,Balfour Hospital,,Balfour Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Shetland,Gilbert Bain Hospital,,Gilbert Bain Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Tayside,Ninewells Hospital,,Ninewells Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Tayside,Perth Royal Infirmary,,Perth Royal Infirmary,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Paediatric,Not set,NHS Tayside,Tayside Children's Hospital,,Tayside Children's Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Acute / large,Adult,Not set,NHS Western Isles,Western Isles Hospital,,Western Isles Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Independent non-acute,Adult,Not set,Nuffield Health,Nuffield Health Glasgow Hospital,,Nuffield Health Glasgow Hospital,Undergoing self-assessment/not assessed
+Scotland,Scotland,Independent non-acute,Adult,Not set,Spire Healthcare,Spire Shawfair Park Hospital,,Spire Shawfair Park Hospital,Accredited
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Belfast Health & Social Care Trust,Belfast City Hospital,,Belfast City Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Belfast Health & Social Care Trust,Mater Hospital,,Mater Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Belfast Health & Social Care Trust,Royal Victoria Hospital,,Royal Victoria Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Independent non-acute,Adult,Not set,Hillsborough Private Clinic,Hillsborough Private Clinic,,Hillsborough Private Clinic,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Independent non-acute,Adult,Not set,Kingsbridge Diagnostics & Treatment Centre,"Kingsbridge Diagnostics & Treatment Centre, Belfast",,"Kingsbridge Diagnostics & Treatment Centre, Belfast",Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Northern Health & Social Care Trust,Northern Health and Social Care Trust,"Causeway Hospital, Whiteabbey Hospital, Mid Ulster Hospital, Antrim Area Hospital",Northern Health and Social Care Trust  Antrim Area HospitalCauseway HospitalMid Ulster HospitalWhiteabbey Hospital  Show More,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,South Eastern Health & Social Care Trust,Downe Hospital,,Downe Hospital,Not awarded
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,South Eastern Health & Social Care Trust,Lagan Valley Hospital,,Lagan Valley Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,South Eastern Health & Social Care Trust,Ulster Hospital,,Ulster Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Southern Health & Social Care Trust,Craigavon Area Hospital,,Craigavon Area Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Southern Health & Social Care Trust,Daisy Hill Hospital,,Daisy Hill Hospital,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Southern Health & Social Care Trust,South Tyrone Hospital,,South Tyrone Hospital,Not awarded
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Western Health & Social Care Trust,Altnagelvin Area Hospital,,Altnagelvin Area Hospital,Not awarded
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Western Health & Social Care Trust,Omagh Hospital and Primary Care Centre,,Omagh Hospital and Primary Care Centre,Undergoing self-assessment/not assessed
+Northern Ireland,Northern Ireland,Acute / large,Adult,Not set,Western Health & Social Care Trust,South Western Acute Hospital,,South Western Acute Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Bantry General Hospital,Bantry General Hospital,,Bantry General Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Beacon Hospital,Beacon Hospital,,Beacon Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Beaumont Hospital,Beaumont Hospital,,Beaumont Hospital,Deferred
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Blackrock Health,Blackrock Clinic,,Blackrock Clinic,Deferred
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Blackrock Health,Galway Clinic,,Galway Clinic,Accredited
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Blackrock Health Hermitage Clinic,Blackrock Health Hermitage Clinic,,Blackrock Health Hermitage Clinic,Accredited
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Bon Secours Health System,"Bon Secours Hospital, Cork",,"Bon Secours Hospital, Cork",Accredited
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Bon Secours Health System,"Bon Secours Hospital, Galway",,"Bon Secours Hospital, Galway",Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Bon Secours Health System,"Bon Secours Hospital, Glasnevin",,"Bon Secours Hospital, Glasnevin",Undergoing JAG onsite assessment
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Bon Secours Health System,"Bon Secours Hospital, Tralee",,"Bon Secours Hospital, Tralee",Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Cavan General Hospital,Cavan General Hospital,,Cavan General Hospital,Not awarded
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,Charter Medical Services,Charter Medical Private Hospital,,Charter Medical Private Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Connolly Hospital,Connolly Hospital,,Connolly Hospital,Deferred
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Cork University Hospital,Cork University Hospital,,Cork University Hospital,Deferred
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Galway University Hospital,Galway University Hospital,,Galway University Hospital,Not awarded
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Letterkenny General Hospital,Letterkenny General Hospital,,Letterkenny General Hospital,Not awarded
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Louth County Hospital,Louth County Hospital,,Louth County Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Mallow General Hospital,Mallow General Hospital,,Mallow General Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Mater Misericordiae University Hospital,Mater Misericordiae University Hospital,,Mater Misericordiae University Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Mercy University Hospital,Mercy University Hospital,,Mercy University Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,"Midlands Regional Hospital, Mullingar","Midland Regional Hospital, Mullingar",,"Midland Regional Hospital, Mullingar",Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,"Midlands Regional Hospital, Tullamore","Midlands Regional Hospital, Tullamore",,"Midlands Regional Hospital, Tullamore",Not awarded
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Mid-Western Regional Hospital Ennis,Mid-Western Regional Hospital Ennis,,Mid-Western Regional Hospital Ennis,Not awarded
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Mid-Western Regional Hospital Nenagh,Nenagh Hospital,,Nenagh Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Monaghan Hospital,Monaghan Hospital,,Monaghan Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Naas General Hospital,Naas General Hospital,,Naas General Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,"Our Lady Of Lourdes, Drogheda","Our Lady Of Lourdes, Drogheda",,"Our Lady Of Lourdes, Drogheda",Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Portiuncula Hospital,Portiuncula Hospital,,Portiuncula Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,Roscommon University Hospital,Roscommon County Hospital,,Roscommon County Hospital,Deferred
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Saolta Healthcare Group,Mayo University Hospital,,Mayo University Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Sligo University Hospital,Sligo University Hospital,,Sligo University Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,South Tipperary General Hospital,Tipperary University Hospital,,Tipperary University Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,St Columcille's Hospital,St Columcille's Hospital,,St Columcille's Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,St James's Hospital,St James's Hospital,,St James's Hospital,Not awarded
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,"St Johns Hospital, Limerick","St Johns Hospital, Limerick",,"St Johns Hospital, Limerick",Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Non-acute / small,Adult,Not set,St Michael's Hospital,St Michael's Hospital,,St Michael's Hospital,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,St Vincents Hospital,St Vincents Hospital,,St Vincents Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,St Vincent's Private Hospital,St Vincent's Private Hospital,,St Vincent's Private Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,University Hospital Kerry,University Hospital Kerry,,University Hospital Kerry,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,University Hospital Limerick,University Hospital Limerick,,University Hospital Limerick,Undergoing self-assessment/not assessed
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,UPMC,UPMC Aut Even Endoscopy Unit,,UPMC Aut Even Endoscopy Unit,Accredited
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,UPMC,UPMC Kildare,,UPMC Kildare,Accredited
+Republic of Ireland,Republic of Ireland,Independent non-acute,Adult,Not set,UPMC,UPMC Whitfield Hospital,,UPMC Whitfield Hospital,Accredited
+Republic of Ireland,Republic of Ireland,Acute / large,Adult,Not set,Wexford and Ely Hospitals,Wexford and Ely Hospitals,,Wexford and Ely Hospitals,Undergoing self-assessment/not assessed
+Isle of Man,Isle of Man,Acute / large,Adult,Not set,Isle of Man Secondary Health Care Directorate,Noble's Hospital,,Noble's Hospital,Undergoing self-assessment/not assessed

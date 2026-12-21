@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 1,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": 0,
+  "q1_2_how_many_ai_systems_deployed_extra": null,
+  "q1_3_ai_system_info": [
+    {
+      "model_name": null,
+      "model_purpose": null,
+      "usage_type": "Clinical",
+      "status": "in development",
+      "departments": "Rheumatology",
+      "deployment_date": "dev",
+      "creator_organization": "Commercial third party - Heidi.",
+      "architecture": null,
+      "coding_language_and_packages": null,
+      "input_nature": null,
+      "output_nature": null,
+      "validation_method": null,
+      "monitoring_measures": null,
+      "cost_information": "Not procured.",
+      "budget_source": null,
+      "regulation_and_certification": "Not a medical device."
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": false,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "No data used to train or fine tune system.",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "As per our response to question 4.",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No.",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "No.",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": false,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "No \u2013 not deployed any AI in the organisation.",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "This will sit with the nominated system/information asset owner in the area.",
+  "q5_2_governance_policy_for_use_of_ai": false,
+  "q5_2_governance_policy_for_use_of_ai_extra": "An AI Policy will be considered if required \u2013 no deployments as of yet.",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": false,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "This will be specific to the solution deployed \u2013 nothing deployed yet.",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": false,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "This will be specific to the solution deployed \u2013 nothing deployed yet."
+}

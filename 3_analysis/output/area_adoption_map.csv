@@ -1,0 +1,69 @@
+area,nation,organisations,responders,deployed,mean_index,deployed_per_responder
+"NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",England,3,2.0,5.0,56.54147044710301,2.5
+"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",England,2,2.0,10.0,51.85996987891866,5.0
+NHS Birmingham and Solihull Integrated Care Board,England,3,2.0,1.0,26.843828320802004,0.5
+NHS Black Country Integrated Care Board,England,4,4.0,4.0,44.14526308275956,1.0
+"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",England,2,2.0,9.0,47.50218509833975,4.5
+"NHS Buckinghamshire, Oxfordshire and Berkshire West Integrated Care Board",England,3,3.0,11.0,54.92767779384722,3.6666666666666665
+NHS Cambridgeshire and Peterborough Integrated Care Board,England,3,2.0,2.0,43.56006301607202,1.0
+NHS Cheshire and Merseyside Integrated Care Board,England,12,11.0,37.0,56.21612302828262,3.3636363636363638
+NHS Cornwall and the Isles of Scilly Integrated Care Board,England,1,1.0,4.0,73.80133754821343,4.0
+NHS Coventry and Warwickshire Integrated Care Board,England,3,2.0,10.0,43.61714738454466,5.0
+NHS Derby and Derbyshire Integrated Care Board,England,2,0.0,0.0,,
+NHS Devon Integrated Care Board,England,3,3.0,11.0,62.03649374882136,3.6666666666666665
+NHS Dorset Integrated Care Board,England,2,2.0,5.0,46.17457071925479,2.5
+NHS Frimley Integrated Care Board,England,1,1.0,0.0,28.28377930119416,0.0
+NHS Gloucestershire Integrated Care Board,England,1,1.0,3.0,64.2693532668976,3.0
+NHS Greater Manchester Integrated Care Board,England,7,6.0,15.0,55.31802438630471,2.5
+NHS Hampshire and Isle of Wight Integrated Care Board,England,4,4.0,3.0,35.40189301543438,0.75
+NHS Herefordshire and Worcestershire Integrated Care Board,England,2,2.0,6.0,56.51229210910114,3.0
+NHS Hertfordshire and West Essex Integrated Care Board,England,3,3.0,4.0,51.021258765939315,1.3333333333333333
+NHS Humber and North Yorkshire Integrated Care Board,England,4,3.0,2.0,41.64155214644941,0.6666666666666666
+NHS Kent and Medway Integrated Care Board,England,4,3.0,8.0,53.823315347597635,2.6666666666666665
+NHS Lancashire and South Cumbria Integrated Care Board,England,4,4.0,7.0,55.18845418115049,1.75
+"NHS Leicester, Leicestershire and Rutland Integrated Care Board",England,1,0.0,0.0,,
+NHS Lincolnshire Integrated Care Board,England,1,0.0,0.0,,
+NHS Mid and South Essex Integrated Care Board,England,1,1.0,1.0,51.19272410283527,1.0
+NHS Norfolk and Waveney Integrated Care Board,England,3,3.0,3.0,33.7364471514767,1.0
+NHS North Central London Integrated Care Board,England,6,3.0,5.0,45.41292625164706,1.6666666666666667
+NHS North East London Integrated Care Board,England,3,2.0,7.0,54.85350359369498,3.5
+NHS North East and North Cumbria Integrated Care Board,England,8,5.0,8.0,44.964782918241966,1.6
+NHS North West London Integrated Care Board,England,4,4.0,14.0,63.64187536476095,3.5
+NHS Northamptonshire Integrated Care Board,England,2,2.0,10.0,61.785321755206354,5.0
+NHS Nottingham and Nottinghamshire Integrated Care Board,England,2,2.0,4.0,48.12923132045498,2.0
+"NHS Shropshire, Telford and Wrekin Integrated Care Board",England,2,2.0,3.0,43.008592427836724,1.5
+NHS Somerset Integrated Care Board,England,1,1.0,1.0,62.99425989621598,1.0
+NHS South East London Integrated Care Board,England,3,3.0,11.0,72.9907377928698,3.6666666666666665
+NHS South West London Integrated Care Board,England,5,4.0,0.0,33.35373829211255,0.0
+NHS South Yorkshire Integrated Care Board,England,5,4.0,3.0,40.26183692702831,0.75
+NHS Staffordshire and Stoke-on-Trent Integrated Care Board,England,1,1.0,9.0,77.42236929424516,9.0
+NHS Suffolk and North East Essex Integrated Care Board,England,2,2.0,12.0,65.41285474462367,6.0
+NHS Surrey Heartlands Integrated Care Board,England,3,3.0,3.0,43.5647719302307,1.0
+NHS Sussex Integrated Care Board,England,3,3.0,6.0,47.400021058155026,2.0
+NHS West Yorkshire Integrated Care Board,England,5,5.0,11.0,47.28836450224573,2.2
+Belfast Health and Social Care Trust,Northern Ireland,1,0.0,0.0,,
+Northern Health and Social Care Trust,Northern Ireland,1,1.0,3.0,63.21309743123,3.0
+South Eastern Health and Social Care Trust,Northern Ireland,1,1.0,3.0,62.45971756688756,3.0
+Southern Health and Social Care Trust,Northern Ireland,1,1.0,5.0,51.75060910256519,5.0
+Western Health and Social Care Trust,Northern Ireland,1,1.0,4.0,58.76416873694527,4.0
+Ayrshire and Arran,Scotland,1,1.0,1.0,45.00289668426454,1.0
+Borders,Scotland,1,1.0,1.0,34.28569313617864,1.0
+Dumfries and Galloway,Scotland,1,1.0,0.0,34.61249052179956,0.0
+Fife,Scotland,1,1.0,0.0,29.262864004525976,0.0
+Forth Valley,Scotland,1,1.0,0.0,39.96963337894241,0.0
+Grampian,Scotland,1,0.0,0.0,,
+Greater Glasgow and Clyde,Scotland,1,1.0,1.0,50.68176911042799,1.0
+Highland,Scotland,1,1.0,1.0,30.08569313617864,1.0
+Lanarkshire,Scotland,1,1.0,2.0,44.6148247888397,2.0
+Lothian,Scotland,1,1.0,7.0,60.90677156755119,7.0
+Orkney,Scotland,1,1.0,1.0,37.26188361236912,1.0
+Shetland,Scotland,1,1.0,1.0,34.28569313617864,1.0
+Tayside,Scotland,1,1.0,2.0,48.365921894348574,2.0
+Western Isles,Scotland,1,1.0,0.0,22.09505381099808,0.0
+Aneurin Bevan University Health Board,Wales,1,0.0,0.0,,
+Betsi Cadwaladr University Health Board,Wales,1,1.0,3.0,47.8273598028453,3.0
+Cardiff and Vale University Health Board,Wales,1,1.0,2.0,54.38697771409564,2.0
+Cwm Taf Morgannwg University Health Board,Wales,2,2.0,16.0,57.100619545338795,8.0
+Hywel Dda University Health Board,Wales,1,1.0,3.0,50.42714971881169,3.0
+Powys Teaching Health Board,Wales,1,1.0,2.0,41.8428826786623,2.0
+Swansea Bay University Health Board,Wales,1,1.0,1.0,41.65905914925053,1.0

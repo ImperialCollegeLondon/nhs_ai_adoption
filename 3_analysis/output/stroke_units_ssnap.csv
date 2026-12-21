@@ -1,0 +1,82 @@
+nation,org_name,isdn,stroke_ai,responded
+England,Buckinghamshire Healthcare NHS Trust,"Buckinghamshire, Oxford and Berkshire",Brainomix e-Stroke,True
+England,Oxford University Hospitals NHS Foundation Trust,"Buckinghamshire, Oxford and Berkshire",Brainomix e-Stroke,True
+England,Royal Berkshire NHS Foundation Trust,"Buckinghamshire, Oxford and Berkshire",,True
+England,Countess of Chester Hospital NHS Foundation Trust,Cheshire and Mersey,,True
+England,Liverpool University Hospitals NHS Foundation Trust,Cheshire and Mersey,Brainomix e-Stroke,True
+England,Mersey and West Lancashire Teaching Hospitals NHS Trust,Cheshire and Mersey,Brainomix e-Stroke; RapidAI,True
+England,Northampton General Hospital NHS Trust,East Midlands,Brainomix e-Stroke,True
+England,Nottingham University Hospitals NHS Trust,East Midlands,,True
+England,Sherwood Forest Hospitals NHS Foundation Trust,East Midlands,,True
+England,East Suffolk and North Essex NHS Foundation Trust,East of England (North),Brainomix e-Stroke,True
+England,James Paget University Hospitals NHS Foundation Trust,East of England (North),,True
+England,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England (North),,True
+England,North West Anglia NHS Foundation Trust,East of England (North),,True
+England,The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust,East of England (North),,True
+England,West Suffolk NHS Foundation Trust,East of England (North),,True
+England,Bedfordshire Hospitals NHS Foundation Trust,East of England (South),RapidAI,True
+England,East and North Hertfordshire NHS Trust,East of England (South),Brainomix e-Stroke,True
+England,Mid and South Essex NHS Foundation Trust,East of England (South),,True
+England,Milton Keynes University Hospital NHS Foundation Trust,East of England (South),Brainomix e-Stroke,True
+England,West Hertfordshire Hospitals NHS Trust,East of England (South),,True
+England,Ashford and St Peter's Hospitals NHS Foundation Trust,Frimley ICS and Surrey Heartlands,,True
+England,Epsom and St Helier University Hospitals NHS Trust,Frimley ICS and Surrey Heartlands,,True
+England,Frimley Health NHS Foundation Trust,Frimley ICS and Surrey Heartlands,,True
+England,Surrey and Sussex Healthcare NHS Trust,Frimley ICS and Surrey Heartlands,,True
+England,Northern Care Alliance NHS Foundation Trust,Greater Manchester,,True
+England,Stockport NHS Foundation Trust,Greater Manchester,,True
+England,Hull University Teaching Hospitals NHS Trust,Humber Coast and Vale,Hull_withheld_Stroke,True
+England,Northern Lincolnshire and Goole NHS Foundation Trust,Humber Coast and Vale,,True
+England,York and Scarborough Teaching Hospitals NHS Foundation Trust,Humber Coast and Vale,,True
+England,Dartford and Gravesham NHS Trust,Kent and Medway,Brainomix e-Stroke,True
+England,East Kent Hospitals University NHS Foundation Trust,Kent and Medway,Brainomix e-Stroke,True
+England,Blackpool Teaching Hospitals NHS Foundation Trust,Lancashire and South Cumbria,Brainomix e-Stroke,True
+England,East Lancashire Hospitals NHS Trust,Lancashire and South Cumbria,,True
+England,Lancashire Teaching Hospitals NHS Foundation Trust,Lancashire and South Cumbria,,True
+England,University Hospitals of Morecambe Bay NHS Foundation Trust,Lancashire and South Cumbria,Brainomix e-Stroke,True
+England,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,Brainomix e-Stroke,True
+England,Imperial College Healthcare NHS Trust,London,,True
+England,King's College Hospital NHS Foundation Trust,London,RapidAI,True
+England,London North West University Healthcare NHS Trust,London,,True
+England,St George's University Hospitals NHS Foundation Trust,London,,True
+England,County Durham and Darlington NHS Foundation Trust,North East and North Cumbria,Brainomix e-Stroke,True
+England,North Cumbria Integrated Care NHS Foundation Trust,North East and North Cumbria,,True
+England,North Tees and Hartlepool NHS Foundation Trust,North East and North Cumbria,,True
+England,South Tees Hospitals NHS Foundation Trust,North East and North Cumbria,,True
+England,Mid Cheshire Hospitals NHS Foundation Trust,North Midlands,RapidAI,True
+England,The Dudley Group NHS Foundation Trust,North Midlands,RapidAI,True
+England,The Royal Wolverhampton NHS Trust,North Midlands,,True
+England,The Shrewsbury and Telford Hospital NHS Trust,North Midlands,RapidAI,True
+England,University Hospitals of North Midlands NHS Trust,North Midlands,RapidAI,True
+England,Royal Cornwall Hospitals NHS Trust,SW Peninsula,Brainomix e-Stroke,True
+England,Royal Devon University Healthcare NHS Foundation Trust,SW Peninsula,Brainomix e-Stroke,True
+England,Torbay and South Devon Health Care NHS Foundation Trust,SW Peninsula,Brainomix e-Stroke,True
+England,University Hospitals Plymouth NHS Trust,SW Peninsula,Brainomix e-Stroke,True
+England,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,South Yorkshire and Bassetlaw,,True
+England,East Sussex Healthcare NHS Trust,Sussex,EastSussex_withheld_Stroke,True
+England,University Hospitals Sussex NHS Foundation Trust,Sussex,Brainomix e-Stroke,True
+England,Dorset County Hospital NHS Foundation Trust,Wessex,,True
+England,Hampshire Hospitals NHS Foundation Trust,Wessex,,True
+England,Isle of Wight NHS Trust,Wessex,,True
+England,Portsmouth Hospitals University NHS Trust,Wessex,,True
+England,University Hospital Southampton NHS Foundation Trust,Wessex,,True
+England,University Hospitals Dorset NHS Foundation Trust,Wessex,RapidAI,True
+England,Sandwell and West Birmingham Hospitals NHS Trust,West Midlands,RapidAI,True
+England,University Hospitals Coventry and Warwickshire NHS Trust,West Midlands,RapidAI,True
+England,Worcestershire Acute Hospitals NHS Trust,West Midlands,RapidAI,True
+England,Wye Valley NHS Trust,West Midlands,RapidAI,True
+England,Bradford Teaching Hospitals NHS Foundation Trust,West Yorkshire and Harrogate,,True
+England,Calderdale and Huddersfield NHS Foundation Trust,West Yorkshire and Harrogate,,True
+England,Leeds Teaching Hospitals NHS Trust,West Yorkshire and Harrogate,,True
+England,Mid Yorkshire Hospitals NHS Trust,West Yorkshire and Harrogate,RapidAI,True
+England,Gloucestershire Hospitals NHS Foundation Trust,West of England,Brainomix e-Stroke,True
+England,Great Western Hospitals NHS Foundation Trust,West of England,Brainomix e-Stroke,True
+England,North Bristol NHS Trust,West of England,Brainomix e-Stroke,True
+England,Salisbury NHS Foundation Trust,West of England,Brainomix e-Stroke,True
+England,Somerset NHS Foundation Trust,West of England,,True
+Wales,Aneurin Bevan Health Board,Wales,,False
+Wales,Betsi Cadwaladr University Health Board,Wales,Brainomix e-Stroke,True
+Wales,Cardiff & Vale University Health Board,Wales,Brainomix e-Stroke,True
+Wales,Cwm Taf Morgannwg University Health Board,Wales,Brainomix e-Stroke,True
+Wales,Hywel Dda Health Board,Wales,Brainomix e-Stroke,True
+Wales,Swansea Bay University Health Board,Wales,,True

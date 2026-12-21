@@ -1,0 +1,24 @@
+.env
+**/__pycache__
+.venv
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+.vscode/settings.json
+
+# Caches
+.ruff_cache/
+.cache/
+
+# Vector copies of the figures, made with make_figures.py --formats png,pdf
+3_analysis/figures/output/*.pdf
+3_analysis/figures/output/*.svg
+
+# Raw downloads not shipped: the shipped extracts were made from them (links in SOURCES.md)
+4_external/cqc/01_October_2026_Latest_ratings.ods
+4_external/outpatient/raw/

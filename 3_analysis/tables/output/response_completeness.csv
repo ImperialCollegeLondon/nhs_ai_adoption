@@ -1,0 +1,17 @@
+group,item,question,reported,reported_of,harmonised,harmonised_of
+Systems,1--2,Number in development and deployed,135,137,,
+Systems,3,Systems listed one by one (responders reporting AI),116,117,,
+AI systems reported in FOI replies,1--2,Name,450,483,434.0,478.0
+AI systems reported in FOI replies,3a,"Setting (clinical, operational or other)",440,483,469.0,478.0
+AI systems reported in FOI replies,3b,Department,436,483,456.0,478.0
+AI systems reported in FOI replies,3d,Creator,414,483,464.0,478.0
+AI systems reported in FOI replies,3c,Deployment date (deployed systems),240,335,204.0,291.0
+Data management,4,Local patient data used for training,96,137,96.0,137.0
+Data management,5,Patient data collected for training,120,137,120.0,137.0
+Data management,6,Patient data shared with third parties,120,137,120.0,137.0
+Patient and public involvement,8,Engagement before deployment (responders with deployed AI),102,111,102.0,111.0
+Patient and public involvement,9,Ongoing engagement,122,137,122.0,137.0
+Governance,10,Named responsibility for AI,107,137,126.0,137.0
+Governance,11a,Policy on AI use,122,137,134.0,137.0
+Governance,11b,Policy on performance evaluation,122,137,134.0,137.0
+Governance,11c,Policy on bias monitoring,122,137,134.0,137.0

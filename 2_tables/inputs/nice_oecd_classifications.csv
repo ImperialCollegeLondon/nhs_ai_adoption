@@ -1,0 +1,230 @@
+canonical_ai_name,nice_esf_group,oecd_model_type,oecd_task,classification_confidence,classification_note
+1CMR,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,cardiac MRI analysis; CE class IIb
+3Mensio,Tier C: drive clinical management,Unknown,Recognition,medium,TAVI planning from CT; segmentation may be semi-automatic
+Accurx Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+AGFA Imaging,Tier C: drive clinical management,Statistical: discriminative,Recognition,medium,"Agfa CT AI package (RUBEE with Riverain ClearRead CT, lung nodules) per Agfa's Princess Alexandra customer story"
+Aidence Veye,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Aidoc,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,worklist triage/prioritisation
+AIVAL,Tier A: system service,Unknown,Event detection,medium,FOI: benchmarking and monitoring of radiology AI (department corrected to Radiology)
+AlderHey_Admissions,Tier A: system service,Statistical: discriminative,Forecasting,high,
+AlderHey_AICoding,Tier A: system service,Unknown,Recognition,medium,automated clinical coding; confirmed Tier A (model type unstated)
+AlderHey_ED,Tier A: system service,Statistical: discriminative,Forecasting,high,
+AlderHey_WNB,Tier A: system service,Statistical: discriminative,Forecasting,high,
+Annalise CT Brain,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Annalise CXR,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+ARTIQ,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+AZmed Rayvolve,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Beamtree RippleDown,Tier A: system service,Symbolic (rule-based),Reasoning with knowledge structures,high,rule-based pathology result coding/classification
+BHR_withheld_HeartMonitor,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+BHR_withheld_LungCT,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,CT lung nodule detection; classed as Hull_withheld_LungScreening
+BHR_withheld_Radiotherapy,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+BHR_withheld_Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+Blackford,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,platform hosting several algorithms
+BluePrint,Tier C: drive clinical management,Statistical: discriminative,Recognition,medium,shoulder arthroplasty planning with automated segmentation
+BoneXpert,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Brainomix e-Stroke,Tier C: diagnose,Statistical: discriminative,Recognition,high,acute stroke imaging: NICE's own Diagnose example
+BraveNGT,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+C2-Ai,Tier C: drive clinical management,Statistical: discriminative,Forecasting,high,clinical-risk prioritisation of waiting lists: affects access to care
+Canon,Outside ESF scope,Statistical: generative,Recognition,high,FOI: CT image upscaling and dose reduction; image reconstruction/acquisition embedded in scanner (SiMD); output is an image (artefact)
+Cardiff_Scoliosis,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+CareFlow Ambient AI,Tier A: system service,Statistical: generative,Interaction support,high,
+CareFlow Vitals,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+Cascader AI Platform,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,platform hosting several algorithms
+Childhood Asthma Management,Tier C: drive clinical management,Statistical: discriminative,Forecasting,medium,FOI: predicts deterioration within remote platform
+Christie_AutoContouring,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+Circle AI,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+CLEARNotes,Tier A: system service,Statistical: generative,Interaction support,high,
+CO2 AI,Tier A: system service,Unknown,Not assigned,medium,FOI: carbon footprint analysis
+CoDiagnostiX,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,dental implant surgical planning: aids treatment
+CogStack,Tier A: system service,Statistical: discriminative,Recognition,high,EHR text extraction (NLP); user decision Tier A
+CoLumbo,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Computed tomography,Outside ESF scope,Statistical: generative,Goal-driven optimisation,medium,FOI: scanner dose tailoring and workflow; SiMD
+Context Flow ADVANCE Chest CT,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Converse CX,Tier A: system service,Statistical: generative,Interaction support,medium,contact-centre virtual assistants and call summarisation
+CrossCover,Tier C: drive clinical management,Symbolic (rule-based),Reasoning with knowledge structures,medium,clinician-built decision pathways; likely rules not ML
+CTMUHB_CCLLM,Tier A: system service,Statistical: generative,Interaction support,high,
+CTMUHB_EDAttendancePrediction,Tier A: system service,Statistical: discriminative,Forecasting,high,
+CTMUHB_LibreAutoCoder,Tier A: system service,Unknown,Recognition,medium,automated clinical coding; confirmed Tier A (model type unstated)
+CTMUHB_LLM,Tier A: system service,Statistical: generative,Interaction support,high,
+Current Health Remote Monitoring,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+CW_AutomatedDischargeSummary,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+CW_Dora,Tier C: drive clinical management,Hybrid,Interaction support,high,Ufonia Dora deployment
+CW_NeoAI,Tier C: drive clinical management,Statistical: discriminative,Forecasting,high,
+CW_OcciAI,Tier A: system service,Unknown,Interaction support,medium,FOI: patient communication
+CW_PIPPRA,Tier C: drive clinical management,Statistical: discriminative,Forecasting,medium,FOI: delirium prediction
+Cydar,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,intraoperative image guidance: aids treatment
+Deep Medical,Tier A: system service,Statistical: discriminative,Forecasting,high,did-not-attend prediction
+deepcOS,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,platform hosting several algorithms
+Deephealth,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+DeepMind AI / RETFound,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Deontics,Tier C: drive clinical management,Symbolic (rule-based),Reasoning with knowledge structures,high,"computerised guideline decision support (encoded pathways); Liverpool use for acute coronary syndrome (published), so department is Cardiology"
+DictateIT,Tier A: system service,Statistical: generative,Interaction support,high,dictation and ambient structured output; confirmed as generative scribe
+Doccla Virtual Ward Platform,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+Dosium,Tier C: drive clinical management,Unknown,Reasoning with knowledge structures,medium,FOI: paediatric prescribing support; aids use of medicines
+DrDoctor,Tier A: system service,Statistical: discriminative,Forecasting,high,DNA prediction and smart overbooking
+EastLancs_withheld_CTHead,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+EastLancs_withheld_CXR,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+EastSussex_withheld_1,Not classifiable,Unknown,Not assigned,medium,"withheld; cardiology/radiology, no purpose given"
+EastSussex_withheld_Stroke,Tier C: diagnose,Statistical: discriminative,Recognition,high,acute stroke imaging: NICE's own Diagnose example
+EchoGo,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Elements,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,Brainlab cranial planning incl. AI tumour segmentation
+Emedgene,Tier C: drive clinical management,Statistical: discriminative,Reasoning with knowledge structures,high,genomic variant interpretation
+Encompass (Epic EHR),Tier C: drive clinical management,Statistical: discriminative,Forecasting,high,EHR-embedded predictive models
+ENDO-AID CADe,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Eolas Medical,Tier C: inform clinical management,Statistical: generative,Interaction support,high,guideline/knowledge search; confirmed as inform
+Epic Nebula ADS,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+Epic Nebula DNA,Tier A: system service,Statistical: discriminative,Forecasting,high,did-not-attend prediction
+Epro Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+ESNEFT_DNAPredictor,Tier A: system service,Statistical: discriminative,Forecasting,high,
+ESNEFT_OutpatientScheduler,Tier A: system service,Unknown,Goal-driven optimisation,medium,FOI: slot optimisation
+ESNEFT_TheatreScheduler,Tier A: system service,Statistical: discriminative,Forecasting,medium,FOI: predicts case durations and overruns to schedule theatres
+Etiometry,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,ICU deterioration indices
+Eyeonic,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Feops HEARTguide,Tier C: drive clinical management,Hybrid,Reasoning with knowledge structures,high,segmentation + simulation for structural heart planning
+Follow Up Finder,Tier A: system service,Unknown,Recognition,medium,mines CT/US reports to find hospital-acquired VTE for review: quality improvement
+Foundry IQ,Tier A: system service,Statistical: generative,Interaction support,high,
+FraiyaScan,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Freshservice AI agent,Tier A: system service,Statistical: generative,Interaction support,high,
+GE Apex,Outside ESF scope,Statistical: generative,Recognition,high,FOI: metal artefact reconstruction; image reconstruction/acquisition embedded in scanner (SiMD); output is an image (artefact)
+GE Healthcare Aurora SPECT/CT* gamma camera,Outside ESF scope,Statistical: generative,Recognition,medium,image reconstruction/acquisition embedded in scanner (SiMD); output is an image (artefact)
+GI Genius,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+GitHub Copilot,Tier A: system service,Statistical: generative,Interaction support,high,
+Gleamer BoneAge,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Gleamer BoneView,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+GSTT_AutoSegCT,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+GSTT_Dental,Tier C: drive clinical management,Statistical: discriminative,Recognition,medium,FOI: dental image classifier assisting workflows
+GSTT_DidNotAttend,Tier A: system service,Statistical: discriminative,Forecasting,high,did-not-attend prediction
+GSTT_EndominerAI,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,BERT NLP on endoscopy/pathology reports giving guideline surveillance intervals: guides next diagnostics
+GSTT_OsteoAI,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+GSTT_OsteoHand,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+GSTT_ScaphX,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+GSTT_Spirometry,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Halo PD-L1 AI,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+HeartFlow FFRCT,Tier C: drive clinical management,Hybrid,Recognition,high,segmentation + CFD; guides next diagnostics
+Heidi Health,Tier A: system service,Statistical: generative,Interaction support,high,
+Helptalk,Not classifiable,Unknown,Not assigned,medium,no purpose information
+HLH Lung Cancer Screening Programme,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Hull_withheld_LungScreening,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Hull_withheld_Stroke,Tier C: diagnose,Statistical: discriminative,Recognition,high,acute stroke imaging: NICE's own Diagnose example
+Ibex BoneDensity,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Ibex Galen,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+IBM AWS Citizen Engagement Model,Tier A: system service,Unknown,Interaction support,medium,
+IBM Celonis,Tier A: system service,Unknown,Event detection,medium,process mining; may be algorithmic rather than ML
+ICHT_DidNotAttend,Tier A: system service,Statistical: discriminative,Forecasting,high,did-not-attend prediction
+ICHT_withheld_dermatology,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+ICHT_withheld_LLM,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+iMagicle,Tier A: system service,Unknown,Interaction support,medium,contact-centre virtual receptionist
+InPhase AI Summarisation,Tier A: system service,Statistical: generative,Interaction support,high,summarises incident/risk records
+Jigsaw AI Clinical Coding,Tier A: system service,Unknown,Recognition,medium,automated clinical coding; confirmed Tier A (model type unstated)
+Kheiron Mia,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Ki67 APP,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Koios Thyroid,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Krisp AI Meeting Assistant,Tier A: system service,Statistical: generative,Interaction support,high,
+Lancashire_LLM,Tier A: system service,Statistical: generative,Interaction support,high,
+Leeds_withheld_Radiology,Tier C: drive clinical management,Statistical: discriminative,Recognition,low,reply withholds the product; deep learning on medical scans
+Leeds_withheld_Radiotherapy_1,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+Leeds_withheld_Radiotherapy_2,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+Lesion ID Pro,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Limbus Contour,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+Lucida Medical Pi,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Luna Rova,Tier A: system service,Statistical: discriminative,Recognition,medium,FOI: pathway validation and document classification
+Lung Vision,Tier C: drive clinical management,Statistical: discriminative,Recognition,medium,FOI: lung biopsy navigation
+Lunit INSIGHT CXR,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Lunit INSIGHT MMG,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Lyrebird AI Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+Mediaire mdprostate,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Medway_admin,Tier A: system service,Unknown,Interaction support,medium,AI contact solution for patient service centre
+MedwiseAI,Tier C: inform clinical management,Statistical: generative,Interaction support,high,clinical knowledge search; confirmed as inform
+MiADE,Tier A: system service,Statistical: discriminative,Recognition,high,EHR problem-list extraction (NLP); user decision Tier A
+Microsoft Copilot,Tier A: system service,Statistical: generative,Interaction support,high,
+Microsoft Dragon Copilot,Tier A: system service,Statistical: generative,Interaction support,high,
+Microsoft Dragon Medical One,Tier A: system service,Statistical: discriminative,Recognition,high,"speech recognition dictation, no generation"
+Microsoft Teams Premium,Tier A: system service,Statistical: generative,Interaction support,high,
+MIDI brain MRI,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+MIM,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+Mobius,Tier A: system service,Statistical: generative,Interaction support,high,
+MRSA Application,Tier C: drive clinical management,Statistical: discriminative,Recognition,medium,FOI: colour recognition of MRSA colonies in lab automation
+MVision AI,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+MWL_Homecare_AI,Tier A: system service,Statistical: discriminative,Recognition,high,reads prescription documents
+MWL_withheld_Cardiology,Not classifiable,Unknown,Not assigned,medium,
+Neocam,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,"newborn eye screening (cataract, retinoblastoma)"
+NESCT_withheld_Assistant_1,Tier A: system service,Statistical: generative,Interaction support,high,
+NESCT_withheld_Assistant_2,Tier A: system service,Statistical: generative,Interaction support,high,
+Netcall DNA Predictor,Tier A: system service,Statistical: discriminative,Forecasting,high,did-not-attend prediction
+NextGen MDT,Tier A: system service,Unknown,Not assigned,medium,FOI: streamlining lung cancer MDTs
+NorthBristol_withheld_HandoverAssistant,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+NorthBristol_withheld_Mammography,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+NorthBristol_withheld_ProstateCancer,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+NorthBristol_withheld_Radiotherapy,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+NorthBristol_withheld_Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+Nottingham_RAGModel,Tier A: system service,Statistical: generative,Interaction support,high,RAG assistant
+Nottingham_withheld_Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+Nue Health,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+Omni AI Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+OMOM VueSmart,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Optellum VNC,Tier C: drive clinical management,Statistical: discriminative,Forecasting,high,nodule malignancy risk
+Oracle Clinical AI Agent,Tier A: system service,Statistical: generative,Interaction support,high,
+OSAIRIS,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+OtterAI,Tier A: system service,Statistical: generative,Interaction support,high,
+Owkin BRCA Detection Tool,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Paige Prostate,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+PainChek,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,facial pain assessment
+Pallux,Tier C: drive clinical management,Statistical: discriminative,Recognition,medium,FOI: EHR cohort identification of cancer cachexia (finds unrecognised cases)
+PanProfiler Breast,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Papworth_CFMonitoring,Tier C: drive clinical management,Statistical: discriminative,Forecasting,medium,ML predicts deterioration from home monitoring
+Patient Status Engine (PSE),Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+Plymouth_PostOpMPI_LLM,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+Pontiro Pilot,Tier A: system service,Unknown,Recognition,medium,"image anonymisation: operational support (data governance), not a research tool"
+QP-Prostate,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Quail,Tier A: system service,Statistical: generative,Interaction support,medium,FOI: summarisation and categorisation of complaints/adverse events
+Qualitopix,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Qure.ai qCT,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Qure.ai qXR,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,worklist triage/prioritisation
+RadFormation,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+RapidAI,Tier C: diagnose,Statistical: discriminative,Recognition,high,acute stroke imaging: NICE's own Diagnose example
+RayStation auto-segmentation,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+RBfracture,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Retinsight,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Rotherham_AIHub,Tier A: system service,Unknown,Not assigned,medium,organisation-wide in-house hub; no detail
+Rotherham_AIPatientSummaries,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+RoyalBerkshire_withheld_OutpatientScheduling,Tier A: system service,Unknown,Goal-driven optimisation,medium,
+RoyalCornwall_CARES,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+RUBath_CTPA,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+Sanome Digital Twin,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,
+Sanome MEMORI,Tier C: drive clinical management,Statistical: discriminative,Event detection,high,deterioration detection
+SEHSCT_withheld_Assistant_1,Tier A: system service,Statistical: generative,Interaction support,high,
+SEHSCT_withheld_Assistant_2,Tier A: system service,Statistical: generative,Interaction support,high,
+SEHSCT_withheld_Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+Shrewsbury_withheld_Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+SHSCT_withheld_1,Not classifiable,Unknown,Not assigned,medium,
+SHSCT_withheld_2,Not classifiable,Unknown,Not assigned,medium,
+SHSCT_withheld_4,Not classifiable,Unknown,Not assigned,medium,
+Siemens Deep Resolve,Outside ESF scope,Statistical: generative,Recognition,high,image reconstruction/acquisition embedded in scanner (SiMD); output is an image (artefact)
+SimConverse,Outside ESF scope,Statistical: generative,Interaction support,high,simulated patient conversations for training
+SimFlow,Tier A: system service,Statistical: generative,Interaction support,high,
+Skin Analytics DERM,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,Diagnose if used autonomously (no dermatologist review); check per trust
+SmartSpeed,Outside ESF scope,Statistical: generative,Recognition,high,image reconstruction/acquisition embedded in scanner (SiMD); output is an image (artefact)
+Somerset_EDAdmissionPrediction,Tier A: system service,Statistical: discriminative,Forecasting,high,
+SouthTees_withheld_Pathology,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,
+SouthTees_withheld_Radiotherapy,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,radiotherapy auto-contouring/planning: aids treatment
+SpeechAmbient,Tier A: system service,Statistical: generative,Interaction support,high,
+StrokeViewer,Tier C: diagnose,Statistical: discriminative,Recognition,high,acute stroke imaging: NICE's own Diagnose example
+Synthesia,Outside ESF scope,Statistical: generative,Interaction support,high,FOI: HR training videos
+T-Pro,Tier A: system service,Statistical: generative,Interaction support,high,FOI: ambient voice documentation (T-Pro Copilot)
+TAPFLO (TrakCare Artificial Intelligence Patient Flow Optimisation),Tier A: system service,Unknown,Goal-driven optimisation,medium,patient flow optimisation
+The Evidence Company Agent,Tier A: system service,Unknown,Interaction support,medium,name only; vendor not found
+TORTUS AI Scribe,Tier A: system service,Statistical: generative,Interaction support,high,
+TrafficLog Fleet Telematics,Tier A: system service,Unknown,Not assigned,medium,FOI: fleet management analytics
+Ufonia Dora,Tier C: drive clinical management,Hybrid,Interaction support,high,autonomous clinical follow-up calls; registered medical device
+UNiD Hub Adaptive Spine Intelligence,Tier C: drive clinical management,Statistical: discriminative,Recognition,high,spine surgery planning: aids treatment
+WestHerts_DischargeAI,Tier A: system service,Statistical: generative,Interaction support,high,"clinical summarisation; Tier A like scribes, caveat (MHRA may regard as medical device)"
+WestSuffolk_withheld_1,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_2,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_3,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_4,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_5,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_6,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_7,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_8,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WestSuffolk_withheld_9,Not classifiable,Unknown,Not assigned,medium,withheld; no purpose given
+WyeValley_withheld_NurseScribe,Tier A: system service,Statistical: generative,Interaction support,high,

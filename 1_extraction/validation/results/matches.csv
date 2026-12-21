@@ -1,0 +1,55 @@
+sample_id,ref_index,test_index,manual_name,pipeline_name,matched_on,product,similarity
+M01,0,2,BonExpert Radiology AI,BoneXpert,product,BoneXpert,1.0
+M01,2,0,CXR AI,Chest X-Ray AI (CXR AI),name,,1.0
+M01,1,1,Annalise,CT Brain AI,vendor,,1.0
+M02,9,9,Co-pilot,Co-pilot,product,Microsoft Copilot,1.0
+M02,8,8,Skin Analytics,Skin Analytics,product,Skin Analytics DERM,1.0
+M02,7,7,Brainomix,Brainomix,product,Brainomix e-Stroke,1.0
+M02,6,6,Ufonia Dora (AI),Ufonia Dora (AI),product,Ufonia Dora,1.0
+M02,3,3,Clear Notes 33N,Clear Notes 33N,product,CLEARNotes,1.0
+M02,5,5,Aidence,Aidence - detection of Lung cancer,name,,1.0
+M02,4,4,IBEX AI,IBEX AI,name,,1.0
+M04,10,10,Annalise,,vendor,,1.0
+M06,11,11,Annalise AI,,vendor,,1.0
+M07,12,12,Annalise AI,Annalise AI product,name,,1.0
+M07,14,13,,,department+year,,0.0
+M07,15,16,,,department+year,,0.0
+M07,16,15,,,department+year,,0.0
+M07,13,14,,,department,,0.0
+M08,19,19,Microsoft Copilot,Microsoft Copilot Chat (NHS.net tenant),product,Microsoft Copilot,1.0
+M08,18,18,Deep Medical,Deep Medical - Dynamic Scheduling / Insights,product,Deep Medical,1.0
+M08,17,17,Finance GenAI Data Quality Assessment,Finance GenAI Data Quality Assessment (proof of value),name,,1.0
+M14,20,21,Microsoft Copilot,Microsoft Copilot,product,Microsoft Copilot,1.0
+M15,21,22,Copilot,Copilot,product,Microsoft Copilot,1.0
+M15,22,23,AI Derm,AI Derm,name,,1.0
+M16,24,25,Gleamer,Gleamer,product,Gleamer BoneView,1.0
+M16,23,24,Microsoft Teams Premium,Microsoft Teams Premium,product,Microsoft Teams Premium,1.0
+M16,25,26,Wysa,Wysa,name,,1.0
+M17,26,27,MS Copilot,MS Co-Pilot (NHS tenant version),name,,0.9
+M18,27,28,Copilot via Microsoft,CoPilot via Microsoft,product,Microsoft Copilot,1.0
+M19,53,64,Painchek,Painchek,product,PainChek,1.0
+M19,52,63,TrafficLog Fleet Telematics,TrafficLog Fleet Telematics,product,TrafficLog Fleet Telematics,1.0
+M19,51,61,OMOM VueSmart,OMOM VueSmart,product,OMOM VueSmart,1.0
+M19,50,59,EMEDGENE,EMEDGENE,product,Emedgene,1.0
+M19,49,55,CO2 AI,CO2 AI,product,CO2 AI,1.0
+M19,48,54,AI Assitance,AI Assitance,product,CoDiagnostiX,1.0
+M19,47,52,Pallux,Pallux,product,Pallux,1.0
+M19,46,51,Ambient Scribe,Ambient Scribe,product,Heidi Health,1.0
+M19,45,50,NextGen MDT,NextGen MDT,product,NextGen MDT,1.0
+M19,44,48,SimConverse,SimConverse,product,SimConverse,1.0
+M19,43,47,Quail,Quail,product,Quail,1.0
+M19,42,46,Copilot,Copilot,product,Microsoft Copilot,1.0
+M19,41,45,BoneXpert,BoneXpert,product,BoneXpert,1.0
+M19,40,44,Omni AI Scribe,Omni AI Scribe,product,Omni AI Scribe,1.0
+M19,39,41,Childhood Asthma Management,Childhood Asthma Management,product,Childhood Asthma Management,1.0
+M19,38,40,Childhood Asthma Management,Childhood Asthma Management,product,Childhood Asthma Management,1.0
+M19,37,38,MRSA Application,MRSA Application,product,MRSA Application,1.0
+M19,36,37,Gallen Prostate,Gallen Prostate,product,Ibex BoneDensity,1.0
+M19,35,36,Qualitopix (AI QC for PD-L1),Qualitopix (AI QC for PD-L1),product,Qualitopix,1.0
+M19,34,35,Ki67 APP,Ki67 APP,product,Ki67 APP,1.0
+M19,33,34,Halo PD-L1 AI,Halo PD-L1 AI,product,Halo PD-L1 AI,1.0
+M19,32,33,PanProfiler Breast,PanProfiler Breast,product,PanProfiler Breast,1.0
+M19,31,32,BRCA deterction tool,BRCA deterction tool,product,Owkin BRCA Detection Tool,1.0
+M19,30,31,Strokeviewer,Strokeviewer,product,StrokeViewer,1.0
+M19,29,30,AIVAL,AIVAL,product,AIVAL,1.0
+M19,28,29,BraveNGT,BraveNGT,product,BraveNGT,1.0

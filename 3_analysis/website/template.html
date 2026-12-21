@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NHS AI Census</title>
+<style>
+:root{
+  --page:#f9f9f7; --bg:#fcfcfb; --panel:#f3f3f0; --ink:#0b0b0b; --ink2:#52514e; --ink3:#898781;
+  --line:#e1e0d9; --axis:#c3c2b7; --nodata:#e3e3e3; --edge:#ffffff; --hatch:#52514e; --hl:#0b0b0b;
+  --r0:#dbe8f5; --r1:#a9cbe7; --r2:#6fa8d6; --r3:#3a82c0; --r4:#1a5ea0; --r5:#0b3a6e;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --neutral:#9a9893;
+  --warn-bg:#fff4dc; --warn-ink:#6b4a00; --bad-bg:#fbe6e4; --bad-ink:#8a2420; --ok-bg:#e3f3e3; --ok-ink:#1d5c1d;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --page:#0d0d0d; --bg:#1a1a19; --panel:#222220; --ink:#f0efec; --ink2:#c3c2b7; --ink3:#898781;
+    --line:#2c2c2a; --axis:#383835; --nodata:#3a3936; --edge:#1a1a19; --hatch:#c9c7c1; --hl:#ffffff;
+    --r0:#1b2f45; --r1:#1f4a72; --r2:#2a6aa3; --r3:#4c8fcb; --r4:#86b6e0; --r5:#cfe2f4;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --neutral:#77756f;
+    --warn-bg:#3a2e12; --warn-ink:#f2d08a; --bad-bg:#3d1c1a; --bad-ink:#f2a9a3; --ok-bg:#16301a; --ok-ink:#9fd89f;
+  }
+}
+:root[data-theme="dark"]{
+  --page:#0d0d0d; --bg:#1a1a19; --panel:#222220; --ink:#f0efec; --ink2:#c3c2b7; --ink3:#898781;
+  --line:#2c2c2a; --axis:#383835; --nodata:#3a3936; --edge:#1a1a19; --hatch:#c9c7c1; --hl:#ffffff;
+  --r0:#1b2f45; --r1:#1f4a72; --r2:#2a6aa3; --r3:#4c8fcb; --r4:#86b6e0; --r5:#cfe2f4;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --neutral:#77756f;
+  --warn-bg:#3a2e12; --warn-ink:#f2d08a; --bad-bg:#3d1c1a; --bad-ink:#f2a9a3; --ok-bg:#16301a; --ok-ink:#9fd89f;
+}
+*{box-sizing:border-box}
+html,body{background:var(--page)}
+body{margin:0;color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+a.lk{color:var(--s1);text-decoration:none;cursor:pointer}
+a.lk:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:21px;font-weight:600;margin:0 0 2px}
+.authors{color:var(--ink2);margin:0 0 2px;font-size:13px}
+.paperlink{margin:0 0 6px;font-size:13px}
+.sub{color:var(--ink2);margin:0 0 10px;font-size:13px}
+.caveat{font-size:12px;color:var(--ink2);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin:0 0 12px}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:14px;overflow-x:auto}
+.tab{font:inherit;font-size:14px;background:none;border:0;border-bottom:2px solid transparent;color:var(--ink2);padding:8px 14px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+.tab:hover{color:var(--ink)}
+select,button,input[type=search]{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+input[type=search]{min-width:220px}
+button{cursor:pointer}
+button:hover,select:hover{border-color:var(--ink3)}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;padding:0 0 12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.controls label{display:flex;flex-direction:column;font-size:12px;color:var(--ink2);gap:3px}
+.controls label.chk{flex-direction:row;align-items:center;gap:6px;padding-bottom:6px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px;align-items:start}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.side{background:var(--bg);border:1px solid var(--line);border-radius:10px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+@media (max-width:900px){.side{position:static;max-height:none}}
+.side .hd{position:sticky;top:0;background:var(--bg);padding:12px 14px 8px;border-bottom:1px solid var(--line);z-index:1}
+.side .bd{padding:10px 14px 14px}
+.side h2{font-size:15px;font-weight:600;margin:0}
+.side h3{font-size:13px;font-weight:600;margin:14px 0 4px}
+.note{font-size:12px;color:var(--ink3);margin:4px 0 0}
+.m{color:var(--ink2);font-size:12.5px}
+.back{font-size:12px;padding:3px 8px;margin-bottom:8px}
+.mapbox{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+svg.map{display:block;width:100%;max-width:640px;margin:0 auto;height:auto;touch-action:none}
+#map-explain{margin:14px 0 0}
+.area{stroke:var(--edge);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+.zoombtns{position:absolute;top:8px;right:8px;display:flex;gap:6px}
+.banner{position:absolute;top:8px;left:8px;right:170px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:12.5px;display:flex;gap:8px;align-items:center}
+.banner[hidden],[hidden]{display:none!important}
+.banner button{padding:2px 8px;font-size:12px}
+.legend{padding:10px 12px 12px;font-size:12px;color:var(--ink2);border-top:1px solid var(--line)}
+.legend .bar{height:10px;border-radius:2px;margin:4px 0 2px}
+.legend .ticks{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.keys{display:flex;gap:16px;margin-top:8px;flex-wrap:wrap}
+.sw{display:inline-block;width:14px;height:10px;vertical-align:-1px;margin-right:5px;border-radius:2px}
+.hlpath{fill:none;stroke:var(--hl);stroke-width:2;vector-effect:non-scaling-stroke;pointer-events:none}
+.selpath{fill:none;stroke:var(--hl);stroke-width:2.6;stroke-dasharray:5 3;vector-effect:non-scaling-stroke;pointer-events:none}
+table.list{width:100%;border-collapse:collapse;font-size:12.5px}
+table.list td,table.list th{padding:5px 6px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;vertical-align:top}
+table.list th{font-weight:600;font-size:11.5px;color:var(--ink2);text-align:left;border-top:0;border-bottom:1px solid var(--line);white-space:nowrap}
+table.list th.sortable{cursor:pointer;user-select:none}
+table.list th.sortable:hover{color:var(--ink)}
+table.list th[aria-sort]::after{content:" ▾";font-size:10px}
+table.list th[aria-sort="ascending"]::after{content:" ▴"}
+table.list td.v,table.list th.v{text-align:right;white-space:nowrap}
+table.list td.n{color:var(--ink3);text-align:right;width:34px}
+table.list tr.click{cursor:pointer}
+table.list tr.click:hover,table.list tr.on{background:var(--panel)}
+table.list .s{color:var(--ink3);font-size:11.5px}
+.pill{display:inline-block;font-size:11px;border-radius:999px;padding:0 7px;line-height:18px;white-space:nowrap;border:1px solid var(--line);color:var(--ink2)}
+.pill.ok{background:var(--ok-bg);color:var(--ok-ink);border-color:transparent}
+.pill.warn{background:var(--warn-bg);color:var(--warn-ink);border-color:transparent}
+.pill.bad{background:var(--bad-bg);color:var(--bad-ink);border-color:transparent}
+.tag{font-size:11px;color:var(--ink2);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap}
+.orgrow{display:flex;justify-content:space-between;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:8px 2px;font-size:13px}
+.orgrow:hover{background:var(--panel)}
+.orgrow[aria-expanded="true"]{font-weight:600}
+.orgbody{padding:2px 2px 12px}
+.reason{font-size:12.5px;border-radius:6px;padding:7px 9px;margin:4px 0 8px}
+.reason.bad{background:var(--bad-bg);color:var(--bad-ink)}
+.reason.warn{background:var(--warn-bg);color:var(--warn-ink)}
+.reason.ok{background:var(--panel);color:var(--ink2)}
+.sys{list-style:none;margin:0;padding:0}
+.sys li{padding:5px 0;border-top:1px solid var(--line);font-size:12.5px}
+.sys li .s{display:block;color:var(--ink3);font-size:11.5px}
+.kv{width:100%;border-collapse:collapse;font-size:12.5px;margin:4px 0}
+.kv td{padding:4px 0;border-top:1px solid var(--line);vertical-align:top}
+.kv td:first-child{color:var(--ink2);width:42%;padding-right:8px}
+.cmp{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0 4px}
+.cmp th{font-weight:600;font-size:11px;color:var(--ink2);text-align:right;padding:3px 4px;border-bottom:1px solid var(--line)}
+.cmp th:first-child,.cmp td:first-child{text-align:left;padding-left:0}
+.cmp td{text-align:right;padding:4px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.cmp tr.r{cursor:pointer}.cmp tr.r:hover{background:var(--panel)}
+.cmp tr.on td{font-weight:600}
+.cmp .cur{background:var(--panel)}
+.cmp tr.nr td{color:var(--ink3)}
+.dom{display:grid;grid-template-columns:1fr;gap:8px;margin-top:6px}
+.card{border:1px solid var(--line);border-radius:8px;padding:9px 10px;background:var(--bg)}
+.card.cur{border-color:var(--ink3);background:var(--panel)}
+.card h4{font-size:12.5px;margin:0;font-weight:600;color:var(--ink2)}
+.card .sc{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums}
+.card .sc small{font-size:11.5px;color:var(--ink3);font-weight:400}
+.meter{height:6px;background:var(--line);border-radius:3px;margin:3px 0 7px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--r3);border-radius:3px}
+.card table{width:100%;border-collapse:collapse;font-size:12px}
+.card td{padding:3px 0;border-top:1px solid var(--line);vertical-align:top}
+.card td.v{text-align:right;padding-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.na{color:var(--ink3)}
+.idxhead{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin:6px 0 2px}
+.idxhead .big{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.foot{font-size:11.5px;color:var(--ink3);margin-top:8px}
+.tablebox{background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:calc(100vh - 160px)}
+.tablebox table.list th{position:sticky;top:0;background:var(--bg);padding-top:9px}
+.count{font-size:12.5px;color:var(--ink2);margin:0 0 8px}
+.empty{color:var(--ink3);font-size:13px;padding:30px 10px;text-align:center}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:16px}
+@media (max-width:600px){.charts{grid-template-columns:1fr}}
+.chart{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px 10px;min-width:0}
+.chart h3{font-size:14.5px;margin:0;font-weight:600}
+.chart .cs{font-size:12px;color:var(--ink2);margin:2px 0 8px}
+.chart .ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.chart .ctl select{font-size:12px;padding:3px 6px}
+.chart .body{width:100%}
+.chart .body svg{display:block;overflow:visible}
+.chart .acts{display:flex;gap:6px;justify-content:flex-end;margin-top:6px}
+.chart .acts button{font-size:12px;padding:3px 9px}
+.chart .tbl{margin-top:8px;max-height:260px;overflow:auto}
+.chart .bar,.chart .clk{cursor:pointer}
+.chart .bar:hover{opacity:.85}
+.chart .clk:hover{text-decoration:underline}
+.drill{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.drill .dh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:4px}
+.drill .dh b{font-size:13px}
+.drill .dh .s{color:var(--ink3);font-size:11.5px}
+.drill .x{font-size:12px;padding:2px 8px}
+.drill .dt{max-height:280px;overflow:auto}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;border-radius:0;font-size:12px;padding:3px 9px;background:var(--bg)}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.tip{position:fixed;pointer-events:none;z-index:10;max-width:340px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.18);padding:9px 11px;font-size:12.5px;display:none}
+.tip .t{font-weight:600;font-size:13px}
+.tip .mm{color:var(--ink2);margin-bottom:5px}
+.tip .big{font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.tip table{border-collapse:collapse;width:100%;margin-top:5px}
+.tip td{padding:2px 0;border-top:1px solid var(--line);vertical-align:top}
+.tip td.v{text-align:right;padding-left:10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tip .nr{color:var(--ink3)}
+.tip .hint{color:var(--ink3);font-size:11.5px;margin-top:5px}
+.tip .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.about{max-width:760px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 22px 18px}
+.about h2{font-size:16px;margin:18px 0 6px}
+.about p,.about li{font-size:13.5px;color:var(--ink2)}
+.about dt{font-weight:600;font-size:13.5px;margin-top:8px}
+.about dd{margin:2px 0 0 0;font-size:13.5px;color:var(--ink2)}
+details.tv{margin-top:14px}
+details.tv summary{display:inline-block;cursor:pointer;font-size:14px;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+details.tv summary:hover{border-color:var(--ink3)}
+details.tv[open] summary{margin-bottom:10px}
+details.tv table.list{font-size:13.5px}
+details.tv table.list td,details.tv table.list th{padding:7px 10px}
+.mapnote{font-size:12.5px;color:var(--ink2);margin:-4px 0 12px;max-width:900px}
+.explain{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:4px 18px 12px;margin:0 0 14px;font-size:13px;color:var(--ink2)}
+.explain h2{font-size:15px;color:var(--ink);margin:12px 0 4px}
+.explain ul{margin:4px 0;padding-left:20px}
+.explain li{margin:2px 0}
+.explain b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>A Nationwide Census of Artificial Intelligence Adoption in UK Acute Care</h1>
+  <p class="authors">Alfred J. Balston*, Jacob N. R. Walker*, Noura Ezaz-Nikpay*, Amy P. K. Nelson, Mohamad Zeina, Ioanna Tzoulaki, A. Aldo Faisal <span class="m">(*equal contribution)</span></p>
+  <p class="paperlink"><a class="lk" href="#" data-placeholder="paper-doi">Read the paper</a> · <a class="lk" href="https://doi.org/10.6084/m9.figshare.35367010">Download the data</a> · Citation details will be added on publication</p>
+  <p class="sub">AI systems deployed or in development in 161 NHS acute trusts and health boards, from Freedom of Information requests and public sources.</p>
+  <p class="caveat" id="caveat"></p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-t="map">Map</button>
+    <button class="tab" role="tab" data-t="systems">AI systems</button>
+    <button class="tab" role="tab" data-t="vendors">Vendors</button>
+    <button class="tab" role="tab" data-t="index">PSAI</button>
+    <button class="tab" role="tab" data-t="charts">Charts</button>
+    <button class="tab" role="tab" data-t="about">About</button>
+  </div>
+
+  <!-- MAP -->
+  <section class="pane" id="tab-map" hidden>
+    <div class="controls">
+      <label>Metric<select id="metric"></select></label>
+      <label id="agglab">Per area<select id="agg"></select></label>
+    </div>
+    <p class="mapnote">Each area is a health system: an Integrated Care Board in England, an NHS board in Scotland, a health board in Wales and a Health and Social Care trust in Northern Ireland. Organisations are placed in the area they belong to, and only organisations that responded to the request are counted. The colour scale stops at the 95th percentile, so one or two extreme areas do not wash out the rest. English areas with a single responding organisation are hatched, because their value is one organisation's.</p>
+    <div class="grid">
+      <div>
+        <div class="mapbox">
+          <svg class="map" id="map" role="img" aria-label="Choropleth map of the UK by health system area"></svg>
+          <div class="banner" id="banner" hidden></div>
+          <div class="zoombtns"><button id="london">London</button><button id="reset">Whole UK</button></div>
+          <div class="legend">
+            <div id="ltitle"></div>
+            <div class="bar" id="lbar"></div>
+            <div class="ticks" id="lticks"></div>
+            <div class="keys">
+              <span><span class="sw" style="background:var(--nodata)"></span><span id="nokey">No responding organisation</span></span>
+              <span id="hkey"><svg width="14" height="10" style="vertical-align:-1px;margin-right:5px"><rect width="14" height="10" fill="url(#hatchpat)" stroke="var(--hatch)" stroke-width=".6"/></svg>One responding organisation (England)</span>
+            </div>
+          </div>
+        </div>
+        <p class="note credit">Map boundaries: England and Wales: Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2023. Scotland: Copyright Scottish Government, contains Ordnance Survey data © Crown copyright and database right 2018. Northern Ireland: Department of Health trust boundaries, from OpenDataNI, licensed under the Open Government Licence v3.0.</p>
+        <div class="explain" id="map-explain" hidden></div>
+        <details class="tv"><summary>Show the map as a table</summary><div id="tbl" class="tablebox"></div></details>
+      </div>
+      <aside class="side" id="side"></aside>
+    </div>
+  </section>
+
+  <!-- AI SYSTEMS -->
+  <section class="pane" id="tab-systems" hidden>
+    <div class="controls">
+      <label>Search<input type="search" id="sq" placeholder="AI system or vendor"></label>
+      <label>NICE group<select id="sg"></select></label>
+      <label>Model type<select id="st"></select></label>
+      <label>Creator<select id="sc"></select></label>
+      <label>UK registration<select id="sr"></select></label>
+      <label class="chk"><input type="checkbox" id="sd"> Deployed somewhere</label>
+    </div>
+    <div class="grid">
+      <div><p class="count" id="scount"></p><div class="tablebox"><table class="list" id="stable"></table></div></div>
+      <aside class="side" id="sside"></aside>
+    </div>
+  </section>
+
+  <!-- VENDORS -->
+  <section class="pane" id="tab-vendors" hidden>
+    <div class="controls">
+      <label>Search<input type="search" id="vq" placeholder="Vendor or product"></label>
+      <label>Country<select id="vc"></select></label>
+    </div>
+    <div class="grid">
+      <div><p class="count" id="vcount"></p><div class="tablebox"><table class="list" id="vtable"></table></div></div>
+      <aside class="side" id="vside"></aside>
+    </div>
+  </section>
+
+  <!-- INDEX -->
+  <section class="pane" id="tab-index" hidden>
+    <div class="explain" id="psai-explain">
+      <h2>What the PSAI measures</h2>
+      <p>The Public-Source AI Adoption Index (PSAI) summarises how far each organisation has adopted AI, from its Freedom of Information response and public evidence of deployment rather than self-assessment. Scores run from 0 to 100 and are relative: they show where an organisation stands among the <span class="nidx"></span> organisations that responded, not against a fixed standard. It has three equally weighted domains:</p>
+      <ul>
+        <li><b>AI integration</b> (current use): the number of deployed AI systems, and the share of the organisation's clinical services with at least one deployed system.</li>
+        <li><b>Development capability</b> (capacity to build AI): the number of AI systems in development, whether any system was built in-house (credited only to the organisation that built it), and whether local patient data had been used or collected to train AI.</li>
+        <li><b>Governance and engagement</b> (safe and transparent use): how many of three AI policy areas are covered (use, performance evaluation, bias monitoring), whether a named person, team or committee is responsible for AI, and whether patients and the public were involved before deployment and on an ongoing basis.</li>
+      </ul>
+      <h2>How it is calculated</h2>
+      <ul>
+        <li>Each indicator is turned into a percentile rank (0 to 100) among the organisations that answered that question.</li>
+        <li>A domain score is the mean of the organisation's answered indicators; unanswered indicators are left out rather than filled in.</li>
+        <li>The PSAI is the unweighted mean of the three domain scores, and organisations are ranked by it.</li>
+        <li>Two organisations answered none of the governance and engagement questions. Their score for that domain was estimated from their other two domain scores, size and nation (marked *).</li>
+        <li>The rank range shown for each organisation is the best and worst rank it takes across alternative versions of the index, such as leaving out the counts of AI systems or scoring unanswered questions as "no".</li>
+      </ul>
+    </div>
+    <div class="controls">
+      <label>Search<input type="search" id="iq" placeholder="Organisation"></label>
+      <label>Nation<select id="in"><option>All</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select></label>
+    </div>
+    <div class="grid">
+      <div><p class="count" id="icount"></p><div class="tablebox"><table class="list" id="itable"></table></div>
+        <p class="foot" id="inote"></p></div>
+      <aside class="side" id="iside"></aside>
+    </div>
+  </section>
+
+  <!-- CHARTS -->
+  <section class="pane" id="tab-charts" hidden>
+    <div class="controls">
+      <label>Nation<select id="fn"><option>All</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select></label>
+      <label>Setting<select id="fs"><option value="all">Clinical and operational</option><option value="c">Clinical only</option><option value="o">Operational only</option></select></label>
+      <label class="chk"><input type="checkbox" id="fx"> Exclude Microsoft Copilot</label>
+    </div>
+    <div class="charts">
+      <div class="chart" id="ch-adopt">
+        <h3>Organisations with at least one deployed AI system</h3>
+        <p class="cs">Share of organisations, by month of first deployment. Organisations with deployed AI but no dated system take the median date of the systems they use. Deployments dated only by year are spread evenly over that year, as in the paper.</p>
+        <div class="ctl"><select data-k="den"><option value="all">% of all surveyed organisations</option><option value="known">% of organisations with data</option></select></div>
+        <div class="body"></div><div class="drill" hidden></div><div class="tbl" hidden></div>
+        <div class="acts"><button data-act="table">Table</button><button data-act="svg">SVG</button><button data-act="png">PNG</button></div>
+      </div>
+      <div class="chart" id="ch-dept">
+        <h3>AI system instances by department</h3>
+        <p class="cs">Deployed and in development (including pilots). An instance used in several departments counts in each. Click a bar to list the AI systems.</p>
+        <div class="ctl"><select data-k="top"><option value="10">Top 10 departments</option><option value="15">Top 15</option><option value="40">All departments</option></select></div>
+        <div class="body"></div><div class="drill" hidden></div><div class="tbl" hidden></div>
+        <div class="acts"><button data-act="table">Table</button><button data-act="svg">SVG</button><button data-act="png">PNG</button></div>
+      </div>
+      <div class="chart" id="ch-nice">
+        <h3>NICE Evidence Standards Framework group by model type</h3>
+        <p class="cs">How each system's output is used (NICE group) and its OECD model type. Click a bar to list the AI systems.</p>
+        <div class="ctl"><div class="seg" data-k="dim"><button data-v="nice">NICE group</button><button data-v="model">Model type</button><button data-v="both" aria-pressed="true">Both</button></div><div class="seg" data-k="status"><button data-v="0" aria-pressed="true">Deployed</button><button data-v="1">In development</button></div><div class="seg" data-k="unit"><button data-v="inst" aria-pressed="true">Instances</button><button data-v="uniq">Unique systems</button></div></div>
+        <div class="body"></div><div class="drill" hidden></div><div class="tbl" hidden></div>
+        <div class="acts"><button data-act="table">Table</button><button data-act="svg">SVG</button><button data-act="png">PNG</button></div>
+      </div>
+      <div class="chart" id="ch-cum">
+        <h3>Cumulative deployed instances by NICE group</h3>
+        <p class="cs" id="cumnote">Deployed instances with a date only.</p>
+        <div class="ctl"><div class="seg" data-k="by"><button data-v="nice" aria-pressed="true">NICE group</button><button data-v="model">Model type</button><button data-v="reg">UK registration</button></div></div>
+        <div class="body"></div><div class="drill" hidden></div><div class="tbl" hidden></div>
+        <div class="acts"><button data-act="table">Table</button><button data-act="svg">SVG</button><button data-act="png">PNG</button></div>
+      </div>
+      <div class="chart" id="ch-top">
+        <h3>Most widely deployed</h3>
+        <p class="cs">Deployed instances. Systems whose names were withheld are not shown.</p>
+        <div class="ctl"><div class="seg" data-k="by"><button data-v="p" aria-pressed="true">AI systems</button><button data-v="v">Vendors</button></div><select data-k="n"><option value="15">Top 15</option><option value="25">Top 25</option></select></div>
+        <div class="body"></div><div class="drill" hidden></div><div class="tbl" hidden></div>
+        <div class="acts"><button data-act="table">Table</button><button data-act="svg">SVG</button><button data-act="png">PNG</button></div>
+      </div>
+      <div class="chart" id="ch-country">
+        <h3>Vendors by country</h3>
+        <p class="cs">Distinct vendors with at least one AI system in the selection. Click a bar to list the AI systems.</p>
+        <div class="body"></div><div class="drill" hidden></div><div class="tbl" hidden></div>
+        <div class="acts"><button data-act="table">Table</button><button data-act="svg">SVG</button><button data-act="png">PNG</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="pane" id="tab-about" hidden>
+    <div class="about">
+      <h2>About the census</h2>
+      <p>We sent identical Freedom of Information requests to all 161 acute NHS organisations in the UK: 134 English trusts, 14 Scottish NHS boards, 8 Welsh health boards (including Velindre University NHS Trust) and 5 Northern Irish Health and Social Care trusts. <span class="sent"></span> Responses were extracted with a validated, semi-automated pipeline, harmonised by hand, and supplemented with public sources (press releases, news, organisation websites and registers). Data are correct as of <span class="asof"></span>.</p>
+      <h2>Definitions</h2>
+      <dl>
+        <dt>AI system instance</dt><dd>One AI system at one organisation. Each instance is either deployed or in development (including pilots).</dd>
+        <dt>Unique AI system</dt><dd>A distinct product, counted once however many organisations use it.</dd>
+        <dt>NICE Evidence Standards Framework group</dt><dd>How the system's output is used. Tier A (system services) saves costs or staff time without informing care decisions. Tier C covers systems that inform clinical management, drive clinical management, diagnose or treat. Tier B (patient-facing communication) was out of scope. Groups follow how each system was reported to be used, which may differ from its regulatory intended purpose.</dd>
+        <dt>Model type</dt><dd>From the OECD Framework for the Classification of AI Systems: statistical (discriminative or generative), symbolic (rule-based) or hybrid.</dd>
+        <dt>UK registration</dt><dd>Medical device registration with the MHRA, searched for commercial products with a named vendor. A product may fall outside medical device regulation, or be registered under another name. In-house systems and systems whose vendor was withheld were not searched.</dd>
+        <dt>Public-Source AI Adoption Index (PSAI)</dt><dd>The mean of three domains (AI integration, development capability, and governance and engagement), each the mean of percentile-ranked indicators from the FOI response and publicly available evidence of deployment. Available for organisations that responded.</dd>
+      </dl>
+      <h2>Caveats</h2>
+      <ul>
+        <li>FOI responses report information as held by each organisation, which may be incomplete. Many organisations do not keep a central register of AI systems, so counts are likely to be underestimates.</li>
+        <li>Organisations that did not respond are included only where public sources identified AI use; public sources can confirm AI use but not its absence.</li>
+        <li>Values for areas with one or two responding organisations rest on very few responses.</li>
+        <li>AI adoption is changing quickly; systems may have been deployed or withdrawn since the census.</li>
+      </ul>
+      <h2>Data and code</h2>
+      <p>Data: <a class="lk" href="https://doi.org/10.6084/m9.figshare.35367010">figshare, doi.org/10.6084/m9.figshare.35367010</a>. Analysis code: <a class="lk" href="https://github.com/ImperialCollegeLondon/nhs_ai_adoption">github.com/ImperialCollegeLondon/nhs_ai_adoption</a>.</p>
+      <h2>Citation</h2>
+      <p>Balston AJ, Walker JNR, Ezaz-Nikpay N, Nelson APK, Zeina M, Tzoulaki I, Faisal AA. A Nationwide Census of Artificial Intelligence Adoption in UK Acute Care. Journal and DOI to be added on publication. <a class="lk" href="#" data-placeholder="paper-doi">Link to paper</a></p>
+    </div>
+  </section>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+/* D3 v7.9.0, https://d3js.org, built into the page by 3_analysis/website/build_website.py
+   from vendor/d3-7.9.0.min.js. Licence (ISC):
+__D3_LICENSE__
+*/
+__D3__
+</script>
+<script>
+const DATA = __DATA__;
+const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt = v => v==null||isNaN(v) ? "–" : (Math.abs(v)>=100||Number.isInteger(v)) ? d3.format(",.0f")(v) : d3.format(",.1f")(v);
+const f1 = v => v==null ? "–" : d3.format(".1f")(v);
+const pctf = (a,b) => b ? `${Math.round(100*a/b)}%` : "–";
+document.querySelectorAll(".sent").forEach(e=>e.textContent=DATA.sent);
+document.querySelectorAll(".asof").forEach(e=>e.textContent=DATA.asof);
+document.querySelectorAll(".nidx").forEach(e=>e.textContent=DATA.n_index);
+document.getElementById("caveat").textContent = `Data correct as of ${DATA.asof}. Based on Freedom of Information responses, supplemented with public sources. ${DATA.sent} Organisations may have deployed, started or stopped AI systems since.`;
+
+// ---------------------------------------------------------------- derived data
+const ORGS = DATA.orgs, PRODS = DATA.prods;
+ORGS.forEach((o,i)=>{ o.i=i; o.inst=[]; });
+PRODS.forEach((p,i)=>{ p.i=i; p.inst=[]; });
+const INSTS = DATA.inst.map(([oi,pi,s,dt,dp,se,src,yo],j)=>{ const x={j,oi,pi,s,dt,dp,se,src,yo}; ORGS[oi].inst.push(x); PRODS[pi].inst.push(x); return x; });
+// a deployment dated only by year is stored as July of that year: show the year, and in the
+// timelines spread it evenly over the year's months (the manuscript figures do the same)
+function dLabel(x){ return x.yo ? x.dt.slice(0,4) : x.dt; }
+function pBy(x, mo){  // probability the deployment had happened by the end of month mo
+  if (!x.yo) return parseM(x.dt) <= mo ? 1 : 0;
+  const y = +x.dt.slice(0,4), my = mo.getFullYear();
+  return my < y ? 0 : my > y ? 1 : (mo.getMonth()+1)/12;
+}
+const ORG_BY_NAME = new Map(ORGS.map(o=>[o.o,o]));
+PRODS.forEach(p=>{
+  p.nDep = p.inst.filter(x=>x.s===0).length; p.nDev = p.inst.length-p.nDep;
+  p.nOrg = new Set(p.inst.map(x=>x.oi)).size;
+  p.depts = [...new Set(p.inst.flatMap(x=>x.dp))].sort();
+  const f0 = d3.least(p.inst.filter(x=>x.dt), (a,b)=>d3.ascending(a.dt,b.dt)||d3.ascending(a.yo,b.yo));
+  p.first = f0 ? dLabel(f0) : null;
+});
+const VEND = new Map(DATA.vendors.map(v=>[v.v,{v:v.v,co:v.co,prods:[]}]));
+PRODS.forEach(p=>{ if (!p.w && p.v){ if (!VEND.has(p.v)) VEND.set(p.v,{v:p.v,co:null,prods:[]}); VEND.get(p.v).prods.push(p); } });
+VEND.forEach(v=>{ const xs=v.prods.flatMap(p=>p.inst); v.nDep=xs.filter(x=>x.s===0).length; v.nDev=xs.length-v.nDep; v.nOrg=new Set(xs.map(x=>x.oi)).size; v.nProd=v.prods.length; });
+const ST = {full:["Responded","ok"], cost:["Refused: cost limit","bad"], cyber:["Refused: cybersecurity","bad"], noreply:["No reply","bad"]};
+const REG = {registered:"MHRA registered", vendor_only:"Not found (vendor has other UK registrations)", abroad_only:"Registered outside the UK only", not_found:"Not found on any register"};
+// a tier A system service not found on a register is most likely outside medical device regulation
+const notDevice = p => (p.reg==="vendor_only" || p.reg==="not_found") && (p.g||"").startsWith("Tier A");
+function regLabel(p){
+  if (notDevice(p)) return "Likely not a medical device (system service; not found on the MHRA register)";
+  if (p.reg) return REG[p.reg] + (p.reg==="registered" && p.cls ? ` (class ${p.cls})` : "");
+  if (p.c==="in-house" || p.c==="university") return "Not searched (in-house or university)";
+  return "Not searched (vendor unknown or withheld)";
+}
+const SETTING = {c:"Clinical", o:"Operational", u:"Setting unknown"};
+const pLink = p => p.w ? `<span>${esc(p.n)}</span>` : `<a class="lk" data-p="${p.i}">${esc(p.n)}</a>`;
+const vLink = v => v ? `<a class="lk" data-vendor="${esc(v)}">${esc(v)}</a>` : "";
+const oLink = o => `<a class="lk" data-org="${o.i}">${esc(o.o)}</a>`;
+
+// ---------------------------------------------------------------- tabs and routing
+const TABS = ["map","systems","vendors","index","charts","about"];
+function showTab(t, push=true){
+  if (!TABS.includes(t)) t = "map";
+  document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected", b.dataset.t===t));
+  document.querySelectorAll("section.pane").forEach(s=>s.hidden = s.id!=="tab-"+t);
+  if (t==="charts") renderCharts();
+  if (push) history.replaceState(null,"","#"+t);
+  hideTip();
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.t)));
+document.addEventListener("click",e=>{
+  const a = e.target.closest("a[data-p],a[data-vendor],a[data-org]"); if (!a || a.closest(".tip")) return;
+  e.preventDefault();
+  if (a.dataset.p!=null) openProduct(+a.dataset.p);
+  else if (a.dataset.vendor!=null) openVendor(a.dataset.vendor);
+  else if (a.dataset.org!=null) openOrg(+a.dataset.org);
+});
+
+// ---------------------------------------------------------------- tooltip
+const tip = d3.select("#tip");
+function moveTip(e){
+  const r = tip.node().getBoundingClientRect(), pad = 14;
+  let x = e.clientX+pad, y = e.clientY+pad;
+  if (x+r.width>innerWidth-8) x = e.clientX-r.width-pad;
+  if (y+r.height>innerHeight-8) y = Math.max(8,innerHeight-r.height-8);
+  tip.style("left",x+"px").style("top",y+"px");
+}
+function showTipHtml(e,h){ tip.style("display","block").html(h); moveTip(e); }
+function hideTip(){ tip.style("display","none"); }
+
+// ================================================================ MAP
+const AGGS = {
+  mean: {label:"Mean per responding organisation", f:v=>d3.mean(v)},
+  sum:  {label:"Total across responding organisations", f:v=>d3.sum(v), kinds:["count"]},
+};
+DATA.geo.features.forEach(f=>{
+  const polys = f.geometry.type==="Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates;
+  polys.forEach(p=>{ if (d3.geoArea({type:"Polygon",coordinates:p}) > 2*Math.PI) p.forEach(r=>r.reverse()); });
+});
+const byArea = d3.group(ORGS, d=>d.a);
+const metricSel = d3.select("#metric"), aggSel = d3.select("#agg");
+DATA.metrics.forEach(m=>metricSel.append("option").attr("value",m.key).text(m.label));
+function curMetric(){ return DATA.metrics.find(m=>m.key===metricSel.property("value")); }
+function fillAggs(){
+  const kind = curMetric().kind, cur = aggSel.property("value");
+  aggSel.selectAll("option").remove();
+  Object.entries(AGGS).filter(([k,a])=>!a.kinds||a.kinds.includes(kind))
+    .forEach(([k,a])=>aggSel.append("option").attr("value",k).text(a.label));
+  if (aggSel.select(`option[value="${cur}"]`).size()) aggSel.property("value",cur);
+  d3.select("#agglab").style("display", kind==="count" ? null : "none");
+}
+fillAggs();
+const W = 760, H = 900;
+const svg = d3.select("#map").attr("viewBox",[0,0,W,H]);
+const defs = svg.append("defs");
+defs.append("pattern").attr("id","hatchpat").attr("patternUnits","userSpaceOnUse").attr("width",5).attr("height",5)
+  .attr("patternTransform","rotate(45)")
+  .append("line").attr("x1",0).attr("y1",0).attr("x2",0).attr("y2",5).attr("stroke","var(--hatch)").attr("stroke-width",.8);
+const proj = d3.geoAlbers().center([0,55.4]).rotate([3.4,0]).parallels([50,60]).fitExtent([[10,10],[W-10,H-10]],DATA.geo);
+const path = d3.geoPath(proj);
+const g = svg.append("g");
+const areas = g.selectAll("path.area").data(DATA.geo.features).join("path").attr("class","area").attr("d",path);
+const hatch = g.selectAll("path.h").data(DATA.geo.features).join("path").attr("class","h").attr("d",path)
+  .attr("fill","url(#hatchpat)").attr("pointer-events","none");
+const selPath = g.append("path").attr("class","selpath");
+const hlPath = g.append("path").attr("class","hlpath");
+const feat = new Map(DATA.geo.features.map(f=>[f.properties.area,f]));
+let selected = null, selectedOrg = null, overlay = null;
+
+const zoom = d3.zoom().scaleExtent([1,24]).on("zoom",e=>{
+  g.attr("transform",e.transform);
+  const k = e.transform.k;
+  defs.select("#hatchpat").attr("width",5/k).attr("height",5/k).select("line").attr("y2",5/k).attr("stroke-width",.8/k);
+});
+svg.call(zoom);
+function zoomBox(x0,y0,x1,y1,max=24){
+  const k=Math.min(max,0.85/Math.max((x1-x0)/W,(y1-y0)/H));
+  svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2));
+}
+function zoomArea(a){ const [[x0,y0],[x1,y1]] = path.bounds(feat.get(a)); zoomBox(x0,y0,x1,y1,12); }
+d3.select("#london").on("click",()=>{ const [x0,y1]=proj([-0.56,51.27]), [x1,y0]=proj([0.36,51.71]); zoomBox(x0,y0,x1,y1); });
+d3.select("#reset").on("click",()=>svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity));
+
+let state = {};
+function ramp(){ return ["--r0","--r1","--r2","--r3","--r4","--r5"].map(tok); }
+function compute(){
+  const RAMP = ramp();
+  const vals = new Map();
+  if (overlay!=null){
+    const p = PRODS[overlay], users = new Set(p.inst.map(x=>x.oi));
+    DATA.geo.features.forEach(f=>{
+      const os = byArea.get(f.properties.area)||[];
+      const n = os.filter(o=>users.has(o.i)).length;
+      vals.set(f.properties.area,{orgs:os,n:os.length,resp:os.filter(o=>o.r).length,value:os.length?n:null,users});
+    });
+    const hi = Math.max(1,d3.max([...vals.values()],d=>d.value||0));
+    const color = d3.scaleLinear().domain(d3.range(RAMP.length).map(i=>hi*i/(RAMP.length-1))).range(RAMP).clamp(true);
+    state = {overlay:p,vals,lo:0,hi,hiMax:hi,color,label:`Organisations using ${p.n}`};
+    return;
+  }
+  const metric = curMetric(), agg = AGGS[aggSel.property("value")], mk = metric.key;
+  DATA.geo.features.forEach(f=>{
+    const os = byArea.get(f.properties.area)||[];
+    const v = os.filter(o=>o.r && o[mk]!=null).map(o=>o[mk]);
+    vals.set(f.properties.area,{orgs:os,n:os.length,resp:os.filter(o=>o.r).length,value:v.length?agg.f(v):null});
+  });
+  const all = [...vals.values()].map(d=>d.value).filter(v=>v!=null).sort(d3.ascending);
+  const lo = d3.min(all), hiMax = d3.max(all);
+  const hi = d3.quantile(all,.95);
+  const color = d3.scaleLinear().domain(d3.range(RAMP.length).map(i=>lo+(hi-lo)*i/(RAMP.length-1))).range(RAMP).clamp(true);
+  state = {mk,metric,agg,vals,lo,hi,hiMax,color,label:`${metric.label}: ${agg.label.charAt(0).toLowerCase()+agg.label.slice(1)}`};
+}
+function render(){
+  compute();
+  const {vals,color,lo,hi,hiMax} = state;
+  areas.attr("fill",f=>{const v=vals.get(f.properties.area).value; return v==null?"var(--nodata)":color(v);});
+  const showH = overlay==null;
+  hatch.attr("display",f=>{ const d=vals.get(f.properties.area); return showH && f.properties.nation==="England" && d.resp===1 && d.value!=null ? null : "none"; });
+  d3.select("#hkey").style("display",showH?null:"none");
+  d3.select("#nokey").text(overlay!=null ? "No surveyed organisation" : "No responding organisation");
+  d3.select("#ltitle").text(state.label);
+  const me = document.getElementById("map-explain");  // the PSAI tab's explanation, when the map shows the PSAI
+  me.hidden = !(overlay==null && curMetric().kind==="score");
+  if (!me.hidden && !me.innerHTML) me.innerHTML = document.getElementById("psai-explain").innerHTML;
+  d3.select("#lbar").style("background",`linear-gradient(90deg,${ramp().join(",")})`);
+  const ticks = d3.range(5).map(i=>lo+(hi-lo)*i/4);
+  d3.select("#lticks").html(ticks.map((t,i)=>`<span>${fmt(t)}${i===4&&hiMax>hi?"+":""}</span>`).join(""));
+  const ban = d3.select("#banner");
+  if (overlay!=null){
+    ban.attr("hidden",null).html(`<span>Showing organisations using <b>${esc(PRODS[overlay].n)}</b></span><button id="clearov">Clear</button>`);
+    d3.select("#clearov").on("click",()=>{ overlay=null; render(); });
+  } else ban.attr("hidden",true);
+  const rows = DATA.geo.features.map(f=>({area:f.properties.area,nation:f.properties.nation,...vals.get(f.properties.area)}))
+    .sort((a,b)=>(b.value??-Infinity)-(a.value??-Infinity) || d3.ascending(a.area,b.area));
+  state.rows = rows;
+  d3.select("#tbl").html(`<table class="list"><tr><th>Area</th><th>Nation</th><th class="v">Surveyed</th><th class="v">Responded</th><th class="v">${esc(state.label)}</th></tr>`+
+    rows.map(d=>`<tr><td>${esc(d.area)}</td><td>${d.nation}</td><td class="v">${d.n}</td><td class="v">${d.resp}</td><td class="v">${fmt(d.value)}</td></tr>`).join("")+`</table>`);
+  renderSide();
+}
+function highlight(a){
+  hlPath.attr("d",a?path(feat.get(a)):null);
+  d3.selectAll("#side tr.click").classed("on",function(){ return this.dataset.a===a; });
+}
+function select(a, org=null){
+  selected = a; selPath.attr("d",a?path(feat.get(a)):null);
+  const os = (byArea.get(a)||[]);
+  selectedOrg = org ?? (os.length===1 ? os[0].o : null);
+  renderSide();
+  const side = document.getElementById("side"); side.scrollTop = 0;
+}
+function renderSide(){
+  const side = d3.select("#side");
+  if (!selected){
+    const lbl = overlay!=null ? "organisations using it" : state.agg.label.toLowerCase();
+    const vh = overlay!=null ? "Using" : (state.agg.kinds ? "Total" : "Mean");
+    side.html(`<div class="hd"><h2>Areas</h2><p class="note">Ranked by ${esc(lbl)}. The middle column is the number of acute organisations in the area that responded, out of all those surveyed there (e.g. 2/3: two of three responded); only responders count towards the value. Click an area here or on the map to see its organisations.</p></div>
+      <div class="bd" style="padding-top:0"><table class="list"><tr><th>Area</th><th class="v">Responded</th><th class="v">${vh}</th></tr>${state.rows.map(d=>`<tr class="click" data-a="${esc(d.area)}"><td>${esc(DATA.short[d.area])}<br><span class="s">${d.nation}</span></td><td class="n" title="${d.resp} of ${d.n} organisations responded">${d.resp}/${d.n}</td><td class="v">${fmt(d.value)}</td></tr>`).join("")}</table></div>`);
+    side.selectAll("tr.click").on("mouseenter",function(){ highlight(this.dataset.a); }).on("mouseleave",()=>highlight(null))
+      .on("click",function(){ select(this.dataset.a); zoomArea(this.dataset.a); });
+    return;
+  }
+  const f = feat.get(selected), os = (byArea.get(selected)||[]).slice().sort((x,y)=>(y.r-x.r)||d3.ascending(x.o,y.o));
+  const resp = os.filter(o=>o.r).length, d = state.vals.get(selected);
+  const scoreView = overlay==null && curMetric().kind==="score";
+  let h = `<div class="hd"><button class="back" id="back">← All areas</button><h2>${esc(selected)}</h2>
+    <p class="note">${f.properties.nation} · ${resp} of ${os.length} organisations responded · ${esc(state.label)}: <b>${fmt(d.value)}</b></p></div><div class="bd">`;
+  if (!os.length) h += `<p class="m">No acute organisation in the census is based in this area.</p>`;
+  if (scoreView && os.length) h += scoreCompare(os);
+  h += os.map(o=>{
+    const [lab,cls] = ST[o.st], open = o.o===selectedOrg;
+    const extra = overlay!=null && d.users.has(o.i) ? `<span class="tag">uses ${esc(PRODS[overlay].n)}</span>` : "";
+    return `<button class="orgrow" data-o="${esc(o.o)}" aria-expanded="${open}"><span>${esc(o.o)}${extra}</span><span class="pill ${cls}">${lab}</span></button>`+
+      (open ? `<div class="orgbody">${orgDetail(o, scoreView)}</div>` : "");
+  }).join("");
+  side.html(h+`</div>`);
+  side.select("#back").on("click",()=>{ selected=null; selectedOrg=null; selPath.attr("d",null); renderSide(); });
+  side.selectAll("button.orgrow").on("click",function(){ selectedOrg = selectedOrg===this.dataset.o ? null : this.dataset.o; renderSide(); });
+  side.selectAll("tr.r").on("click",function(){ selectedOrg = this.dataset.o; renderSide(); });
+}
+function sysList(xs){
+  if (!xs.length) return `<p class="m">None reported.</p>`;
+  return `<ul class="sys">${xs.map(x=>{ const p = PRODS[x.pi];
+    const tags = [x.se!=="u"?`<span class="tag">${SETTING[x.se]}</span>`:"", x.src?`<span class="tag">Public source</span>`:""].join("");
+    const sub = [p.w?null:vLink(p.v), x.dp.map(esc).join(", ")||null, x.dt?`since ${dLabel(x)}`:null].filter(Boolean).join(" · ");
+    return `<li>${pLink(p)}${tags}${sub?`<span class="s">${sub}</span>`:""}</li>`; }).join("")}</ul>`;
+}
+function orgDetail(o, scoreView){
+  let h = "";
+  if (o.note) h += `<div class="reason ${ST[o.st][1]}">${esc(o.note)}${!o.r && o.pub ? " The AI systems below were identified from public sources, which can confirm AI use but not its absence." : (!o.r ? " No AI systems were identified for this organisation from public sources." : "")}</div>`;
+  const x = DATA.idx[o.o];
+  if (x){
+    h += `<div class="idxhead"><span class="big">${f1(x.index)}</span><span class="m">PSAI · rank ${x.rank} of ${DATA.n_index}</span></div>`;
+    if (scoreView) h += scoreDetail(o.o);
+  }
+  const dep = o.inst.filter(i=>i.s===0), dev = o.inst.filter(i=>i.s===1);
+  if (o.r || o.inst.length) h += `<h3>Deployed (${dep.length})</h3>${sysList(dep)}<h3>In development (${dev.length})</h3>${sysList(dev)}`;
+  return h;
+}
+const DOMS = [["integration","AI integration"],["development","Development capability"],["governance","Governance and engagement"]];
+const CUR = {ai_adoption_index:"index",domain_integration:"integration",domain_development:"development",domain_governance:"governance"};
+const yn = v => v==null ? `<span class="na">Not answered</span>` : (v ? "Yes" : "No");
+function scoreCompare(os){
+  const cur = CUR[metricSel.property("value")];
+  const th = (k,l)=>`<th class="${k===cur?"cur":""}">${l}</th>`;
+  return `<table class="cmp"><tr><th>Organisation</th>${th("index","Index")}${th("integration","Int.")}${th("development","Dev.")}${th("governance","Gov.")}<th>Rank</th></tr>`+
+    os.map(o=>{ const x = DATA.idx[o.o];
+      if (!o.r || !x) return `<tr class="nr"><td>${esc(o.o)}</td><td colspan="5">${ST[o.st][0].toLowerCase()}</td></tr>`;
+      const td = k=>`<td class="${k===cur?"cur":""}">${f1(x[k])}</td>`;
+      return `<tr class="r ${o.o===selectedOrg?"on":""}" data-o="${esc(o.o)}"><td>${esc(o.o)}</td>${td("index")}${td("integration")}${td("development")}${td("governance")}<td>${x.rank}</td></tr>`;
+    }).join("")+`</table>`;
+}
+function scoreDetail(o, curOverride){
+  const x = DATA.idx[o]; if (!x) return "";
+  const cur = curOverride!==undefined ? curOverride : CUR[metricSel.property("value")], imp = (x.imputed||"").toLowerCase();
+  const pct = (a,b)=> a==null||!b ? "–" : `${a} of ${b} (${Math.round(100*a/b)}%)`;
+  const rows = {
+    integration: [["Deployed AI systems", x.deployed??"–"], ["Services with deployed AI", pct(x.svc_ai,x.svc_all)]],
+    development: [["AI systems in development", x.dev??"–"], ["Any system built in-house", yn(x.inhouse)], ["Local patient data used or collected to train AI", yn(x.train)]],
+    governance:  [["AI policies in place (use, evaluation, bias)", x.policies==null?yn(null):`${x.policies} of 3`], ["Named person or team responsible for AI", yn(x.named)],
+                  ["Patient and public involvement before deployment", yn(x.ppi_before)], ["Ongoing patient and public involvement", yn(x.ppi_ongoing)]],
+  };
+  const card = ([k,l])=>`<div class="card ${k===cur?"cur":""}"><h4>${l}</h4><div class="sc">${f1(x[k])}<small> / 100${imp.includes(k)?" · imputed":""}</small></div>`+
+    `<div class="meter"><i style="width:${x[k]??0}%"></i></div><table>${rows[k].map(([a,b])=>`<tr><td>${a}</td><td class="v">${b}</td></tr>`).join("")}</table></div>`;
+  return `<p class="m" style="margin:0">Rank range ${x.rank_best}–${x.rank_worst} across alternative index specifications.</p><div class="dom">${DOMS.map(card).join("")}</div>`+
+    `<p class="foot">Each indicator is a percentile rank among the ${DATA.n_index} responding organisations (0–100). A domain is the mean of its indicators and the index the mean of the domains. A domain with every indicator unanswered is imputed.</p>`;
+}
+function showAreaTip(e,f){
+  const d = state.vals.get(f.properties.area);
+  let rows;
+  if (state.overlay){
+    rows = d.orgs.map(o=>`<tr class="${d.users.has(o.i)?"":"nr"}"><td>${esc(o.o)}</td><td class="v">${d.users.has(o.i)?"uses":"–"}</td></tr>`).join("");
+  } else {
+    const mk = state.mk, os = d.orgs.slice().sort((a,b)=>(b.r-a.r)||((b[mk]??-1)-(a[mk]??-1)));
+    rows = os.map(o=>`<tr class="${o.r?"":"nr"}"><td>${esc(o.o)}</td><td class="v">${o.r?fmt(o[mk]):ST[o.st][0].toLowerCase()}</td></tr>`).join("");
+  }
+  showTipHtml(e,`<div class="t">${esc(f.properties.area)}</div><div class="mm">${f.properties.nation} · ${d.resp} of ${d.n} organisations responded</div>`+
+    `<div class="big">${fmt(d.value)}</div><div class="mm">${esc(state.label)}</div>`+
+    (d.orgs.length?`<table>${rows}</table>`:`<div class="mm">No acute organisation in the census is based here.</div>`)+
+    (d.orgs.length?`<div class="hint">Click for details in the side panel</div>`:""));
+}
+areas.on("mouseenter",(e,f)=>{highlight(f.properties.area);showAreaTip(e,f);})
+     .on("mousemove",moveTip)
+     .on("mouseleave",()=>{highlight(null);hideTip();})
+     .on("click",(e,f)=>{ hideTip(); select(f.properties.area); });
+metricSel.on("change",()=>{ overlay=null; fillAggs(); render(); });
+aggSel.on("change",render);
+function openOrg(i){
+  const o = ORGS[i]; showTab("map"); select(o.a, o.o); zoomArea(o.a);
+}
+
+// ================================================================ AI SYSTEMS
+const NICE_ORDER = ["Tier C: drive clinical management","Tier C: diagnose","Tier C: inform clinical management","Tier A: system service","Outside ESF scope","Not classifiable"];
+const MODEL_ORDER = ["Statistical: discriminative","Statistical: generative","Hybrid","Symbolic (rule-based)","Unknown"];
+function opts(sel, values, all){ const s=document.getElementById(sel); s.innerHTML = `<option value="">${all}</option>`+values.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join(""); }
+const SYS = PRODS.filter(p=>!p.w);
+opts("sg", NICE_ORDER.filter(v=>SYS.some(p=>p.g===v)), "All groups");
+opts("st", MODEL_ORDER.filter(v=>SYS.some(p=>p.t===v)), "All types");
+opts("sc", ["commercial","in-house","university","unknown"].filter(v=>SYS.some(p=>p.c===v)), "All creators");
+document.getElementById("sr").innerHTML = `<option value="">Any</option><option value="registered">MHRA registered</option><option value="unreg">Searched, not MHRA registered</option><option value="notdev">Likely not a medical device</option><option value="none">Not searched</option>`;
+let sSort = {k:"nDep", dir:-1}, sSel = null;
+const SCOLS = [["n","AI system"],["v","Vendor"],["g","NICE group"],["t","Model type"],["nDep","Deployed",1],["nDev","In dev.",1],["nOrg","Orgs",1],["regS","MHRA"]];
+const REG_SHORT = {registered:"Registered", vendor_only:"Not found", abroad_only:"Outside UK only", not_found:"Not found"};
+PRODS.forEach(p=>{ p.regS = notDevice(p) ? "Likely not a medical device" : p.reg ? REG_SHORT[p.reg] + (p.reg==="registered" && p.cls ? ` (${p.cls})` : "") : "Not searched"; });
+function sysRows(){
+  const q = document.getElementById("sq").value.trim().toLowerCase();
+  const fg = sg.value, ft = st.value, fc = sc.value, fr = sr.value, fd = sd.checked;
+  return SYS.filter(p=>(!q || p.n.toLowerCase().includes(q) || (p.v||"").toLowerCase().includes(q))
+    && (!fg||p.g===fg) && (!ft||p.t===ft) && (!fc||p.c===fc) && (!fd||p.nDep>0)
+    && (!fr || (fr==="registered"?p.reg==="registered": fr==="unreg"? (p.reg && p.reg!=="registered" && !notDevice(p)) : fr==="notdev"? notDevice(p) : !p.reg)));
+}
+function sortRows(rows, s){
+  return rows.sort((a,b)=>{ const x=a[s.k], y=b[s.k];
+    if (typeof x==="number" || typeof y==="number") return s.dir*((x??-1)-(y??-1)) || d3.ascending(a.n||a.v,b.n||b.v);
+    return s.dir*String(x??"~").localeCompare(String(y??"~")); });
+}
+function head(cols, s){ return `<tr>${cols.map(([k,l,num])=>`<th class="sortable ${num?"v":""}" data-k="${k}" ${s.k===k?`aria-sort="${s.dir>0?"ascending":"descending"}"`:""}>${l}</th>`).join("")}</tr>`; }
+function renderSystems(){
+  const rows = sortRows(sysRows(), sSort);
+  document.getElementById("scount").textContent = `Showing ${rows.length} of ${SYS.length} unique AI systems (${PRODS.length-SYS.length} further systems had their names withheld).`;
+  const short = g => (g||"–").replace("Tier C: ","C: ").replace("Tier A: ","A: ").replace("Statistical: ","");
+  d3.select("#stable").html(head(SCOLS,sSort)+(rows.length?rows.map(p=>`<tr class="click ${sSel===p.i?"on":""}" data-i="${p.i}"><td>${esc(p.n)}</td><td>${esc(p.v||"–")}</td><td>${esc(short(p.g))}</td><td>${esc(short(p.t))}</td><td class="v">${p.nDep}</td><td class="v">${p.nDev}</td><td class="v">${p.nOrg}</td><td title="${esc(regLabel(p))}"><span class="pill ${p.reg==="registered"?"ok":""}">${esc(p.regS)}</span></td></tr>`).join("")
+    : `<tr><td colspan="8" class="empty">No AI systems match these filters.</td></tr>`));
+  d3.selectAll("#stable th.sortable").on("click",function(){ const k=this.dataset.k; sSort = {k, dir: sSort.k===k ? -sSort.dir : (["n","v","g","t","regS"].includes(k)?1:-1)}; renderSystems(); });
+  d3.selectAll("#stable tr.click").on("click",function(){ sSel=+this.dataset.i; renderSystems(); renderProduct(); });
+}
+function orgGroups(xs){
+  const by = d3.group(xs, x=>ORGS[x.oi].nat);
+  return ["England","Scotland","Wales","Northern Ireland"].filter(n=>by.has(n)).map(n=>
+    `<p class="m" style="margin:6px 0 2px"><b>${n}</b> (${by.get(n).length})</p><ul class="sys">${by.get(n).sort((a,b)=>d3.ascending(ORGS[a.oi].o,ORGS[b.oi].o)).map(x=>`<li>${oLink(ORGS[x.oi])}${x.src?`<span class="tag">Public source</span>`:""}${x.dt?`<span class="s">since ${x.dt}</span>`:""}</li>`).join("")}</ul>`).join("");
+}
+function renderProduct(){
+  const side = d3.select("#sside");
+  if (sSel==null){ side.html(`<div class="hd"><h2>AI system</h2><p class="note">Select an AI system to see its classification, registration and the organisations using it.</p></div>`); return; }
+  const p = PRODS[sSel], dep = p.inst.filter(x=>x.s===0), dev = p.inst.filter(x=>x.s===1);
+  side.html(`<div class="hd"><h2>${esc(p.n)}</h2><p class="note">${p.v?vLink(p.v):"Vendor unknown"}</p></div><div class="bd">
+    <table class="kv">
+      <tr><td>Creator</td><td>${esc(p.c||"–")}</td></tr>
+      <tr><td>NICE group</td><td>${esc(p.g||"–")}</td></tr>
+      <tr><td>Model type</td><td>${esc(p.t||"–")}</td></tr>
+      <tr><td>UK registration</td><td>${esc(regLabel(p))}</td></tr>
+      <tr><td>Departments</td><td>${esc(p.depts.join(", ")||"–")}</td></tr>
+      <tr><td>Earliest dated deployment</td><td>${p.first||"–"}</td></tr>
+      <tr><td>Instances</td><td>${p.nDep} deployed, ${p.nDev} in development, at ${p.nOrg} organisation${p.nOrg===1?"":"s"}</td></tr>
+    </table>
+    <button id="onmap" style="margin:6px 0 4px">Show on map</button>
+    <h3>Deployed at (${dep.length})</h3>${dep.length?orgGroups(dep):`<p class="m">None.</p>`}
+    <h3>In development at (${dev.length})</h3>${dev.length?orgGroups(dev):`<p class="m">None.</p>`}</div>`);
+  side.select("#onmap").on("click",()=>{ overlay=p.i; selected=null; selectedOrg=null; selPath.attr("d",null); showTab("map"); render(); });
+}
+["sq","sg","st","sc","sr","sd"].forEach(id=>document.getElementById(id).addEventListener("input",renderSystems));
+function openProduct(i){ sSel=i; showTab("systems"); renderSystems(); renderProduct();
+  const r=document.querySelector(`#stable tr[data-i="${i}"]`); if (r) r.scrollIntoView({block:"nearest"}); }
+
+// ================================================================ VENDORS
+const VLIST = [...VEND.values()];
+opts("vc", [...new Set(VLIST.map(v=>v.co).filter(Boolean))].sort(), "All countries");
+let vSort = {k:"nDep", dir:-1}, vSel = null;
+const VCOLS = [["v","Vendor"],["co","Country"],["nProd","AI systems",1],["nDep","Deployed",1],["nDev","In dev.",1],["nOrg","Orgs",1]];
+function renderVendors(){
+  const q = document.getElementById("vq").value.trim().toLowerCase(), fc = vc.value;
+  const rows = sortRows(VLIST.filter(v=>(!q || v.v.toLowerCase().includes(q) || v.prods.some(p=>p.n.toLowerCase().includes(q))) && (!fc||v.co===fc)), vSort);
+  document.getElementById("vcount").textContent = `Showing ${rows.length} of ${VLIST.length} vendors.`;
+  d3.select("#vtable").html(head(VCOLS,vSort)+(rows.length?rows.map(v=>`<tr class="click ${vSel===v.v?"on":""}" data-v2="${esc(v.v)}"><td>${esc(v.v)}</td><td>${esc(v.co||"–")}</td><td class="v">${v.nProd}</td><td class="v">${v.nDep}</td><td class="v">${v.nDev}</td><td class="v">${v.nOrg}</td></tr>`).join("")
+    : `<tr><td colspan="6" class="empty">No vendors match.</td></tr>`));
+  d3.selectAll("#vtable th.sortable").on("click",function(){ const k=this.dataset.k; vSort = {k, dir: vSort.k===k ? -vSort.dir : (["v","co"].includes(k)?1:-1)}; renderVendors(); });
+  d3.selectAll("#vtable tr.click").on("click",function(){ vSel=this.dataset.v2; renderVendors(); renderVendor(); });
+}
+function renderVendor(){
+  const side = d3.select("#vside");
+  if (vSel==null){ side.html(`<div class="hd"><h2>Vendor</h2><p class="note">Select a vendor to see its AI systems and the organisations using them.</p></div>`); return; }
+  const v = VEND.get(vSel), xs = v.prods.flatMap(p=>p.inst);
+  const orgs = d3.rollups(xs, a=>a, x=>x.oi).map(([oi,a])=>({o:ORGS[oi], dep:a.filter(x=>x.s===0).length, dev:a.filter(x=>x.s===1).length})).sort((a,b)=>d3.ascending(a.o.o,b.o.o));
+  side.html(`<div class="hd"><h2>${esc(v.v)}</h2><p class="note">${esc(v.co||"Country unknown")} · ${v.nProd} AI system${v.nProd===1?"":"s"} · ${v.nOrg} organisation${v.nOrg===1?"":"s"}</p></div><div class="bd">
+    <h3>AI systems</h3><table class="list"><tr><th>System</th><th class="v">Deployed</th><th class="v">In dev.</th></tr>${v.prods.sort((a,b)=>b.nDep-a.nDep||d3.ascending(a.n,b.n)).map(p=>`<tr><td>${pLink(p)}<br><span class="s">${esc(p.g||"")}</span></td><td class="v">${p.nDep}</td><td class="v">${p.nDev}</td></tr>`).join("")}</table>
+    <h3>Organisations (${orgs.length})</h3><table class="list"><tr><th>Organisation</th><th class="v">Deployed</th><th class="v">In dev.</th></tr>${orgs.map(r=>`<tr><td>${oLink(r.o)}<br><span class="s">${r.o.nat}</span></td><td class="v">${r.dep}</td><td class="v">${r.dev}</td></tr>`).join("")}</table></div>`);
+}
+["vq","vc"].forEach(id=>document.getElementById(id).addEventListener("input",renderVendors));
+function openVendor(name){ vSel=name; showTab("vendors"); renderVendors(); renderVendor();
+  const r=[...document.querySelectorAll("#vtable tr.click")].find(t=>t.dataset.v2===name); if (r) r.scrollIntoView({block:"nearest"}); }
+
+// ================================================================ CHARTS
+const FONT = `-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif`;
+function colors(){ return {ink:tok("--ink"),ink2:tok("--ink2"),ink3:tok("--ink3"),line:tok("--line"),axis:tok("--axis"),bg:tok("--bg"),
+  s:[tok("--s1"),tok("--s2"),tok("--s3"),tok("--s4"),tok("--s5")],neutral:tok("--neutral")}; }
+function chartState(id){ const el=document.getElementById(id), st={};
+  el.querySelectorAll(".ctl select").forEach(s=>st[s.dataset.k]=s.value);
+  el.querySelectorAll(".ctl .seg").forEach(s=>st[s.dataset.k]=s.querySelector('[aria-pressed="true"]').dataset.v);
+  return st; }
+function filtered(){
+  const nat = fn.value, se = fs.value, nx = fx.checked;
+  return INSTS.filter(x=>(nat==="All"||ORGS[x.oi].nat===nat) && (se==="all"||x.se===se) && !(nx && PRODS[x.pi].n==="Microsoft Copilot"));
+}
+function newSvg(id, h){
+  const body = d3.select(`#${id} .body`); body.selectAll("*").remove();
+  const w = Math.max(300, body.node().clientWidth);
+  const C = colors();
+  const s = body.append("svg").attr("width",w).attr("height",h).attr("viewBox",[0,0,w,h]).attr("font-family",FONT).attr("font-size",11).attr("fill",C.ink2);
+  return {s,w,h,C};
+}
+function legendRow(s, items, x, y, C){
+  const maxW = +s.attr("width") - 8; let cx = x, cy = 0; const g = s.append("g").attr("transform",`translate(0,${y})`);
+  items.forEach(([lab,col,dash])=>{
+    const sw = dash!=null ? 21 : 14, t = g.append("text").attr("fill",C.ink2).text(lab), tw = t.node().getComputedTextLength();
+    if (cx>x && cx+sw+tw>maxW){ cx = x; cy += 18; }
+    t.attr("x",cx+sw).attr("y",cy+4);
+    if (dash!=null) g.append("line").attr("x1",cx).attr("x2",cx+16).attr("y1",cy).attr("y2",cy).attr("stroke",col).attr("stroke-width",2).attr("stroke-dasharray",dash||null);
+    else g.append("rect").attr("x",cx).attr("y",cy-5).attr("width",10).attr("height",10).attr("rx",2).attr("fill",col);
+    cx += sw + tw + 16;
+  });
+  return y + cy;
+}
+// a bar with a 4px rounded data end on the right, square at the baseline
+function hbar(x,y,w,h,r=4){ r=Math.min(r,w,h/2); if (w<=0) return ""; return `M${x},${y}h${w-r}a${r},${r} 0 0 1 ${r},${r}v${h-2*r}a${r},${r} 0 0 1 -${r},${r}h-${w-r}z`; }
+function setTable(id, header, rows){
+  const el = document.querySelector(`#${id} .tbl`);
+  el.innerHTML = `<table class="list"><tr>${header.map((h,i)=>`<th class="${i?"v":""}">${esc(h)}</th>`).join("")}</tr>${rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?"v":""}">${esc(c)}</td>`).join("")}</tr>`).join("")}</table>`;
+  el._csv = [header,...rows];
+}
+function xAxisTime(s, x, y0, C){
+  const ax = s.append("g").attr("transform",`translate(0,${y0})`);
+  ax.append("line").attr("x1",x.range()[0]).attr("x2",x.range()[1]).attr("stroke",C.axis);
+  x.ticks(d3.timeYear.every(x.range()[1]-x.range()[0] > 480 ? 1 : 2)).forEach(t=>ax.append("text").attr("x",x(t)).attr("y",16).attr("text-anchor","middle").attr("fill",C.ink3).text(t.getFullYear()));
+}
+function yGrid(s, y, x0, x1, C, f=d=>d){
+  y.ticks(5).forEach(t=>{ s.append("line").attr("x1",x0).attr("x2",x1).attr("y1",y(t)).attr("y2",y(t)).attr("stroke",C.line);
+    s.append("text").attr("x",x0-6).attr("y",y(t)+4).attr("text-anchor","end").attr("fill",C.ink3).text(f(t)); });
+}
+const parseM = d3.timeParse("%Y-%m"), fmtM = d3.timeFormat("%b %Y");
+function months(){ return d3.timeMonth.range(parseM(DATA.dmin), d3.timeMonth.offset(parseM(DATA.dmax),1)); }
+function crosshair(s, x, m, top, bottom, onMove){
+  const line = s.append("line").attr("y1",top).attr("y2",bottom).attr("stroke",colors().ink3).attr("stroke-dasharray","3 3").attr("display","none");
+  s.append("rect").attr("x",m.l).attr("y",top).attr("width",x.range()[1]-m.l).attr("height",bottom-top).attr("fill","transparent")
+    .on("mousemove",e=>{ const [px]=d3.pointer(e); const t=d3.timeMonth.floor(x.invert(px)); line.attr("display",null).attr("x1",x(t)).attr("x2",x(t)); onMove(e,t); })
+    .on("mouseleave",()=>{ line.attr("display","none"); hideTip(); });
+}
+
+const CHARTS = {
+  "ch-adopt": id=>{
+    const opt = chartState(id), nat = fn.value, xs = filtered();
+    const orgs = ORGS.filter(o=>nat==="All"||o.nat===nat);
+    const byOrg = d3.group(xs.filter(x=>x.s===0), x=>x.oi);
+    // each organisation's dated deployments; with none dated, the imputed first date
+    const first = [];
+    orgs.forEach(o=>{ const d = byOrg.get(o.i); if (!d) return;
+      const dated = d.filter(x=>x.dt);
+      first.push(dated.length ? dated : [{dt: d3.min(d.map(x=>PRODS[x.pi].md).filter(Boolean)) || DATA.median, yo:0}]); });
+    const known = orgs.filter(o=>o.st==="full"||o.inst.length).length;
+    const den = opt.den==="known" ? known : orgs.length;
+    // expected count: an organisation has started once any of its deployments has
+    const series = months().map(mo=>{ const n = d3.sum(first, ds=>1-ds.reduce((q,x)=>q*(1-pBy(x,mo)),1)); return {mo, n, p: den?100*n/den:0}; });
+    const {s,w,h,C} = newSvg(id, 300), m = {l:44,r:16,t:14,b:28};
+    const x = d3.scaleTime().domain(d3.extent(series,d=>d.mo)).range([m.l,w-m.r]);
+    const y = d3.scaleLinear().domain([0,100]).range([h-m.b,m.t]);
+    yGrid(s,y,m.l,w-m.r,C,d=>d+"%"); xAxisTime(s,x,h-m.b,C);
+    s.append("path").datum(series).attr("fill",C.s[0]).attr("fill-opacity",.12).attr("d",d3.area().x(d=>x(d.mo)).y0(y(0)).y1(d=>y(d.p)));
+    s.append("path").datum(series).attr("fill","none").attr("stroke",C.s[0]).attr("stroke-width",2).attr("d",d3.line().x(d=>x(d.mo)).y(d=>y(d.p)));
+    const last = series[series.length-1];
+    s.append("text").attr("x",x(last.mo)-4).attr("y",y(last.p)-8).attr("text-anchor","end").attr("fill",C.ink).attr("font-weight",600).text(`${Math.round(last.p)}%`);
+    const dot = s.append("circle").attr("r",4).attr("fill",C.s[0]).attr("stroke",C.bg).attr("stroke-width",2).attr("display","none");
+    crosshair(s,x,m,m.t,h-m.b,(e,t)=>{ const d = series.find(r=>+r.mo===+t); if(!d) return;
+      dot.attr("display",null).attr("cx",x(d.mo)).attr("cy",y(d.p));
+      showTipHtml(e,`<div class="t">${fmtM(d.mo)}</div><div class="big">${d.p.toFixed(0)}%</div><div class="mm">${Math.round(d.n)} of ${den} organisations</div>`); });
+    s.on("mouseleave",()=>dot.attr("display","none"));
+    setTable(id,["Month","Organisations","%"],series.filter((d,i)=>i%6===0||i===series.length-1).map(d=>[fmtM(d.mo),Math.round(d.n),d.p.toFixed(1)]));
+  },
+  "ch-dept": id=>{
+    const opt = chartState(id), xs = filtered();
+    const rows = d3.rollups(xs.flatMap(x=>x.dp.map(dp=>({dp,s:x.s}))), a=>({dep:a.filter(d=>d.s===0).length, dev:a.filter(d=>d.s===1).length}), d=>d.dp)
+      .map(([dp,v])=>({dp,...v,tot:v.dep+v.dev})).sort((a,b)=>b.tot-a.tot||d3.ascending(a.dp,b.dp)).slice(0,+opt.top);
+    const band = 30, m = {l:150,r:34,t:30,b:8};
+    const {s,w,h,C} = newSvg(id, m.t+m.b+band*Math.max(rows.length,1));
+    if (!rows.length){ s.append("text").attr("x",w/2).attr("y",60).attr("text-anchor","middle").text("No instances in this selection"); setTable(id,["Department","Deployed","In development"],[]); return; }
+    legendRow(s,[["Deployed",C.s[0]],["In development",C.s[1]]],m.l,10,C);
+    const x = d3.scaleLinear().domain([0,d3.max(rows,d=>Math.max(d.dep,d.dev))]).nice().range([m.l,w-m.r]);
+    const bh = (band-6)/2;
+    rows.forEach((d,i)=>{ const y0 = m.t+i*band;
+      const drill = ()=>openDrill(id, ()=>({title:d.dp, sub:"Department", xs:filtered().filter(x=>x.dp.includes(d.dp))}));
+      s.append("text").attr("x",m.l-8).attr("y",y0+band/2+1).attr("text-anchor","end").attr("dominant-baseline","middle").attr("fill",C.ink).attr("class","clk")
+        .text(d.dp.length>22?d.dp.slice(0,21)+"…":d.dp).on("click",drill).append("title").text(d.dp);
+      [["dep",0,"Deployed"],["dev",1,"In development"]].forEach(([k,j,l])=>{ const yy = y0+2+j*(bh+2);
+        s.append("path").attr("class","bar").attr("d",hbar(m.l,yy,x(d[k])-m.l,bh)).attr("fill",C.s[j]).on("click",drill)
+          .on("mousemove",e=>showTipHtml(e,`<div class="t">${esc(d.dp)}</div><div><span class="dot" style="background:${C.s[j]}"></span>${l}: <b>${d[k]}</b></div><div class="hint">Click to list the AI systems</div>`)).on("mouseleave",hideTip);
+        s.append("text").attr("x",x(d[k])+4).attr("y",yy+bh/2+1).attr("dominant-baseline","middle").attr("fill",C.ink2).attr("font-size",10.5).text(d[k]); });
+    });
+    s.append("line").attr("x1",m.l).attr("x2",m.l).attr("y1",m.t-2).attr("y2",h-m.b).attr("stroke",C.axis);
+    setTable(id,["Department","Deployed","In development"],rows.map(d=>[d.dp,d.dep,d.dev]));
+  },
+  "ch-nice": id=>{
+    const opt = chartState(id), stt = +opt.status, dim = opt.dim, both = dim==="both";
+    const P = x=>PRODS[x.pi], val = opt.unit==="uniq" ? a=>new Set(a.map(x=>x.pi)).size : a=>a.length;
+    const base = ()=>filtered().filter(x=>x.s===stt), xs = base(), stLab = stt ? "In development" : "Deployed";
+    document.querySelector(`#${id} h3`).textContent = dim==="nice" ? "AI systems by NICE Evidence Standards Framework group"
+      : dim==="model" ? "AI systems by OECD model type" : "NICE Evidence Standards Framework group by model type";
+    const lab = {"Statistical: discriminative":"Discriminative","Statistical: generative":"Generative","Symbolic (rule-based)":"Symbolic","Hybrid":"Hybrid","Unknown":"Unknown"};
+    const defs = dim==="model" ? MODEL_ORDER.map(t=>({k:t, label:t, f:x=>(P(x).t||"Unknown")===t}))
+      : NICE_ORDER.map(g=>({k:g, label:shortG(g), f:x=>P(x).g===g}));
+    const groups = defs.map(r=>{ const a = xs.filter(r.f);
+      const segs = both ? MODEL_ORDER.map(t=>{ const b = a.filter(x=>(P(x).t||"Unknown")===t); return {t, v:val(b)}; }) : [{t:null, v:val(a)}];
+      return {...r, segs, tot:val(a)}; }).filter(d=>d.tot>0);
+    const band = 34, m = {l:190,r:40,t:both?52:8,b:8};
+    const {s,w,h,C} = newSvg(id, m.t+m.b+band*Math.max(groups.length,1));
+    const MC = [C.s[0],C.s[1],C.s[2],C.s[3],C.neutral];
+    if (both) legendRow(s,MODEL_ORDER.map((t,i)=>[lab[t],MC[i]]),10,10,C);
+    const head = dim==="model" ? "Model type" : "NICE group";
+    if (!groups.length){ s.append("text").attr("x",w/2).attr("y",m.t+30).attr("text-anchor","middle").text("No instances in this selection"); setTable(id,[head,"Total"],[]); return; }
+    const x = d3.scaleLinear().domain([0,d3.max(groups,d=>d.tot)]).nice().range([m.l,w-m.r]);
+    const unit = opt.unit==="uniq" ? "unique systems" : "instances";
+    groups.forEach((d,i)=>{ const y0 = m.t+i*band+5, bh = band-10; let cx = m.l;
+      const drillFor = t=>()=>openDrill(id, ()=>({title: t ? `${d.k} · ${lab[t]}` : d.k, sub: stLab,
+        xs: base().filter(d.f).filter(x=>!t || (P(x).t||"Unknown")===t)}));
+      s.append("text").attr("x",m.l-8).attr("y",y0+bh/2+1).attr("text-anchor","end").attr("dominant-baseline","middle").attr("fill",C.ink).attr("class","clk")
+        .text(d.label).on("click",drillFor(null)).append("title").text(d.k);
+      const nz = d.segs.filter(sg=>sg.v>0);
+      nz.forEach((sg,k)=>{ const wd = x(sg.v)-m.l, last = k===nz.length-1, gap = last?0:2;
+        const col = sg.t ? MC[MODEL_ORDER.indexOf(sg.t)] : C.s[0];
+        const what = sg.t ? `<span class="dot" style="background:${col}"></span>${lab[sg.t]}: <b>${sg.v}</b> of ${d.tot} ${unit}` : `<b>${sg.v}</b> ${unit}`;
+        s.append("path").attr("class","bar").attr("d", last ? hbar(cx,y0,wd,bh) : `M${cx},${y0}h${Math.max(0,wd-gap)}v${bh}h-${Math.max(0,wd-gap)}z`).attr("fill",col)
+          .on("click",drillFor(sg.t))
+          .on("mousemove",e=>showTipHtml(e,`<div class="t">${esc(d.k)}</div><div>${what}</div><div class="hint">Click to list the AI systems</div>`)).on("mouseleave",hideTip);
+        cx += wd; });
+      s.append("text").attr("x",cx+5).attr("y",y0+bh/2+1).attr("dominant-baseline","middle").attr("fill",C.ink).attr("font-weight",600).text(d.tot);
+    });
+    s.append("line").attr("x1",m.l).attr("x2",m.l).attr("y1",m.t).attr("y2",h-m.b).attr("stroke",C.axis);
+    if (both) setTable(id,["NICE group",...MODEL_ORDER.map(t=>lab[t]),"Total"],groups.map(d=>[d.k,...d.segs.map(sg=>sg.v),d.tot]));
+    else setTable(id,[head,`${stLab} ${unit}`],groups.map(d=>[d.k,d.tot]));
+  },
+  "ch-cum": id=>{
+    const opt = chartState(id), xs = filtered().filter(x=>x.s===0), dated = xs.filter(x=>x.dt);
+    document.getElementById("cumnote").textContent = `Deployed instances with a date only: ${dated.length} of ${xs.length} (${pctf(dated.length,xs.length)}) in this selection. Deployments dated only by year are spread evenly over that year, as in the paper.`;
+    const MODES = {
+      nice:  {title:"NICE group", f:p=>p.g||"Not classifiable", ex:["Tier C: inform clinical management","Outside ESF scope","Not classifiable"]},
+      model: {title:"model type", f:p=>p.t||"Unknown", ex:["Unknown"]},
+      reg:   {title:"UK registration", f:regCat, ex:["Not searched","Registered outside the UK only"]},
+    };
+    const M = MODES[opt.by] || MODES.nice;
+    document.querySelector(`#${id} h3`).textContent = `Cumulative deployed instances by ${M.title}`;
+    const grp = x=>M.f(PRODS[x.pi]);
+    const counts = d3.rollups(dated, a=>a.length, grp).filter(([g])=>!M.ex.includes(g)).sort((a,b)=>b[1]-a[1]);
+    const keep = counts.slice(0,3).map(d=>d[0]);
+    const others = [...new Set(dated.map(grp).filter(g=>!keep.includes(g)))].sort();
+    const C0 = colors(), cols = [C0.s[0],C0.s[1],C0.s[2]], dashes = ["", "6 3", "2 3"];
+    const names = others.length ? [...keep,"Other"] : keep;
+    const ms = months();
+    const series = names.map((nm,i)=>{ const ds = dated.filter(x=>nm==="Other" ? !keep.includes(grp(x)) : grp(x)===nm);
+      return {nm, full: nm==="Other" ? `Other (${others.join(", ")})` : nm, col: nm==="Other"?C0.neutral:cols[i], dash: nm==="Other"?"1 3":dashes[i], pts: ms.map(mo=>({mo, n: d3.sum(ds,x=>pBy(x,mo))}))}; });
+    const {s,w,h,C} = newSvg(id, 330);
+    const ly = legendRow(s,series.map(sr=>[shortG(sr.nm),sr.col,sr.dash]),40,12,C);
+    const m = {l:40,r:16,t:ly+22,b:28};
+    if (!series.length){ s.append("text").attr("x",w/2).attr("y",120).attr("text-anchor","middle").text("No dated deployments in this selection"); setTable(id,["Month"],[]); return; }
+    const x = d3.scaleTime().domain(d3.extent(ms)).range([m.l,w-m.r]);
+    const y = d3.scaleLinear().domain([0,Math.max(1,d3.max(series,sr=>sr.pts[sr.pts.length-1].n))]).nice().range([h-m.b,m.t]);
+    yGrid(s,y,m.l,w-m.r,C); xAxisTime(s,x,h-m.b,C);
+    series.forEach(sr=>s.append("path").datum(sr.pts).attr("fill","none").attr("stroke",sr.col).attr("stroke-width",2).attr("stroke-dasharray",sr.dash||null).attr("stroke-linecap","round").attr("d",d3.line().x(d=>x(d.mo)).y(d=>y(d.n))));
+    series.forEach(sr=>{ const l = sr.pts[sr.pts.length-1]; s.append("circle").attr("cx",x(l.mo)).attr("cy",y(l.n)).attr("r",4).attr("fill",sr.col).attr("stroke",C.bg).attr("stroke-width",2); });
+    crosshair(s,x,m,m.t,h-m.b,(e,t)=>{ const i = ms.findIndex(mo=>+mo===+t); if (i<0) return;
+      showTipHtml(e,`<div class="t">${fmtM(t)}</div><table>${series.map(sr=>`<tr><td><span class="dot" style="background:${sr.col}"></span>${esc(sr.full)}</td><td class="v">${Math.round(sr.pts[i].n)}</td></tr>`).join("")}</table>`); });
+    setTable(id,["Month",...series.map(sr=>sr.full)],ms.filter((d,i)=>i%6===0||i===ms.length-1).map(mo=>{ const i = ms.indexOf(mo); return [fmtM(mo),...series.map(sr=>Math.round(sr.pts[i].n))]; }));
+  },
+  "ch-top": id=>{
+    const opt = chartState(id), xs = filtered().filter(x=>x.s===0 && !PRODS[x.pi].w);
+    const kf = opt.by==="v" ? x=>PRODS[x.pi].v : x=>PRODS[x.pi].n;
+    const rows = d3.rollups(xs.filter(x=>kf(x)), a=>({n:a.length, orgs:new Set(a.map(x=>x.oi)).size, pi:a[0].pi}), kf)
+      .map(([k,v])=>({k,...v})).sort((a,b)=>b.n-a.n||d3.ascending(a.k,b.k)).slice(0,+opt.n);
+    const band = 22, m = {l:190,r:36,t:6,b:8};
+    const {s,w,h,C} = newSvg(id, m.t+m.b+band*Math.max(rows.length,1));
+    if (!rows.length){ s.append("text").attr("x",w/2).attr("y",30).attr("text-anchor","middle").text("No deployed systems in this selection"); setTable(id,["Name","Deployed","Organisations"],[]); return; }
+    const x = d3.scaleLinear().domain([0,d3.max(rows,d=>d.n)]).nice().range([m.l,w-m.r]);
+    rows.forEach((d,i)=>{ const y0 = m.t+i*band+3, bh = band-7, go = ()=> opt.by==="v" ? openVendor(d.k) : openProduct(d.pi);
+      s.append("text").attr("x",m.l-8).attr("y",y0+bh/2+1).attr("text-anchor","end").attr("dominant-baseline","middle").attr("fill",C.ink).attr("class","clk")
+        .text(d.k.length>28?d.k.slice(0,27)+"…":d.k).on("click",go).append("title").text(d.k);
+      s.append("path").attr("class","bar").attr("d",hbar(m.l,y0,x(d.n)-m.l,bh)).attr("fill",C.s[0]).on("click",()=>{ hideTip(); go(); })
+        .on("mousemove",e=>showTipHtml(e,`<div class="t">${esc(d.k)}</div><div>Deployed at <b>${d.orgs}</b> organisation${d.orgs===1?"":"s"} (${d.n} instance${d.n===1?"":"s"})</div><div class="hint">Click for details</div>`)).on("mouseleave",hideTip);
+      s.append("text").attr("x",x(d.n)+4).attr("y",y0+bh/2+1).attr("dominant-baseline","middle").attr("fill",C.ink2).attr("font-size",10.5).text(d.n);
+    });
+    s.append("line").attr("x1",m.l).attr("x2",m.l).attr("y1",m.t).attr("y2",h-m.b).attr("stroke",C.axis);
+    setTable(id,[opt.by==="v"?"Vendor":"AI system","Deployed instances","Organisations"],rows.map(d=>[d.k,d.n,d.orgs]));
+  },
+  "ch-country": id=>{
+    const coOf = p=>VEND.get(p.v)?.co || "Unknown", named = x=>{ const p = PRODS[x.pi]; return !p.w && p.v; };
+    const xs = filtered(), vs = new Set(xs.filter(named).map(x=>PRODS[x.pi].v));
+    let rows = d3.rollups([...vs], a=>a.length, v=>VEND.get(v)?.co || "Unknown").map(([k,n])=>({k,n,cs:[k]})).sort((a,b)=>b.n-a.n||d3.ascending(a.k,b.k));
+    if (rows.length>10){ const rest = rows.slice(9); rows = [...rows.slice(0,9), {k:`Other (${rest.length} countries)`, n:d3.sum(rest,d=>d.n), cs:rest.map(d=>d.k)}]; }
+    const tot = d3.sum(rows,d=>d.n), band = 24, m = {l:150,r:70,t:6,b:8};
+    const {s,w,h,C} = newSvg(id, m.t+m.b+band*Math.max(rows.length,1));
+    if (!rows.length){ setTable(id,["Country","Vendors","%"],[]); return; }
+    const x = d3.scaleLinear().domain([0,d3.max(rows,d=>d.n)]).nice().range([m.l,w-m.r]);
+    rows.forEach((d,i)=>{ const y0 = m.t+i*band+3, bh = band-8;
+      const drill = ()=>openDrill(id, ()=>({title:d.k, sub:"AI systems from vendors based here", xs:filtered().filter(x=>named(x) && d.cs.includes(coOf(PRODS[x.pi])))}));
+      s.append("text").attr("x",m.l-8).attr("y",y0+bh/2+1).attr("text-anchor","end").attr("dominant-baseline","middle").attr("fill",C.ink).attr("class","clk").text(d.k).on("click",drill);
+      s.append("path").attr("class","bar").attr("d",hbar(m.l,y0,x(d.n)-m.l,bh)).attr("fill",C.s[0]).on("click",drill)
+        .on("mousemove",e=>showTipHtml(e,`<div class="t">${esc(d.k)}</div><div><b>${d.n}</b> vendors (${pctf(d.n,tot)})</div><div class="hint">Click to list the AI systems</div>`)).on("mouseleave",hideTip);
+      s.append("text").attr("x",x(d.n)+4).attr("y",y0+bh/2+1).attr("dominant-baseline","middle").attr("fill",C.ink2).attr("font-size",10.5).text(`${d.n} (${pctf(d.n,tot)})`);
+    });
+    s.append("line").attr("x1",m.l).attr("x2",m.l).attr("y1",m.t).attr("y2",h-m.b).attr("stroke",C.axis);
+    setTable(id,["Country","Vendors","%"],rows.map(d=>[d.k,d.n,pctf(d.n,tot)]));
+  },
+};
+const shortG = g => String(g).replace("Tier C: ","C: ").replace("Tier A: ","A: ");
+function regCat(p){
+  if (p.reg==="registered") return "MHRA registered";
+  if (notDevice(p)) return "Likely not a medical device";
+  if (p.reg==="vendor_only" || p.reg==="not_found") return "Not found on MHRA register";
+  if (p.reg==="abroad_only") return "Registered outside the UK only";
+  return "Not searched";
+}
+// click-through list of AI systems under a chart; the function is re-run when filters change
+const DRILL = {};
+function openDrill(id, f){ hideTip(); DRILL[id] = f; showDrill(id); document.querySelector(`#${id} .drill`).scrollIntoView({block:"nearest", behavior:"smooth"}); }
+function showDrill(id){
+  const el = document.querySelector(`#${id} .drill`), f = DRILL[id];
+  if (!f){ el.hidden = true; el.innerHTML = ""; return; }
+  const {title, sub, xs} = f();
+  const rows = d3.rollups(xs, a=>({dep:a.filter(x=>x.s===0).length, dev:a.filter(x=>x.s===1).length, orgs:new Set(a.map(x=>x.oi)).size}), x=>x.pi).map(([pi,v])=>({p:PRODS[pi],...v}));
+  const named = rows.filter(r=>!r.p.w).sort((a,b)=>b.dep-a.dep||b.dev-a.dev||d3.ascending(a.p.n,b.p.n)), wh = rows.filter(r=>r.p.w);
+  let body = named.map(r=>`<tr><td>${pLink(r.p)}<br><span class="s">${esc(r.p.v||"Vendor unknown")}</span></td><td class="v">${r.dep}</td><td class="v">${r.dev}</td><td class="v">${r.orgs}</td></tr>`).join("");
+  if (wh.length) body += `<tr><td><span class="s">Name withheld (${wh.length} system${wh.length===1?"":"s"})</span></td><td class="v">${d3.sum(wh,r=>r.dep)}</td><td class="v">${d3.sum(wh,r=>r.dev)}</td><td class="v"></td></tr>`;
+  el.hidden = false;
+  el.innerHTML = `<div class="dh"><div><b>${esc(title)}</b><div class="s">${esc(sub)} · ${rows.length} AI system${rows.length===1?"":"s"}, ${xs.length} instance${xs.length===1?"":"s"}</div></div><button class="x">Close</button></div>`+
+    `<div class="dt"><table class="list"><tr><th>AI system</th><th class="v">Deployed</th><th class="v">In dev.</th><th class="v">Orgs</th></tr>${body||`<tr><td colspan="4" class="empty">None in this selection.</td></tr>`}</table></div>`;
+  el.querySelector(".x").onclick = ()=>{ delete DRILL[id]; showDrill(id); };
+}
+function draw(id){ CHARTS[id](id); showDrill(id); }
+function renderCharts(){ if (document.getElementById("tab-charts").hidden) return; Object.keys(CHARTS).forEach(draw); }
+["fn","fs","fx"].forEach(id=>document.getElementById(id).addEventListener("input",renderCharts));
+document.querySelectorAll(".chart").forEach(card=>{
+  card.querySelectorAll(".ctl select").forEach(s=>s.addEventListener("input",()=>draw(card.id)));
+  card.querySelectorAll(".ctl .seg button").forEach(b=>b.addEventListener("click",()=>{
+    b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); draw(card.id); }));
+  card.querySelector('[data-act="table"]').addEventListener("click",()=>{ const t=card.querySelector(".tbl"); t.hidden=!t.hidden; });
+  card.querySelector('[data-act="svg"]').addEventListener("click",()=>download(card,"svg"));
+  card.querySelector('[data-act="png"]').addEventListener("click",()=>download(card,"png"));
+});
+function filterLabel(){ const parts=[fn.value==="All"?"UK":fn.value, fs.value==="c"?"clinical":fs.value==="o"?"operational":null, fx.checked?"excluding Microsoft Copilot":null].filter(Boolean); return parts.join(", "); }
+function exportSvg(card){
+  const src = card.querySelector(".body svg"), w = +src.getAttribute("width"), h = +src.getAttribute("height"), C = colors(), top = 44, foot = 22;
+  const ns = "http://www.w3.org/2000/svg", out = document.createElementNS(ns,"svg");
+  out.setAttribute("xmlns",ns); out.setAttribute("width",w+24); out.setAttribute("height",h+top+foot); out.setAttribute("viewBox",`0 0 ${w+24} ${h+top+foot}`);
+  out.setAttribute("font-family",FONT);
+  out.innerHTML = `<rect width="100%" height="100%" fill="${C.bg}"/><text x="12" y="20" font-size="14" font-weight="600" fill="${C.ink}">${esc(card.querySelector("h3").textContent)}</text>`+
+    `<text x="12" y="36" font-size="11" fill="${C.ink2}">${esc(filterLabel())}. Data as of ${esc(DATA.asof)}.</text>`+
+    `<g transform="translate(12,${top})">${src.innerHTML}</g>`+
+    `<text x="12" y="${h+top+foot-6}" font-size="10" fill="${C.ink3}">Source: UK census of AI in NHS acute care (FOI and public sources)</text>`;
+  return {node:out, w:w+24, h:h+top+foot};
+}
+function download(card, kind){
+  const {node,w,h} = exportSvg(card), str = new XMLSerializer().serializeToString(node);
+  const name = card.id.replace("ch-","nhs_ai_")+"."+kind;
+  const save = (blob)=>{ const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),1000); };
+  if (kind==="svg") return save(new Blob([str],{type:"image/svg+xml"}));
+  const img = new Image(), sc = 2;
+  img.onload = ()=>{ const c=document.createElement("canvas"); c.width=w*sc; c.height=h*sc; const x=c.getContext("2d"); x.scale(sc,sc); x.drawImage(img,0,0); c.toBlob(save,"image/png"); };
+  img.src = "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(str);
+}
+
+// ---------------------------------------------------------------- start
+let rz; addEventListener("resize",()=>{ clearTimeout(rz); rz=setTimeout(renderCharts,150); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{ render(); renderCharts(); });
+// ================================================================ AI ADOPTION INDEX
+const IROWS = ORGS.filter(o=>DATA.idx[o.o]).map(o=>({o, n:o.o, nat:o.nat, ...DATA.idx[o.o]}));
+let iSort = {k:"rank", dir:1}, iSel = null;
+const ICOLS = [["rank","Rank",1],["n","Organisation"],["nat","Nation"],["index","Index",1],["integration","Integration",1],["development","Development",1],["governance","Governance",1]];
+function renderIndex(){
+  const q = document.getElementById("iq").value.trim().toLowerCase(), fnat = document.getElementById("in").value;
+  const rows = sortRows(IROWS.filter(r=>(!q || r.n.toLowerCase().includes(q)) && (fnat==="All" || r.nat===fnat)), iSort);
+  document.getElementById("icount").textContent = `Showing ${rows.length} of ${IROWS.length} organisations with an index. Scores run from 0 to 100.`;
+  const cell = (r,k)=>`<td class="v">${f1(r[k])}${(r.imputed||"").toLowerCase().includes(k)?'<span class="s" title="Imputed: every indicator in this domain was unanswered">*</span>':""}</td>`;
+  d3.select("#itable").html(head(ICOLS,iSort)+(rows.length?rows.map(r=>`<tr class="click ${iSel===r.o.i?"on":""}" data-i="${r.o.i}"><td class="v">${r.rank}</td><td>${esc(r.n)}</td><td>${r.nat}</td><td class="v"><b>${f1(r.index)}</b></td>${cell(r,"integration")}${cell(r,"development")}${cell(r,"governance")}</tr>`).join("")
+    : `<tr><td colspan="7" class="empty">No organisations match.</td></tr>`));
+  d3.selectAll("#itable th.sortable").on("click",function(){ const k=this.dataset.k; iSort = {k, dir: iSort.k===k ? -iSort.dir : (["n","nat","rank"].includes(k)?1:-1)}; renderIndex(); });
+  d3.selectAll("#itable tr.click").on("click",function(){ iSel=+this.dataset.i; renderIndex(); renderIndexSide(); });
+  const no = d3.rollups(ORGS.filter(o=>!DATA.idx[o.o]), a=>a.length, o=>ST[o.st][0].toLowerCase()).map(([k,n])=>`${n} ${k}`).join(", ");
+  document.getElementById("inote").textContent = `* Domain imputed because every indicator in it was unanswered. Organisations without an index (${ORGS.length-IROWS.length}): ${no}.`;
+}
+function renderIndexSide(){
+  const side = d3.select("#iside");
+  if (iSel==null){ side.html(`<div class="hd"><h2>Public-Source AI Adoption Index (PSAI)</h2><p class="note">Select an organisation to see its domain scores and the indicators behind them.</p></div><div class="bd"><p class="m">The index is the mean of three domains: AI integration, development capability, and governance and engagement. Each domain is the mean of percentile-ranked indicators from the FOI response and publicly available evidence of deployment.</p></div>`); return; }
+  const o = ORGS[iSel], x = DATA.idx[o.o];
+  side.html(`<div class="hd"><h2>${esc(o.o)}</h2><p class="note">${o.nat} · ${esc(DATA.short[o.a]||o.a)}</p></div><div class="bd">
+    <div class="idxhead"><span class="big">${f1(x.index)}</span><span class="m">PSAI · rank ${x.rank} of ${DATA.n_index}</span></div>
+    ${scoreDetail(o.o, "index")}
+    <button id="iomap" style="margin-top:8px">Show on map</button></div>`);
+  side.select("#iomap").on("click",()=>openOrg(o.i));
+}
+["iq","in"].forEach(id=>document.getElementById(id).addEventListener("input",renderIndex));
+
+render(); renderSystems(); renderProduct(); renderVendors(); renderVendor(); renderIndex(); renderIndexSide();
+showTab((location.hash||"#map").slice(1), false);
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+panel,characteristic,estimate,beta,lo,hi,p,n,model_r2
+UK-wide,Size (beds),combined model,4.9474,1.3965,8.4983,0.0063,136,0.2108
+UK-wide,Teaching trust,combined model,-0.9478,-6.5075,4.6119,0.7383,136,0.2108
+UK-wide,Specialist trust,combined model,2.0249,-9.4343,13.4841,0.7291,136,0.2108
+UK-wide,Catchment deprivation,combined model,0.2108,-2.5929,3.0145,0.8829,136,0.2108
+UK-wide,Population density,combined model,2.5354,-0.696,5.7668,0.1241,136,0.2108
+England,Size (beds),combined model,9.6396,5.1275,14.1516,0.0,111,0.3021
+England,Teaching trust,combined model,-4.2865,-10.424,1.8509,0.171,111,0.3021
+England,Specialist trust,combined model,2.2696,-12.134,16.6733,0.7574,111,0.3021
+England,Income per bed,combined model,4.6321,0.9973,8.2669,0.0125,111,0.3021
+England,Catchment deprivation,combined model,1.0493,-1.7389,3.8375,0.4607,111,0.3021
+England,Population density,combined model,-1.0577,-3.799,1.6835,0.4495,111,0.3021
+England,Digital maturity,combined model,2.3535,-0.3393,5.0463,0.0867,111,0.3021
+England,League-table performance,combined model,2.8508,-0.0997,5.8013,0.0583,111,0.3021

@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 7,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": null,
+  "q1_2_how_many_ai_systems_deployed_extra": null,
+  "q1_3_ai_system_info": [
+    {
+      "model_name": "Outpatients non-attendance prediction model",
+      "model_purpose": "Identify patients more likely to not attend their outpatient appointment to support scheduling/interventions.",
+      "usage_type": "operational",
+      "status": "deployed",
+      "departments": "Outpatients (scheduling)",
+      "deployment_date": null,
+      "creator_organization": null,
+      "architecture": null,
+      "coding_language_and_packages": null,
+      "input_nature": null,
+      "output_nature": "Flags/list of patients predicted as more likely to not attend (non-attendance risk identification).",
+      "validation_method": "Evaluated using standard model performance metrics (unspecified).",
+      "monitoring_measures": "Regular performance data are produced for monitoring; model updated regularly with labelled, retrospective data.",
+      "cost_information": null,
+      "budget_source": null,
+      "regulation_and_certification": "Not applicable; not Software as a Medical Device (SaMD)."
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": true,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "NHS health data from our on-premises data warehouse is used for research.",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "We do not do this because it would be a prospective study. All data used in our AI research has already been collected as part of the Trust\u2019s operational and clinical activities. We only train models on retrospective data.",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": true,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "We only share NHS health data with our academic collaborators. We operate within the GDPR, NHS Act 2006, Research Ethics Committee and Consent Advisory Group regulatory and legal frameworks. All data is de-identified and the National Data Opt-Out (NDOO) applied within our secure data environment. We then submit Data Protection Impact Assessment (DPIA) and Information Sharing Agreement (ISA) forms to the Trust\u2019s Information Governance team.",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "None is deployed but the national association of the specialty involved in the AI research has had PPIE.",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": true,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "Increasingly, but all AI technologies deployed clinically in the Trust are embedded in third-party medical devices (including the junk filter in MS Outlook). These have been through the rigorous UK medical device certification process. We would not have purchased them without this compliance.",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": null,
+  "q5_2_governance_policy_for_use_of_ai": "Draft policy in development",
+  "q5_2_governance_policy_for_use_of_ai_extra": "We have a draft AI policy in development. We do not have any locally developed AI models deployed clinically.",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": "Draft policy in development",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "Draft AI policy in development; no locally developed AI models are deployed clinically.",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": "Draft policy in development",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "Given the research projects currently running, bias is unlikely to be an issue regarding protected characteristics. However, the NHS health data in our data warehouse only reflects patients who access our secondary care services, leading to self-selecting bias with under-representation of certain groups. In the research environment, these biases are acknowledged and findings are considered situational and not generalisable."
+}

@@ -1,0 +1,222 @@
+org_code_or_name,specialty_code,specialty_name,count
+Belfast,,Acute Medicine,36
+Belfast,,Adult Cystic Fibrosis ,392
+Belfast,,Allergy ,82
+Belfast,,Anaesthetics,479
+Belfast,,Antenatal Clinic,349
+Belfast,,Breast Surgery,7752
+Belfast,,Burns Care ,83
+Belfast,,Cardiac Surgery,2807
+Belfast,,Cardiology,17406
+Belfast,,Chemical Pathology,1006
+Belfast,,Clinical Genetics,1742
+Belfast,,Clinical Genetics & Mol. Genetics,26
+Belfast,,Clinical Immunology ,2606
+Belfast,,Clinical Immunology & Allergy,1959
+Belfast,,Clinical Neuro-Physiology,1851
+Belfast,,Clinical Oncology,11514
+Belfast,,Colorectal Surgery,3317
+Belfast,,Community Paediatric ,193
+Belfast,,Dental Medicine Specialties,3958
+Belfast,,Dermatology,14783
+Belfast,,Diabetes,4955
+Belfast,,ENT,14479
+Belfast,,Endocrinology,10997
+Belfast,,Fetal Medicine ,758
+Belfast,,Gastroenterology,13926
+Belfast,,General Medicine,1869
+Belfast,,General Surgery,14898
+Belfast,,Genito-Urinary Medicine,10107
+Belfast,,Geriatric Medicine,2683
+Belfast,,Gynaecological Oncology ,715
+Belfast,,Haematology (Clinical),18038
+Belfast,,Hepatology ,3236
+Belfast,,Infectious Diseases,1738
+Belfast,,Joint Consultant Clinic,4
+Belfast,,Learning Disability,932
+Belfast,,Medical Oncology,22697
+Belfast,,Neonatology,1107
+Belfast,,Nephrology,9044
+Belfast,,Neurology,11063
+Belfast,,Neurosurgery,4499
+Belfast,,Nuclear Medicine,612
+Belfast,,Obs & Gyn (Gynaecology),11867
+Belfast,,Obs & Gyn (Obstetrics),29066
+Belfast,,Ophthalmology,57395
+Belfast,,Oral Surgery,4373
+Belfast,,Oral and Maxillofacial Surgery,3
+Belfast,,Orthodontics,2254
+Belfast,,Orthopaedics,32524
+Belfast,,Paediatric Allergy and Immunology,825
+Belfast,,Paediatric Audio Vestibular Medicine ,146
+Belfast,,Paediatric Cardiology ,1834
+Belfast,,Paediatric Clinical Haematology ,1421
+Belfast,,Paediatric Cystic Fibrosis ,485
+Belfast,,Paediatric Dentistry,1429
+Belfast,,Paediatric Dermatology ,1070
+Belfast,,Paediatric Diabetes,375
+Belfast,,Paediatric Ear Nose and Throat,759
+Belfast,,"Paediatric Ear, Nose, &Throat (ENT)",409
+Belfast,,Paediatric Endocrinology ,690
+Belfast,,Paediatric Gastroenterology ,321
+Belfast,,Paediatric Hepatology ,57
+Belfast,,Paediatric Infectious Diseases ,580
+Belfast,,Paediatric Inherited Metabolic Medicine ,356
+Belfast,,Paediatric Medical Oncology ,1168
+Belfast,,Paediatric Nephrology ,910
+Belfast,,Paediatric Neurology,1797
+Belfast,,Paediatric Neurosurgery ,635
+Belfast,,Paediatric Ophthalmology ,2930
+Belfast,,Paediatric Plastic Surgery ,570
+Belfast,,Paediatric Respiratory Medicine ,1214
+Belfast,,Paediatric Rheumatology ,1222
+Belfast,,Paediatric Surgery,1734
+Belfast,,Paediatric Trauma and Orthopaedic ,3640
+Belfast,,Paediatric Urology ,273
+Belfast,,Paediatrics,9260
+Belfast,,Pain Management,1002
+Belfast,,Palliative Medicine,363
+Belfast,,Plastic Surgery,2217
+Belfast,,Postnatal Clinic,10
+Belfast,,Radiology,137
+Belfast,,Rehabilitation,1777
+Belfast,,Restorative Dentistry,4955
+Belfast,,Rheumatology,14320
+Belfast,,Special Care Dentistry ,1
+Belfast,,Stroke Medicine,846
+Belfast,,Thoracic Medicine,13519
+Belfast,,Thoracic Surgery,497
+Belfast,,Thoracic Surgery ,503
+Belfast,,Trauma & Orthopaedics,35312
+Belfast,,Urology,17551
+Belfast,,Vascular Surgery,3208
+Belfast,,Well Babies (Obstetrics),30
+Northern,,Accident & Emergency,402
+Northern,,Anaesthetics,372
+Northern,,Breast Surgery,2310
+Northern,,Cardiology,7713
+Northern,,Chemical Pathology,873
+Northern,,Colorectal Surgery,28
+Northern,,Dermatology,7964
+Northern,,Diabetes,1408
+Northern,,ENT,11333
+Northern,,Endocrinology,5449
+Northern,,Gastroenterology,8121
+Northern,,General Medicine,7525
+Northern,,General Surgery,12823
+Northern,,Geriatric Medicine,2849
+Northern,,Haematology (Clinical),13729
+Northern,,Joint Consultant Clinic,1459
+Northern,,Medical Oncology,2675
+Northern,,Neonatology,51
+Northern,,Nephrology,4919
+Northern,,Neurology,519
+Northern,,Obs & Gyn (Gynaecology),10541
+Northern,,Obs & Gyn (Obstetrics),16040
+Northern,,Oral and Maxillofacial Surgery,924
+Northern,,Orthodontics,1901
+Northern,,Paediatric Allergy and Immunology,198
+Northern,,Paediatrics,11289
+Northern,,Pain Management,1151
+Northern,,Palliative Medicine,0
+Northern,,Rehabilitation,1
+Northern,,Rheumatology,8659
+Northern,,Stroke Medicine,245
+Northern,,Thoracic Medicine,8161
+Northern,,Trauma & Orthopaedics,112
+South Eastern,,Accident & Emergency,7969
+South Eastern,,Acute Medicine,3764
+South Eastern,,Anaesthetics,41
+South Eastern,,Breast Surgery,5476
+South Eastern,,Cardiology,10689
+South Eastern,,Clinical Genetics,171
+South Eastern,,Colorectal Surgery,1185
+South Eastern,,Dermatology,11677
+South Eastern,,Diabetes,14161
+South Eastern,,ENT,4238
+South Eastern,,Endocrinology,4713
+South Eastern,,Gastroenterology,7343
+South Eastern,,General Medicine,592
+South Eastern,,General Surgery,8281
+South Eastern,,Genito-Urinary Medicine,4811
+South Eastern,,Geriatric Medicine,4185
+South Eastern,,Haematology (Clinical),4394
+South Eastern,,Medical Oncology,17772
+South Eastern,,Neonatology,494
+South Eastern,,Nephrology,2618
+South Eastern,,Neurology,4186
+South Eastern,,Obs & Gyn (Gynaecology),9767
+South Eastern,,Obs & Gyn (Obstetrics),15681
+South Eastern,,Old Age Psychiatry,5049
+South Eastern,,Ophthalmology,811
+South Eastern,,Oral and Maxillofacial Surgery,6537
+South Eastern,,Orthopaedics,9236
+South Eastern,,Paediatric Allergy and Immunology,887
+South Eastern,,Paediatric Diabetes,786
+South Eastern,,Paediatric Ear Nose and Throat,557
+South Eastern,,Paediatric Surgery,1031
+South Eastern,,Paediatrics,11181
+South Eastern,,Pain Management,2644
+South Eastern,,Palliative Medicine,423
+South Eastern,,Plastic Surgery,8556
+South Eastern,,Rheumatology,8460
+South Eastern,,Stroke Medicine,1092
+South Eastern,,Thoracic Medicine,7603
+South Eastern,,Trauma & Orthopaedics,14656
+South Eastern,,Urology,5433
+Southern,,Anaesthetics,146
+Southern,,Antenatal Clinic,64
+Southern,,Cardiology,6512
+Southern,,Chemical Pathology,605
+Southern,,Dermatology,11891
+Southern,,ENT,17705
+Southern,,Endocrinology,7614
+Southern,,Gastroenterology,2617
+Southern,,General Medicine,341
+Southern,,General Surgery,16169
+Southern,,Genito-Urinary Medicine,2526
+Southern,,Geriatric Medicine,3954
+Southern,,Haematology (Clinical),4292
+Southern,,Infectious Diseases,34
+Southern,,Learning Disability,1702
+Southern,,Nephrology,4718
+Southern,,Neurology,6335
+Southern,,Obs & Gyn (Gynaecology),15409
+Southern,,Obs & Gyn (Obstetrics),20735
+Southern,,Old Age Psychiatry,1274
+Southern,,Ophthalmology,178
+Southern,,Oral and Maxillofacial Surgery,1278
+Southern,,Orthodontics,2205
+Southern,,Paediatric Dentistry,19
+Southern,,Paediatrics,22141
+Southern,,Pain Management,2034
+Southern,,Palliative Medicine,209
+Southern,,Rheumatology,9380
+Southern,,Thoracic Medicine,5050
+Southern,,Trauma & Orthopaedics,34874
+Southern,,Urology,14394
+Western,,Cardiology,6139
+Western,,Chemical Pathology,300
+Western,,Clinical Oncology,11626
+Western,,Dermatology,8266
+Western,,ENT,12144
+Western,,General Medicine,20934
+Western,,General Surgery,16450
+Western,,Genito-Urinary Medicine,4503
+Western,,Geriatric Medicine,2219
+Western,,Haematology (Clinical),9416
+Western,,Learning Disability,1703
+Western,,Nephrology,3986
+Western,,Neurology,4140
+Western,,Obs & Gyn (Gynaecology),7481
+Western,,Obs & Gyn (Obstetrics),16848
+Western,,Ophthalmology,21406
+Western,,Oral and Maxillofacial Surgery,4243
+Western,,Orthodontics,2808
+Western,,Paediatric Neurology,26
+Western,,Paediatrics,12359
+Western,,Pain Management,2139
+Western,,Palliative Medicine,164
+Western,,Rheumatology,6330
+Western,,Trauma & Orthopaedics,41114
+Western,,Urology,6593

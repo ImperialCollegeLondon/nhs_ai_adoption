@@ -1,0 +1,19 @@
+metric,n,of,pct
+"deployed, organisations with information",120,149,80.5
+"deployed, responders only",111,137,81.0
+"deployed, non-responders with public evidence",9,12,75.0
+"deployed, lower bound (unknowns have none)",120,161,74.5
+"deployed, upper bound (unknowns all have)",132,161,82.0
+deployed by end of 2019,11,161,6.8
+"chest X-ray AI, English trusts",33,134,24.6
+"chest X-ray AI, English responders",31,113,27.4
+"chest X-ray AI, English trusts, dated by June 2025",28,134,20.9
+"chest X-ray AI, English trusts, dated by June 2025 or undated",32,134,23.9
+"chest X-ray or CT AI, English trusts",45,134,33.6
+"chest X-ray or CT AI, English responders",43,113,38.1
+"chest X-ray or CT AI, English trusts, dated by June 2025",36,134,26.9
+"chest X-ray or CT AI, English trusts, dated by June 2025 or undated",44,134,32.8
+commercial products registered,67,142,47.2
+"commercial products deployed, registered",42,83,50.6
+"commercial products deployed clinically, registered",37,62,59.7
+"commercial products deployed operationally, registered",5,21,23.8

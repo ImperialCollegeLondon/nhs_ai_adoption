@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 0,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": 1,
+  "q1_2_how_many_ai_systems_deployed_extra": null,
+  "q1_3_ai_system_info": [
+    {
+      "model_name": null,
+      "model_purpose": null,
+      "usage_type": "Clinical support",
+      "status": "deployed",
+      "departments": "Radiology",
+      "deployment_date": "Feb 2024",
+      "creator_organization": "Commercial Entity - Annalise-Al UK Ltd trading as Annalise.ai",
+      "architecture": null,
+      "coding_language_and_packages": null,
+      "input_nature": null,
+      "output_nature": null,
+      "validation_method": null,
+      "monitoring_measures": "No specific Trust monitoring mechanisms; rely on standard vendor support.",
+      "cost_information": "Withheld under FOIA Section 43(2)",
+      "budget_source": "Withheld under FOIA Section 43(2)",
+      "regulation_and_certification": "Information not held by the Trust; responsibility of the system supplier; the Trust does not hold specific MHRA or EU MDD certification documentation."
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": false,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "No - local patient data was not used for training or fine-tuning the deployed AI system.",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No - the Trust does not currently collect patient data for the purpose of training AI systems.",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No - the Trust does not currently share patient data with third-party developers for AI-related purposes.",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "No - there was no formal patient/public engagement undertaken prior to deployment.",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": false,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "No - the Trust does not currently have a formal public or patient involvement mechanism for AI.",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": null,
+  "q5_2_governance_policy_for_use_of_ai": "Draft AI and ML Acceptable Use Policy in development",
+  "q5_2_governance_policy_for_use_of_ai_extra": "The Trust has a draft AI and ML Acceptable Use Policy which is going through consultations and ownership. This policy provides guidelines for the responsible use and procurement of AI technologies within the Trust.",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": "Draft AI and ML Acceptable Use Policy in development",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "The Trust has a draft AI and ML Acceptable Use Policy which is going through consultations and ownership.",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": "Draft AI and ML Acceptable Use Policy in development",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "The Trust has a draft AI and ML Acceptable Use Policy which aims to mitigate data privacy risks and prevent discrimination."
+}

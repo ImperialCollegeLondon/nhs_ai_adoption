@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 0,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": 1,
+  "q1_2_how_many_ai_systems_deployed_extra": "Microsoft 365 Copilot",
+  "q1_3_ai_system_info": [
+    {
+      "model_name": "Microsoft 365 Copilot",
+      "model_purpose": "Operational support for non-medical business information (generative AI for free-text notes)",
+      "usage_type": "Operational",
+      "status": "Deployed",
+      "departments": "All departments in the organisation, although only a limited number of licences are available, most users have no access.",
+      "deployment_date": "November 2025",
+      "creator_organization": "Microsoft",
+      "architecture": "Large language model (LLM)",
+      "coding_language_and_packages": "None \u2013 NHS Orkney do not deploy AI in any way that currently requires coding.",
+      "input_nature": "Non medical - business information, free text notes",
+      "output_nature": "Natural text",
+      "validation_method": "Not applicable.",
+      "monitoring_measures": "Not locally developed or monitored.",
+      "cost_information": "Not applicable, supplied centrally.",
+      "budget_source": "Not applicable, supplied centrally.",
+      "regulation_and_certification": "Not applicable, not used for medical purposes."
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": false,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "No.",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No.",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No.",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "Not applicable, supplied centrally.",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": false,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "Not applicable, supplied centrally.",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "Information Security Officer - Senior Information Risk Owner - Data Protection Officer.",
+  "q5_2_governance_policy_for_use_of_ai": true,
+  "q5_2_governance_policy_for_use_of_ai_extra": "NHS Orkney has a guidance document on the use of generative AI tools.",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": false,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "Not applicable, supplied centrally.",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": false,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "Not applicable, supplied centrally, no local monitoring."
+}

@@ -1,0 +1,4249 @@
+org_code_or_name,specialty_code,specialty_name,count
+A0C5S,130,Ophthalmology Service,440
+A0C5S,999,Total,440
+A1U4J,130,Ophthalmology Service,107
+A1U4J,999,Total,107
+A4M8P,100,General Surgery Service,4036
+A4M8P,101,Urology Service,1306
+A4M8P,110,Trauma and Orthopaedic Service,328
+A4M8P,120,Ear Nose and Throat Service,881
+A4M8P,301,Gastroenterology Service,15
+A4M8P,502,Gynaecology Service,667
+A4M8P,999,Total,7384
+A4M8P,X02,Other - Medical Services,145
+A4M8P,X06,Other - Other Services,6
+A4Q9X,130,Ophthalmology Service,2148
+A4Q9X,999,Total,2148
+AAH,100,General Surgery Service,188
+AAH,101,Urology Service,444
+AAH,110,Trauma and Orthopaedic Service,422
+AAH,120,Ear Nose and Throat Service,536
+AAH,130,Ophthalmology Service,938
+AAH,140,Oral Surgery Service,118
+AAH,320,Cardiology Service,145
+AAH,340,Respiratory Medicine Service,42
+AAH,502,Gynaecology Service,331
+AAH,999,Total,3238
+AAH,X05,Other - Surgical Services,4
+AAH,X06,Other - Other Services,70
+AAV,130,Ophthalmology Service,10398
+AAV,301,Gastroenterology Service,2206
+AAV,999,Total,12604
+ACG08,130,Ophthalmology Service,363
+ACG08,999,Total,363
+ACG12,130,Ophthalmology Service,1912
+ACG12,999,Total,1912
+ACG13,130,Ophthalmology Service,883
+ACG13,999,Total,883
+ACG19,130,Ophthalmology Service,2717
+ACG19,999,Total,2717
+ACG20,130,Ophthalmology Service,740
+ACG20,999,Total,740
+ACG22,130,Ophthalmology Service,1382
+ACG22,999,Total,1382
+ACG24,130,Ophthalmology Service,3692
+ACG24,999,Total,3692
+ACG26,130,Ophthalmology Service,3006
+ACG26,999,Total,3006
+ACG30,130,Ophthalmology Service,439
+ACG30,999,Total,439
+ACG31,130,Ophthalmology Service,2533
+ACG31,999,Total,2533
+ACG36,130,Ophthalmology Service,710
+ACG36,999,Total,710
+ACG37,130,Ophthalmology Service,1734
+ACG37,999,Total,1734
+ACG38,130,Ophthalmology Service,1205
+ACG38,999,Total,1205
+ACG39,130,Ophthalmology Service,1013
+ACG39,999,Total,1013
+ACG40,130,Ophthalmology Service,1719
+ACG40,999,Total,1719
+ACM,130,Ophthalmology Service,346
+ACM,999,Total,346
+ADN,502,Gynaecology Service,3784
+ADN,999,Total,3784
+ADP02,100,General Surgery Service,300
+ADP02,101,Urology Service,167
+ADP02,110,Trauma and Orthopaedic Service,2052
+ADP02,130,Ophthalmology Service,37
+ADP02,502,Gynaecology Service,602
+ADP02,999,Total,3375
+ADP02,X02,Other - Medical Services,217
+AHP,330,Dermatology Service,3747
+AHP,999,Total,3747
+AJ8,301,Gastroenterology Service,856
+AJ8,999,Total,856
+AJX,110,Trauma and Orthopaedic Service,24984
+AJX,410,Rheumatology Service,1680
+AJX,999,Total,26683
+AJX,X06,Other - Other Services,19
+AQK,999,Total,533
+AQK,X02,Other - Medical Services,496
+AQK,X05,Other - Surgical Services,37
+AY1,100,General Surgery Service,651
+AY1,301,Gastroenterology Service,9178
+AY1,330,Dermatology Service,563
+AY1,410,Rheumatology Service,1070
+AY1,502,Gynaecology Service,52
+AY1,999,Total,15032
+AY1,X02,Other - Medical Services,2989
+AY1,X05,Other - Surgical Services,529
+B1A5K,130,Ophthalmology Service,2200
+B1A5K,999,Total,2200
+B3M1X,100,General Surgery Service,277
+B3M1X,101,Urology Service,82
+B3M1X,110,Trauma and Orthopaedic Service,1354
+B3M1X,120,Ear Nose and Throat Service,409
+B3M1X,130,Ophthalmology Service,9
+B3M1X,150,Neurosurgical Service,936
+B3M1X,330,Dermatology Service,1
+B3M1X,400,Neurology Service,1
+B3M1X,502,Gynaecology Service,165
+B3M1X,999,Total,3234
+B4N1U,130,Ophthalmology Service,1312
+B4N1U,999,Total,1312
+B5M7B,130,Ophthalmology Service,2409
+B5M7B,999,Total,2409
+B9J4U,130,Ophthalmology Service,668
+B9J4U,999,Total,668
+B9M3W,130,Ophthalmology Service,835
+B9M3W,999,Total,835
+C3Y0A,130,Ophthalmology Service,235
+C3Y0A,999,Total,235
+C5Y9L,130,Ophthalmology Service,9
+C5Y9L,999,Total,9
+C9A7J,130,Ophthalmology Service,187
+C9A7J,999,Total,187
+D3O0Z,130,Ophthalmology Service,971
+D3O0Z,999,Total,971
+D5P5H,130,Ophthalmology Service,700
+D5P5H,999,Total,700
+DFQ,100,General Surgery Service,491
+DFQ,110,Trauma and Orthopaedic Service,284
+DFQ,130,Ophthalmology Service,225
+DFQ,160,Plastic Surgery Service,1
+DFQ,999,Total,1001
+DFY01,160,Plastic Surgery Service,303
+DFY01,330,Dermatology Service,740
+DFY01,999,Total,1043
+DJH01,100,General Surgery Service,2
+DJH01,999,Total,27
+DJH01,X05,Other - Surgical Services,25
+DTT,999,Total,26
+DTT,X05,Other - Surgical Services,26
+DX1,100,General Surgery Service,356
+DX1,110,Trauma and Orthopaedic Service,200
+DX1,999,Total,557
+DX1,X05,Other - Surgical Services,1
+DXV,120,Ear Nose and Throat Service,14326
+DXV,330,Dermatology Service,26917
+DXV,999,Total,41243
+E1U4T,130,Ophthalmology Service,634
+E1U4T,999,Total,634
+E3D4A,130,Ophthalmology Service,492
+E3D4A,999,Total,492
+F0R0W,130,Ophthalmology Service,80
+F0R0W,999,Total,80
+F1Y1H,130,Ophthalmology Service,125
+F1Y1H,999,Total,125
+F7F6D,130,Ophthalmology Service,51
+F7F6D,999,Total,51
+F9Z4V,100,General Surgery Service,176
+F9Z4V,110,Trauma and Orthopaedic Service,2044
+F9Z4V,120,Ear Nose and Throat Service,235
+F9Z4V,130,Ophthalmology Service,228
+F9Z4V,301,Gastroenterology Service,15
+F9Z4V,400,Neurology Service,7
+F9Z4V,502,Gynaecology Service,257
+F9Z4V,999,Total,3028
+F9Z4V,X06,Other - Other Services,66
+G3O5P,130,Ophthalmology Service,628
+G3O5P,999,Total,628
+G3Q3Z,100,General Surgery Service,312
+G3Q3Z,110,Trauma and Orthopaedic Service,886
+G3Q3Z,120,Ear Nose and Throat Service,582
+G3Q3Z,160,Plastic Surgery Service,21
+G3Q3Z,301,Gastroenterology Service,48
+G3Q3Z,999,Total,2179
+G3Q3Z,X02,Other - Medical Services,16
+G3Q3Z,X05,Other - Surgical Services,314
+G3Z1Q,100,General Surgery Service,111
+G3Z1Q,101,Urology Service,78
+G3Z1Q,110,Trauma and Orthopaedic Service,1228
+G3Z1Q,120,Ear Nose and Throat Service,587
+G3Z1Q,130,Ophthalmology Service,223
+G3Z1Q,301,Gastroenterology Service,45
+G3Z1Q,502,Gynaecology Service,183
+G3Z1Q,999,Total,2458
+G3Z1Q,X02,Other - Medical Services,2
+G3Z1Q,X06,Other - Other Services,1
+G4H0I,130,Ophthalmology Service,341
+G4H0I,999,Total,341
+G5X2Q,130,Ophthalmology Service,362
+G5X2Q,999,Total,362
+G6S7A,130,Ophthalmology Service,369
+G6S7A,999,Total,369
+GEC01,999,Total,2092
+GEC01,X06,Other - Other Services,2092
+H1T2P,130,Ophthalmology Service,47
+H1T2P,999,Total,47
+H2K1G,130,Ophthalmology Service,178
+H2K1G,999,Total,178
+H4I8B,100,General Surgery Service,440
+H4I8B,110,Trauma and Orthopaedic Service,3850
+H4I8B,120,Ear Nose and Throat Service,1246
+H4I8B,130,Ophthalmology Service,196
+H4I8B,320,Cardiology Service,815
+H4I8B,410,Rheumatology Service,481
+H4I8B,999,Total,8323
+H4I8B,X02,Other - Medical Services,27
+H4I8B,X05,Other - Surgical Services,1255
+H4I8B,X06,Other - Other Services,13
+H4J9P,130,Ophthalmology Service,2450
+H4J9P,999,Total,2450
+I1H7K,130,Ophthalmology Service,75
+I1H7K,999,Total,75
+I2C7H,130,Ophthalmology Service,593
+I2C7H,999,Total,593
+I9A4A,130,Ophthalmology Service,844
+I9A4A,999,Total,844
+J2H6H,130,Ophthalmology Service,402
+J2H6H,999,Total,402
+J3J8Z,130,Ophthalmology Service,1562
+J3J8Z,999,Total,1562
+J3X4C,130,Ophthalmology Service,344
+J3X4C,999,Total,344
+J7V1N,130,Ophthalmology Service,444
+J7V1N,999,Total,444
+K8I4X,100,General Surgery Service,330
+K8I4X,101,Urology Service,59
+K8I4X,110,Trauma and Orthopaedic Service,399
+K8I4X,120,Ear Nose and Throat Service,18
+K8I4X,130,Ophthalmology Service,924
+K8I4X,160,Plastic Surgery Service,2
+K8I4X,300,General Internal Medicine Service,1
+K8I4X,301,Gastroenterology Service,1564
+K8I4X,502,Gynaecology Service,8
+K8I4X,999,Total,3362
+K8I4X,X02,Other - Medical Services,55
+K8I4X,X06,Other - Other Services,2
+K9J3O,130,Ophthalmology Service,255
+K9J3O,999,Total,255
+L0D9W,130,Ophthalmology Service,2299
+L0D9W,999,Total,2299
+L4R3R,130,Ophthalmology Service,1618
+L4R3R,999,Total,1618
+L6O7H,130,Ophthalmology Service,1582
+L6O7H,999,Total,1582
+L9D3Z,130,Ophthalmology Service,268
+L9D3Z,999,Total,268
+M0N7E,130,Ophthalmology Service,444
+M0N7E,999,Total,444
+M2Y6D,100,General Surgery Service,19
+M2Y6D,110,Trauma and Orthopaedic Service,33
+M2Y6D,130,Ophthalmology Service,2
+M2Y6D,999,Total,54
+M3R0W,130,Ophthalmology Service,440
+M3R0W,999,Total,440
+M4C5R,130,Ophthalmology Service,1800
+M4C5R,999,Total,1800
+M5E1S,130,Ophthalmology Service,614
+M5E1S,999,Total,614
+M7C9Q,130,Ophthalmology Service,992
+M7C9Q,999,Total,992
+N6Z0R,130,Ophthalmology Service,111
+N6Z0R,999,Total,111
+N8R1N,130,Ophthalmology Service,780
+N8R1N,999,Total,780
+NAM01,100,General Surgery Service,286
+NAM01,101,Urology Service,380
+NAM01,110,Trauma and Orthopaedic Service,340
+NAM01,130,Ophthalmology Service,148
+NAM01,999,Total,1154
+NCN,330,Dermatology Service,23353
+NCN,999,Total,23353
+NCR,130,Ophthalmology Service,2693
+NCR,999,Total,2693
+NDJ,110,Trauma and Orthopaedic Service,5482
+NDJ,999,Total,5482
+NDL01,999,Total,1467
+NDL01,X06,Other - Other Services,1467
+NEQ,110,Trauma and Orthopaedic Service,20
+NEQ,130,Ophthalmology Service,1134
+NEQ,301,Gastroenterology Service,1549
+NEQ,502,Gynaecology Service,4
+NEQ,999,Total,3684
+NEQ,X02,Other - Medical Services,521
+NEQ,X06,Other - Other Services,456
+NEY,100,General Surgery Service,1295
+NEY,101,Urology Service,40
+NEY,110,Trauma and Orthopaedic Service,814
+NEY,120,Ear Nose and Throat Service,2880
+NEY,130,Ophthalmology Service,1865
+NEY,140,Oral Surgery Service,2
+NEY,150,Neurosurgical Service,316
+NEY,400,Neurology Service,525
+NEY,502,Gynaecology Service,3931
+NEY,999,Total,13326
+NEY,X02,Other - Medical Services,778
+NEY,X05,Other - Surgical Services,683
+NEY,X06,Other - Other Services,197
+NFH,110,Trauma and Orthopaedic Service,227
+NFH,130,Ophthalmology Service,621
+NFH,140,Oral Surgery Service,231
+NFH,160,Plastic Surgery Service,108
+NFH,999,Total,1413
+NFH,X05,Other - Surgical Services,226
+NL3,320,Cardiology Service,759
+NL3,999,Total,759
+NL8,110,Trauma and Orthopaedic Service,3046
+NL8,330,Dermatology Service,2786
+NL8,999,Total,6551
+NL8,X05,Other - Surgical Services,719
+NLE01,101,Urology Service,5306
+NLE01,502,Gynaecology Service,4457
+NLE01,999,Total,9763
+NLG,120,Ear Nose and Throat Service,2089
+NLG,130,Ophthalmology Service,621
+NLG,999,Total,2710
+NLX,110,Trauma and Orthopaedic Service,20289
+NLX,999,Total,20289
+NMG,410,Rheumatology Service,5430
+NMG,999,Total,113611
+NMG,X06,Other - Other Services,108181
+NN4,100,General Surgery Service,122
+NN4,101,Urology Service,137
+NN4,110,Trauma and Orthopaedic Service,1262
+NN4,160,Plastic Surgery Service,225
+NN4,301,Gastroenterology Service,619
+NN4,502,Gynaecology Service,521
+NN4,999,Total,3547
+NN4,X02,Other - Medical Services,368
+NN4,X06,Other - Other Services,293
+NN5,100,General Surgery Service,127
+NN5,101,Urology Service,11
+NN5,110,Trauma and Orthopaedic Service,275
+NN5,120,Ear Nose and Throat Service,355
+NN5,301,Gastroenterology Service,98
+NN5,410,Rheumatology Service,413
+NN5,502,Gynaecology Service,210
+NN5,999,Total,1489
+NN8,100,General Surgery Service,211
+NN8,101,Urology Service,93
+NN8,110,Trauma and Orthopaedic Service,902
+NN8,120,Ear Nose and Throat Service,101
+NN8,502,Gynaecology Service,620
+NN8,999,Total,2000
+NN8,X02,Other - Medical Services,71
+NN8,X04,Other - Paediatric Services,2
+NNE,100,General Surgery Service,228
+NNE,101,Urology Service,404
+NNE,110,Trauma and Orthopaedic Service,1192
+NNE,120,Ear Nose and Throat Service,1936
+NNE,130,Ophthalmology Service,805
+NNE,150,Neurosurgical Service,185
+NNE,300,General Internal Medicine Service,274
+NNE,301,Gastroenterology Service,446
+NNE,320,Cardiology Service,1756
+NNE,330,Dermatology Service,2860
+NNE,340,Respiratory Medicine Service,340
+NNE,400,Neurology Service,1117
+NNE,410,Rheumatology Service,381
+NNE,430,Elderly Medicine Service,101
+NNE,502,Gynaecology Service,1243
+NNE,999,Total,14675
+NNE,X02,Other - Medical Services,485
+NNE,X03,Other - Mental Health Services,23
+NNE,X05,Other - Surgical Services,584
+NNE,X06,Other - Other Services,315
+NNH,130,Ophthalmology Service,4378
+NNH,999,Total,4378
+NPG01,130,Ophthalmology Service,667
+NPG01,999,Total,667
+NPG02,130,Ophthalmology Service,728
+NPG02,999,Total,728
+NPG06,130,Ophthalmology Service,1074
+NPG06,999,Total,1074
+NPG07,130,Ophthalmology Service,777
+NPG07,999,Total,777
+NPG08,130,Ophthalmology Service,948
+NPG08,999,Total,948
+NPG10,130,Ophthalmology Service,640
+NPG10,999,Total,640
+NPG11,130,Ophthalmology Service,1252
+NPG11,999,Total,1252
+NPG13,130,Ophthalmology Service,240
+NPG13,999,Total,240
+NPG14,130,Ophthalmology Service,429
+NPG14,999,Total,429
+NPG15,130,Ophthalmology Service,551
+NPG15,999,Total,551
+NPG16,130,Ophthalmology Service,1272
+NPG16,999,Total,1272
+NPG17,130,Ophthalmology Service,621
+NPG17,999,Total,621
+NPG18,130,Ophthalmology Service,715
+NPG18,999,Total,715
+NPG19,130,Ophthalmology Service,1086
+NPG19,999,Total,1086
+NPG20,130,Ophthalmology Service,1059
+NPG20,999,Total,1059
+NPG21,130,Ophthalmology Service,885
+NPG21,999,Total,885
+NPG22,130,Ophthalmology Service,468
+NPG22,999,Total,468
+NPG23,130,Ophthalmology Service,736
+NPG23,999,Total,736
+NPR01,330,Dermatology Service,13577
+NPR01,999,Total,13577
+NQH,110,Trauma and Orthopaedic Service,35
+NQH,330,Dermatology Service,6407
+NQH,999,Total,6442
+NQM01,101,Urology Service,14
+NQM01,110,Trauma and Orthopaedic Service,233
+NQM01,120,Ear Nose and Throat Service,29
+NQM01,999,Total,276
+NQT5K,110,Trauma and Orthopaedic Service,2600
+NQT5K,430,Elderly Medicine Service,685
+NQT5K,999,Total,3285
+NQTH0,330,Dermatology Service,12659
+NQTH0,999,Total,12659
+NR5,430,Elderly Medicine Service,259
+NR5,999,Total,519
+NR5,X02,Other - Medical Services,260
+NRL,320,Cardiology Service,2030
+NRL,999,Total,2030
+NRP,120,Ear Nose and Throat Service,268
+NRP,301,Gastroenterology Service,53
+NRP,999,Total,321
+NT202,100,General Surgery Service,41
+NT202,101,Urology Service,30
+NT202,110,Trauma and Orthopaedic Service,262
+NT202,502,Gynaecology Service,1
+NT202,999,Total,334
+NT204,100,General Surgery Service,115
+NT204,101,Urology Service,169
+NT204,110,Trauma and Orthopaedic Service,756
+NT204,120,Ear Nose and Throat Service,366
+NT204,150,Neurosurgical Service,130
+NT204,502,Gynaecology Service,875
+NT204,999,Total,2456
+NT204,X06,Other - Other Services,45
+NT205,100,General Surgery Service,66
+NT205,101,Urology Service,103
+NT205,110,Trauma and Orthopaedic Service,153
+NT205,130,Ophthalmology Service,16
+NT205,160,Plastic Surgery Service,26
+NT205,999,Total,364
+NT206,100,General Surgery Service,55
+NT206,110,Trauma and Orthopaedic Service,331
+NT206,999,Total,529
+NT206,X06,Other - Other Services,143
+NT209,100,General Surgery Service,5
+NT209,110,Trauma and Orthopaedic Service,189
+NT209,150,Neurosurgical Service,88
+NT209,301,Gastroenterology Service,4
+NT209,999,Total,289
+NT209,X06,Other - Other Services,3
+NT210,100,General Surgery Service,30
+NT210,110,Trauma and Orthopaedic Service,631
+NT210,999,Total,662
+NT210,X06,Other - Other Services,1
+NT211,100,General Surgery Service,13
+NT211,101,Urology Service,5
+NT211,110,Trauma and Orthopaedic Service,43
+NT211,999,Total,64
+NT211,X02,Other - Medical Services,3
+NT212,100,General Surgery Service,19
+NT212,101,Urology Service,3
+NT212,110,Trauma and Orthopaedic Service,275
+NT212,502,Gynaecology Service,118
+NT212,999,Total,464
+NT212,X02,Other - Medical Services,49
+NT213,100,General Surgery Service,76
+NT213,110,Trauma and Orthopaedic Service,906
+NT213,999,Total,1011
+NT213,X02,Other - Medical Services,29
+NT214,101,Urology Service,1
+NT214,110,Trauma and Orthopaedic Service,2082
+NT214,502,Gynaecology Service,1
+NT214,999,Total,2089
+NT214,X05,Other - Surgical Services,2
+NT214,X06,Other - Other Services,3
+NT215,100,General Surgery Service,7
+NT215,110,Trauma and Orthopaedic Service,86
+NT215,120,Ear Nose and Throat Service,7
+NT215,130,Ophthalmology Service,5
+NT215,301,Gastroenterology Service,11
+NT215,320,Cardiology Service,117
+NT215,999,Total,233
+NT216,100,General Surgery Service,76
+NT216,101,Urology Service,28
+NT216,110,Trauma and Orthopaedic Service,133
+NT216,120,Ear Nose and Throat Service,29
+NT216,140,Oral Surgery Service,28
+NT216,400,Neurology Service,1
+NT216,502,Gynaecology Service,50
+NT216,999,Total,419
+NT216,X02,Other - Medical Services,70
+NT216,X06,Other - Other Services,4
+NT218,100,General Surgery Service,177
+NT218,110,Trauma and Orthopaedic Service,83
+NT218,999,Total,260
+NT219,100,General Surgery Service,75
+NT219,110,Trauma and Orthopaedic Service,336
+NT219,999,Total,413
+NT219,X02,Other - Medical Services,1
+NT219,X06,Other - Other Services,1
+NT224,100,General Surgery Service,28
+NT224,110,Trauma and Orthopaedic Service,237
+NT224,999,Total,265
+NT225,100,General Surgery Service,377
+NT225,110,Trauma and Orthopaedic Service,1104
+NT225,120,Ear Nose and Throat Service,31
+NT225,140,Oral Surgery Service,1
+NT225,150,Neurosurgical Service,5
+NT225,160,Plastic Surgery Service,2
+NT225,502,Gynaecology Service,29
+NT225,999,Total,1550
+NT225,X02,Other - Medical Services,1
+NT226,100,General Surgery Service,13
+NT226,110,Trauma and Orthopaedic Service,1214
+NT226,120,Ear Nose and Throat Service,19
+NT226,160,Plastic Surgery Service,78
+NT226,330,Dermatology Service,1
+NT226,999,Total,1335
+NT226,X06,Other - Other Services,10
+NT229,100,General Surgery Service,8
+NT229,110,Trauma and Orthopaedic Service,555
+NT229,160,Plastic Surgery Service,4
+NT229,999,Total,567
+NT230,100,General Surgery Service,49
+NT230,110,Trauma and Orthopaedic Service,2355
+NT230,120,Ear Nose and Throat Service,26
+NT230,130,Ophthalmology Service,10
+NT230,999,Total,2440
+NT233,100,General Surgery Service,209
+NT233,101,Urology Service,55
+NT233,110,Trauma and Orthopaedic Service,1388
+NT233,120,Ear Nose and Throat Service,37
+NT233,150,Neurosurgical Service,296
+NT233,160,Plastic Surgery Service,39
+NT233,301,Gastroenterology Service,40
+NT233,999,Total,2159
+NT233,X06,Other - Other Services,95
+NT235,110,Trauma and Orthopaedic Service,84
+NT235,130,Ophthalmology Service,141
+NT235,999,Total,225
+NT237,100,General Surgery Service,157
+NT237,110,Trauma and Orthopaedic Service,652
+NT237,130,Ophthalmology Service,1064
+NT237,999,Total,1873
+NT238,110,Trauma and Orthopaedic Service,97
+NT238,999,Total,97
+NT239,100,General Surgery Service,86
+NT239,101,Urology Service,47
+NT239,110,Trauma and Orthopaedic Service,261
+NT239,120,Ear Nose and Throat Service,58
+NT239,150,Neurosurgical Service,4
+NT239,400,Neurology Service,22
+NT239,999,Total,571
+NT239,X02,Other - Medical Services,2
+NT239,X05,Other - Surgical Services,91
+NT241,100,General Surgery Service,31
+NT241,101,Urology Service,40
+NT241,110,Trauma and Orthopaedic Service,724
+NT241,410,Rheumatology Service,12
+NT241,502,Gynaecology Service,314
+NT241,999,Total,1150
+NT241,X02,Other - Medical Services,29
+NT242,100,General Surgery Service,108
+NT242,110,Trauma and Orthopaedic Service,502
+NT242,130,Ophthalmology Service,111
+NT242,999,Total,721
+NT245,110,Trauma and Orthopaedic Service,720
+NT245,999,Total,720
+NT301,100,General Surgery Service,452
+NT301,101,Urology Service,110
+NT301,110,Trauma and Orthopaedic Service,1193
+NT301,120,Ear Nose and Throat Service,1
+NT301,160,Plastic Surgery Service,3
+NT301,301,Gastroenterology Service,95
+NT301,502,Gynaecology Service,1
+NT301,999,Total,1899
+NT301,X05,Other - Surgical Services,44
+NT302,100,General Surgery Service,1
+NT302,110,Trauma and Orthopaedic Service,661
+NT302,150,Neurosurgical Service,1
+NT302,999,Total,665
+NT302,X05,Other - Surgical Services,2
+NT304,100,General Surgery Service,11
+NT304,110,Trauma and Orthopaedic Service,506
+NT304,999,Total,522
+NT304,X05,Other - Surgical Services,5
+NT305,100,General Surgery Service,17
+NT305,110,Trauma and Orthopaedic Service,529
+NT305,120,Ear Nose and Throat Service,9
+NT305,301,Gastroenterology Service,5
+NT305,502,Gynaecology Service,7
+NT305,999,Total,571
+NT305,X05,Other - Surgical Services,4
+NT308,100,General Surgery Service,32
+NT308,110,Trauma and Orthopaedic Service,487
+NT308,999,Total,2413
+NT308,X05,Other - Surgical Services,1894
+NT30A,100,General Surgery Service,126
+NT30A,101,Urology Service,146
+NT30A,110,Trauma and Orthopaedic Service,710
+NT30A,150,Neurosurgical Service,15
+NT30A,160,Plastic Surgery Service,1
+NT30A,400,Neurology Service,16
+NT30A,999,Total,1018
+NT30A,X05,Other - Surgical Services,4
+NT310,100,General Surgery Service,109
+NT310,101,Urology Service,39
+NT310,110,Trauma and Orthopaedic Service,206
+NT310,120,Ear Nose and Throat Service,54
+NT310,502,Gynaecology Service,59
+NT310,999,Total,469
+NT310,X05,Other - Surgical Services,2
+NT312,100,General Surgery Service,72
+NT312,110,Trauma and Orthopaedic Service,992
+NT312,120,Ear Nose and Throat Service,9
+NT312,150,Neurosurgical Service,6
+NT312,160,Plastic Surgery Service,7
+NT312,502,Gynaecology Service,259
+NT312,999,Total,2567
+NT312,X05,Other - Surgical Services,1222
+NT313,100,General Surgery Service,230
+NT313,110,Trauma and Orthopaedic Service,2035
+NT313,160,Plastic Surgery Service,236
+NT313,999,Total,2511
+NT313,X05,Other - Surgical Services,10
+NT314,100,General Surgery Service,1102
+NT314,110,Trauma and Orthopaedic Service,2407
+NT314,120,Ear Nose and Throat Service,1
+NT314,150,Neurosurgical Service,232
+NT314,160,Plastic Surgery Service,3
+NT314,502,Gynaecology Service,21
+NT314,999,Total,5244
+NT314,X05,Other - Surgical Services,1478
+NT315,100,General Surgery Service,267
+NT315,110,Trauma and Orthopaedic Service,751
+NT315,120,Ear Nose and Throat Service,483
+NT315,150,Neurosurgical Service,1
+NT315,400,Neurology Service,5
+NT315,999,Total,1510
+NT315,X05,Other - Surgical Services,3
+NT316,100,General Surgery Service,295
+NT316,110,Trauma and Orthopaedic Service,1411
+NT316,120,Ear Nose and Throat Service,845
+NT316,502,Gynaecology Service,3
+NT316,999,Total,2654
+NT316,X05,Other - Surgical Services,100
+NT317,100,General Surgery Service,8
+NT317,110,Trauma and Orthopaedic Service,252
+NT317,120,Ear Nose and Throat Service,14
+NT317,150,Neurosurgical Service,26
+NT317,999,Total,301
+NT317,X05,Other - Surgical Services,1
+NT318,110,Trauma and Orthopaedic Service,308
+NT318,999,Total,309
+NT318,X05,Other - Surgical Services,1
+NT319,100,General Surgery Service,268
+NT319,101,Urology Service,1
+NT319,110,Trauma and Orthopaedic Service,1980
+NT319,160,Plastic Surgery Service,1
+NT319,999,Total,2253
+NT319,X05,Other - Surgical Services,3
+NT320,100,General Surgery Service,218
+NT320,110,Trauma and Orthopaedic Service,1992
+NT320,150,Neurosurgical Service,33
+NT320,400,Neurology Service,4
+NT320,502,Gynaecology Service,566
+NT320,999,Total,3027
+NT320,X05,Other - Surgical Services,214
+NT321,100,General Surgery Service,319
+NT321,110,Trauma and Orthopaedic Service,2942
+NT321,502,Gynaecology Service,765
+NT321,999,Total,4037
+NT321,X05,Other - Surgical Services,11
+NT322,100,General Surgery Service,54
+NT322,101,Urology Service,8
+NT322,110,Trauma and Orthopaedic Service,1286
+NT322,999,Total,1449
+NT322,X05,Other - Surgical Services,101
+NT324,100,General Surgery Service,582
+NT324,101,Urology Service,25
+NT324,110,Trauma and Orthopaedic Service,1091
+NT324,120,Ear Nose and Throat Service,1076
+NT324,160,Plastic Surgery Service,116
+NT324,301,Gastroenterology Service,12
+NT324,400,Neurology Service,2
+NT324,999,Total,2906
+NT324,X05,Other - Surgical Services,2
+NT325,100,General Surgery Service,512
+NT325,101,Urology Service,144
+NT325,110,Trauma and Orthopaedic Service,1474
+NT325,400,Neurology Service,6
+NT325,999,Total,2287
+NT325,X05,Other - Surgical Services,151
+NT327,100,General Surgery Service,69
+NT327,101,Urology Service,1
+NT327,110,Trauma and Orthopaedic Service,1168
+NT327,120,Ear Nose and Throat Service,12
+NT327,170,Cardiothoracic Surgery Service,12
+NT327,400,Neurology Service,5
+NT327,999,Total,1294
+NT327,X05,Other - Surgical Services,27
+NT332,100,General Surgery Service,258
+NT332,110,Trauma and Orthopaedic Service,1177
+NT332,120,Ear Nose and Throat Service,1
+NT332,160,Plastic Surgery Service,209
+NT332,999,Total,1646
+NT332,X05,Other - Surgical Services,1
+NT333,100,General Surgery Service,398
+NT333,110,Trauma and Orthopaedic Service,2823
+NT333,150,Neurosurgical Service,104
+NT333,160,Plastic Surgery Service,15
+NT333,400,Neurology Service,5
+NT333,999,Total,3380
+NT333,X05,Other - Surgical Services,35
+NT337,100,General Surgery Service,631
+NT337,101,Urology Service,439
+NT337,110,Trauma and Orthopaedic Service,2194
+NT337,120,Ear Nose and Throat Service,2268
+NT337,160,Plastic Surgery Service,1
+NT337,301,Gastroenterology Service,79
+NT337,400,Neurology Service,60
+NT337,502,Gynaecology Service,1
+NT337,999,Total,5819
+NT337,X05,Other - Surgical Services,146
+NT339,100,General Surgery Service,195
+NT339,101,Urology Service,298
+NT339,110,Trauma and Orthopaedic Service,1242
+NT339,120,Ear Nose and Throat Service,820
+NT339,150,Neurosurgical Service,32
+NT339,330,Dermatology Service,1
+NT339,502,Gynaecology Service,56
+NT339,999,Total,4517
+NT339,X05,Other - Surgical Services,1873
+NT343,100,General Surgery Service,56
+NT343,110,Trauma and Orthopaedic Service,475
+NT343,160,Plastic Surgery Service,17
+NT343,330,Dermatology Service,1
+NT343,999,Total,556
+NT343,X05,Other - Surgical Services,7
+NT344,100,General Surgery Service,205
+NT344,110,Trauma and Orthopaedic Service,271
+NT344,999,Total,488
+NT344,X05,Other - Surgical Services,12
+NT345,100,General Surgery Service,98
+NT345,101,Urology Service,10
+NT345,110,Trauma and Orthopaedic Service,145
+NT345,120,Ear Nose and Throat Service,41
+NT345,999,Total,310
+NT345,X05,Other - Surgical Services,16
+NT347,100,General Surgery Service,494
+NT347,101,Urology Service,512
+NT347,110,Trauma and Orthopaedic Service,3942
+NT347,120,Ear Nose and Throat Service,1097
+NT347,150,Neurosurgical Service,523
+NT347,301,Gastroenterology Service,9
+NT347,400,Neurology Service,101
+NT347,502,Gynaecology Service,474
+NT347,999,Total,7902
+NT347,X05,Other - Surgical Services,750
+NT348,100,General Surgery Service,582
+NT348,101,Urology Service,160
+NT348,110,Trauma and Orthopaedic Service,2475
+NT348,160,Plastic Surgery Service,1
+NT348,400,Neurology Service,13
+NT348,502,Gynaecology Service,387
+NT348,999,Total,4010
+NT348,X05,Other - Surgical Services,392
+NT350,100,General Surgery Service,656
+NT350,101,Urology Service,167
+NT350,110,Trauma and Orthopaedic Service,2132
+NT350,130,Ophthalmology Service,1
+NT350,150,Neurosurgical Service,241
+NT350,160,Plastic Surgery Service,78
+NT350,400,Neurology Service,33
+NT350,999,Total,3333
+NT350,X05,Other - Surgical Services,25
+NT351,100,General Surgery Service,613
+NT351,101,Urology Service,577
+NT351,110,Trauma and Orthopaedic Service,1623
+NT351,120,Ear Nose and Throat Service,437
+NT351,130,Ophthalmology Service,1
+NT351,150,Neurosurgical Service,747
+NT351,160,Plastic Surgery Service,109
+NT351,170,Cardiothoracic Surgery Service,165
+NT351,330,Dermatology Service,806
+NT351,400,Neurology Service,504
+NT351,502,Gynaecology Service,250
+NT351,999,Total,6494
+NT351,X05,Other - Surgical Services,662
+NT364,100,General Surgery Service,52
+NT364,110,Trauma and Orthopaedic Service,493
+NT364,150,Neurosurgical Service,5
+NT364,301,Gastroenterology Service,2
+NT364,999,Total,612
+NT364,X05,Other - Surgical Services,60
+NT3X3,100,General Surgery Service,522
+NT3X3,101,Urology Service,2
+NT3X3,110,Trauma and Orthopaedic Service,340
+NT3X3,120,Ear Nose and Throat Service,154
+NT3X3,150,Neurosurgical Service,22
+NT3X3,170,Cardiothoracic Surgery Service,3
+NT3X3,300,General Internal Medicine Service,1
+NT3X3,301,Gastroenterology Service,25
+NT3X3,502,Gynaecology Service,195
+NT3X3,999,Total,1304
+NT3X3,X05,Other - Surgical Services,40
+NT401,100,General Surgery Service,185
+NT401,110,Trauma and Orthopaedic Service,586
+NT401,150,Neurosurgical Service,1
+NT401,301,Gastroenterology Service,107
+NT401,330,Dermatology Service,1
+NT401,502,Gynaecology Service,1
+NT401,999,Total,885
+NT401,X06,Other - Other Services,4
+NT402,100,General Surgery Service,61
+NT402,110,Trauma and Orthopaedic Service,511
+NT402,130,Ophthalmology Service,100
+NT402,301,Gastroenterology Service,5
+NT402,999,Total,680
+NT402,X06,Other - Other Services,3
+NT403,100,General Surgery Service,452
+NT403,101,Urology Service,484
+NT403,110,Trauma and Orthopaedic Service,2457
+NT403,120,Ear Nose and Throat Service,525
+NT403,150,Neurosurgical Service,55
+NT403,301,Gastroenterology Service,60
+NT403,502,Gynaecology Service,525
+NT403,999,Total,4577
+NT403,X06,Other - Other Services,19
+NT404,100,General Surgery Service,1045
+NT404,101,Urology Service,483
+NT404,110,Trauma and Orthopaedic Service,1557
+NT404,120,Ear Nose and Throat Service,505
+NT404,301,Gastroenterology Service,14
+NT404,400,Neurology Service,51
+NT404,502,Gynaecology Service,856
+NT404,999,Total,4648
+NT404,X06,Other - Other Services,137
+NT405,100,General Surgery Service,78
+NT405,101,Urology Service,249
+NT405,110,Trauma and Orthopaedic Service,705
+NT405,120,Ear Nose and Throat Service,1
+NT405,130,Ophthalmology Service,36
+NT405,301,Gastroenterology Service,46
+NT405,502,Gynaecology Service,133
+NT405,999,Total,1252
+NT405,X06,Other - Other Services,4
+NT406,100,General Surgery Service,193
+NT406,101,Urology Service,517
+NT406,110,Trauma and Orthopaedic Service,1398
+NT406,120,Ear Nose and Throat Service,1
+NT406,130,Ophthalmology Service,122
+NT406,150,Neurosurgical Service,9
+NT406,301,Gastroenterology Service,208
+NT406,502,Gynaecology Service,14
+NT406,999,Total,2773
+NT406,X06,Other - Other Services,311
+NT408,100,General Surgery Service,225
+NT408,101,Urology Service,31
+NT408,110,Trauma and Orthopaedic Service,722
+NT408,130,Ophthalmology Service,26
+NT408,301,Gastroenterology Service,97
+NT408,502,Gynaecology Service,16
+NT408,999,Total,1119
+NT408,X06,Other - Other Services,2
+NT409,100,General Surgery Service,112
+NT409,101,Urology Service,288
+NT409,110,Trauma and Orthopaedic Service,633
+NT409,120,Ear Nose and Throat Service,17
+NT409,150,Neurosurgical Service,7
+NT409,301,Gastroenterology Service,35
+NT409,502,Gynaecology Service,31
+NT409,999,Total,1294
+NT409,X06,Other - Other Services,171
+NT410,100,General Surgery Service,37
+NT410,101,Urology Service,102
+NT410,110,Trauma and Orthopaedic Service,526
+NT410,301,Gastroenterology Service,51
+NT410,999,Total,733
+NT410,X06,Other - Other Services,17
+NT411,100,General Surgery Service,751
+NT411,101,Urology Service,446
+NT411,110,Trauma and Orthopaedic Service,1677
+NT411,120,Ear Nose and Throat Service,583
+NT411,130,Ophthalmology Service,73
+NT411,150,Neurosurgical Service,7
+NT411,301,Gastroenterology Service,367
+NT411,400,Neurology Service,102
+NT411,502,Gynaecology Service,307
+NT411,999,Total,4315
+NT411,X06,Other - Other Services,2
+NT412,100,General Surgery Service,972
+NT412,101,Urology Service,1
+NT412,110,Trauma and Orthopaedic Service,933
+NT412,120,Ear Nose and Throat Service,200
+NT412,130,Ophthalmology Service,27
+NT412,301,Gastroenterology Service,140
+NT412,502,Gynaecology Service,2
+NT412,999,Total,2281
+NT412,X06,Other - Other Services,6
+NT416,100,General Surgery Service,272
+NT416,101,Urology Service,28
+NT416,110,Trauma and Orthopaedic Service,606
+NT416,130,Ophthalmology Service,198
+NT416,301,Gastroenterology Service,97
+NT416,502,Gynaecology Service,246
+NT416,999,Total,1470
+NT416,X06,Other - Other Services,23
+NT417,100,General Surgery Service,121
+NT417,101,Urology Service,247
+NT417,110,Trauma and Orthopaedic Service,704
+NT417,130,Ophthalmology Service,122
+NT417,301,Gastroenterology Service,54
+NT417,502,Gynaecology Service,223
+NT417,999,Total,1490
+NT417,X06,Other - Other Services,19
+NT418,100,General Surgery Service,77
+NT418,101,Urology Service,88
+NT418,110,Trauma and Orthopaedic Service,133
+NT418,301,Gastroenterology Service,51
+NT418,502,Gynaecology Service,195
+NT418,999,Total,549
+NT418,X06,Other - Other Services,5
+NT419,110,Trauma and Orthopaedic Service,101
+NT419,999,Total,102
+NT419,X06,Other - Other Services,1
+NT420,100,General Surgery Service,182
+NT420,101,Urology Service,31
+NT420,110,Trauma and Orthopaedic Service,1192
+NT420,301,Gastroenterology Service,315
+NT420,999,Total,1737
+NT420,X06,Other - Other Services,17
+NT421,100,General Surgery Service,186
+NT421,101,Urology Service,520
+NT421,110,Trauma and Orthopaedic Service,1792
+NT421,120,Ear Nose and Throat Service,301
+NT421,301,Gastroenterology Service,17
+NT421,502,Gynaecology Service,144
+NT421,999,Total,2988
+NT421,X06,Other - Other Services,28
+NT422,100,General Surgery Service,1212
+NT422,101,Urology Service,619
+NT422,110,Trauma and Orthopaedic Service,3931
+NT422,130,Ophthalmology Service,77
+NT422,150,Neurosurgical Service,6
+NT422,301,Gastroenterology Service,93
+NT422,502,Gynaecology Service,2264
+NT422,999,Total,8533
+NT422,X06,Other - Other Services,331
+NT423,100,General Surgery Service,45
+NT423,101,Urology Service,17
+NT423,110,Trauma and Orthopaedic Service,140
+NT423,502,Gynaecology Service,460
+NT423,999,Total,680
+NT423,X06,Other - Other Services,18
+NT424,100,General Surgery Service,306
+NT424,101,Urology Service,3
+NT424,110,Trauma and Orthopaedic Service,2434
+NT424,150,Neurosurgical Service,1041
+NT424,301,Gastroenterology Service,228
+NT424,330,Dermatology Service,1
+NT424,400,Neurology Service,113
+NT424,999,Total,4272
+NT424,X06,Other - Other Services,146
+NT427,100,General Surgery Service,137
+NT427,101,Urology Service,224
+NT427,110,Trauma and Orthopaedic Service,1064
+NT427,150,Neurosurgical Service,2
+NT427,301,Gastroenterology Service,81
+NT427,502,Gynaecology Service,425
+NT427,999,Total,1983
+NT427,X06,Other - Other Services,50
+NT428,100,General Surgery Service,10
+NT428,110,Trauma and Orthopaedic Service,235
+NT428,301,Gastroenterology Service,29
+NT428,999,Total,284
+NT428,X06,Other - Other Services,10
+NT429,100,General Surgery Service,36
+NT429,110,Trauma and Orthopaedic Service,2603
+NT429,150,Neurosurgical Service,2
+NT429,301,Gastroenterology Service,241
+NT429,502,Gynaecology Service,1
+NT429,999,Total,2886
+NT429,X06,Other - Other Services,3
+NT430,100,General Surgery Service,121
+NT430,101,Urology Service,6
+NT430,110,Trauma and Orthopaedic Service,73
+NT430,120,Ear Nose and Throat Service,122
+NT430,130,Ophthalmology Service,177
+NT430,301,Gastroenterology Service,59
+NT430,502,Gynaecology Service,28
+NT430,999,Total,586
+NT431,100,General Surgery Service,50
+NT431,110,Trauma and Orthopaedic Service,210
+NT431,130,Ophthalmology Service,12
+NT431,301,Gastroenterology Service,76
+NT431,999,Total,351
+NT431,X06,Other - Other Services,3
+NT433,100,General Surgery Service,15
+NT433,110,Trauma and Orthopaedic Service,220
+NT433,130,Ophthalmology Service,9
+NT433,999,Total,265
+NT433,X06,Other - Other Services,21
+NT434,100,General Surgery Service,224
+NT434,101,Urology Service,1
+NT434,110,Trauma and Orthopaedic Service,462
+NT434,301,Gastroenterology Service,92
+NT434,999,Total,782
+NT434,X06,Other - Other Services,3
+NT435,100,General Surgery Service,23
+NT435,101,Urology Service,22
+NT435,110,Trauma and Orthopaedic Service,209
+NT435,301,Gastroenterology Service,4
+NT435,502,Gynaecology Service,31
+NT435,999,Total,305
+NT435,X06,Other - Other Services,16
+NT436,100,General Surgery Service,121
+NT436,101,Urology Service,234
+NT436,110,Trauma and Orthopaedic Service,901
+NT436,130,Ophthalmology Service,84
+NT436,150,Neurosurgical Service,2
+NT436,301,Gastroenterology Service,397
+NT436,502,Gynaecology Service,201
+NT436,999,Total,2049
+NT436,X06,Other - Other Services,109
+NT437,100,General Surgery Service,136
+NT437,101,Urology Service,226
+NT437,110,Trauma and Orthopaedic Service,835
+NT437,130,Ophthalmology Service,2
+NT437,150,Neurosurgical Service,3
+NT437,301,Gastroenterology Service,44
+NT437,502,Gynaecology Service,83
+NT437,999,Total,1606
+NT437,X06,Other - Other Services,277
+NT440,100,General Surgery Service,145
+NT440,110,Trauma and Orthopaedic Service,367
+NT440,120,Ear Nose and Throat Service,1
+NT440,301,Gastroenterology Service,8
+NT440,502,Gynaecology Service,342
+NT440,999,Total,875
+NT440,X06,Other - Other Services,12
+NT441,100,General Surgery Service,539
+NT441,110,Trauma and Orthopaedic Service,2151
+NT441,130,Ophthalmology Service,1
+NT441,150,Neurosurgical Service,23
+NT441,301,Gastroenterology Service,1
+NT441,502,Gynaecology Service,1431
+NT441,999,Total,4154
+NT441,X06,Other - Other Services,8
+NT443,100,General Surgery Service,63
+NT443,110,Trauma and Orthopaedic Service,454
+NT443,999,Total,518
+NT443,X06,Other - Other Services,1
+NT446,100,General Surgery Service,94
+NT446,101,Urology Service,86
+NT446,110,Trauma and Orthopaedic Service,428
+NT446,130,Ophthalmology Service,46
+NT446,301,Gastroenterology Service,15
+NT446,999,Total,675
+NT446,X06,Other - Other Services,6
+NT447,100,General Surgery Service,159
+NT447,101,Urology Service,114
+NT447,110,Trauma and Orthopaedic Service,482
+NT447,150,Neurosurgical Service,1
+NT447,301,Gastroenterology Service,14
+NT447,999,Total,771
+NT447,X06,Other - Other Services,1
+NT448,100,General Surgery Service,757
+NT448,101,Urology Service,522
+NT448,110,Trauma and Orthopaedic Service,1283
+NT448,502,Gynaecology Service,1484
+NT448,999,Total,4055
+NT448,X06,Other - Other Services,9
+NT449,100,General Surgery Service,194
+NT449,110,Trauma and Orthopaedic Service,683
+NT449,150,Neurosurgical Service,3
+NT449,301,Gastroenterology Service,28
+NT449,320,Cardiology Service,1
+NT449,502,Gynaecology Service,1
+NT449,999,Total,910
+NT450,100,General Surgery Service,46
+NT450,101,Urology Service,712
+NT450,110,Trauma and Orthopaedic Service,2303
+NT450,130,Ophthalmology Service,174
+NT450,502,Gynaecology Service,228
+NT450,999,Total,3468
+NT450,X06,Other - Other Services,5
+NT451,100,General Surgery Service,360
+NT451,101,Urology Service,185
+NT451,110,Trauma and Orthopaedic Service,613
+NT451,120,Ear Nose and Throat Service,366
+NT451,301,Gastroenterology Service,279
+NT451,320,Cardiology Service,2
+NT451,502,Gynaecology Service,563
+NT451,999,Total,2387
+NT451,X06,Other - Other Services,19
+NT455,100,General Surgery Service,65
+NT455,101,Urology Service,94
+NT455,110,Trauma and Orthopaedic Service,185
+NT455,301,Gastroenterology Service,15
+NT455,999,Total,421
+NT455,X06,Other - Other Services,62
+NT457,100,General Surgery Service,603
+NT457,101,Urology Service,338
+NT457,110,Trauma and Orthopaedic Service,944
+NT457,120,Ear Nose and Throat Service,380
+NT457,130,Ophthalmology Service,732
+NT457,150,Neurosurgical Service,6
+NT457,502,Gynaecology Service,432
+NT457,999,Total,3489
+NT457,X06,Other - Other Services,54
+NT490,100,General Surgery Service,102
+NT490,110,Trauma and Orthopaedic Service,151
+NT490,120,Ear Nose and Throat Service,1
+NT490,130,Ophthalmology Service,2299
+NT490,330,Dermatology Service,2
+NT490,999,Total,2927
+NT490,X06,Other - Other Services,372
+NTE02,100,General Surgery Service,288
+NTE02,101,Urology Service,206
+NTE02,110,Trauma and Orthopaedic Service,1781
+NTE02,130,Ophthalmology Service,24
+NTE02,301,Gastroenterology Service,442
+NTE02,502,Gynaecology Service,486
+NTE02,999,Total,3228
+NTE02,X06,Other - Other Services,1
+NTP11,100,General Surgery Service,2064
+NTP11,101,Urology Service,727
+NTP11,110,Trauma and Orthopaedic Service,1954
+NTP11,120,Ear Nose and Throat Service,936
+NTP11,130,Ophthalmology Service,364
+NTP11,140,Oral Surgery Service,1711
+NTP11,301,Gastroenterology Service,698
+NTP11,502,Gynaecology Service,938
+NTP11,999,Total,9392
+NTP13,100,General Surgery Service,30
+NTP13,110,Trauma and Orthopaedic Service,1189
+NTP13,130,Ophthalmology Service,146
+NTP13,999,Total,1365
+NTP15,100,General Surgery Service,2193
+NTP15,101,Urology Service,663
+NTP15,110,Trauma and Orthopaedic Service,3810
+NTP15,120,Ear Nose and Throat Service,688
+NTP15,130,Ophthalmology Service,180
+NTP15,301,Gastroenterology Service,1060
+NTP15,502,Gynaecology Service,2993
+NTP15,999,Total,11587
+NTP16,100,General Surgery Service,669
+NTP16,110,Trauma and Orthopaedic Service,322
+NTP16,130,Ophthalmology Service,707
+NTP16,301,Gastroenterology Service,544
+NTP16,999,Total,2242
+NTPAD,100,General Surgery Service,765
+NTPAD,101,Urology Service,227
+NTPAD,110,Trauma and Orthopaedic Service,793
+NTPAD,120,Ear Nose and Throat Service,757
+NTPAD,130,Ophthalmology Service,1838
+NTPAD,301,Gastroenterology Service,598
+NTPAD,320,Cardiology Service,314
+NTPAD,999,Total,5292
+NTPAE,130,Ophthalmology Service,1110
+NTPAE,999,Total,1110
+NTPH1,100,General Surgery Service,257
+NTPH1,101,Urology Service,124
+NTPH1,110,Trauma and Orthopaedic Service,1077
+NTPH1,120,Ear Nose and Throat Service,378
+NTPH1,130,Ophthalmology Service,548
+NTPH1,301,Gastroenterology Service,408
+NTPH1,502,Gynaecology Service,250
+NTPH1,999,Total,3042
+NTPH2,100,General Surgery Service,648
+NTPH2,101,Urology Service,212
+NTPH2,110,Trauma and Orthopaedic Service,660
+NTPH2,120,Ear Nose and Throat Service,451
+NTPH2,130,Ophthalmology Service,510
+NTPH2,140,Oral Surgery Service,1572
+NTPH2,301,Gastroenterology Service,1231
+NTPH2,502,Gynaecology Service,337
+NTPH2,999,Total,5621
+NTPH3,100,General Surgery Service,169
+NTPH3,101,Urology Service,106
+NTPH3,110,Trauma and Orthopaedic Service,310
+NTPH3,120,Ear Nose and Throat Service,117
+NTPH3,130,Ophthalmology Service,311
+NTPH3,140,Oral Surgery Service,1449
+NTPH3,301,Gastroenterology Service,408
+NTPH3,502,Gynaecology Service,133
+NTPH3,999,Total,3003
+NTPH5,100,General Surgery Service,74
+NTPH5,110,Trauma and Orthopaedic Service,1567
+NTPH5,130,Ophthalmology Service,169
+NTPH5,301,Gastroenterology Service,751
+NTPH5,999,Total,2561
+NTX,100,General Surgery Service,1289
+NTX,101,Urology Service,4
+NTX,110,Trauma and Orthopaedic Service,5703
+NTX,150,Neurosurgical Service,3975
+NTX,502,Gynaecology Service,998
+NTX,999,Total,11969
+NV1,120,Ear Nose and Throat Service,4760
+NV1,301,Gastroenterology Service,5197
+NV1,999,Total,9957
+NVC01,100,General Surgery Service,330
+NVC01,101,Urology Service,194
+NVC01,110,Trauma and Orthopaedic Service,396
+NVC01,130,Ophthalmology Service,125
+NVC01,160,Plastic Surgery Service,1
+NVC01,301,Gastroenterology Service,231
+NVC01,330,Dermatology Service,1
+NVC01,400,Neurology Service,1
+NVC01,502,Gynaecology Service,1
+NVC01,999,Total,1284
+NVC01,X02,Other - Medical Services,3
+NVC01,X06,Other - Other Services,1
+NVC02,100,General Surgery Service,288
+NVC02,101,Urology Service,498
+NVC02,110,Trauma and Orthopaedic Service,1033
+NVC02,130,Ophthalmology Service,477
+NVC02,301,Gastroenterology Service,23
+NVC02,502,Gynaecology Service,277
+NVC02,999,Total,2596
+NVC04,100,General Surgery Service,395
+NVC04,110,Trauma and Orthopaedic Service,505
+NVC04,320,Cardiology Service,290
+NVC04,999,Total,1199
+NVC04,X06,Other - Other Services,9
+NVC05,100,General Surgery Service,1319
+NVC05,101,Urology Service,8
+NVC05,110,Trauma and Orthopaedic Service,2305
+NVC05,120,Ear Nose and Throat Service,8
+NVC05,160,Plastic Surgery Service,2
+NVC05,301,Gastroenterology Service,2
+NVC05,502,Gynaecology Service,224
+NVC05,999,Total,4418
+NVC05,X02,Other - Medical Services,549
+NVC05,X05,Other - Surgical Services,1
+NVC06,100,General Surgery Service,810
+NVC06,101,Urology Service,340
+NVC06,110,Trauma and Orthopaedic Service,4110
+NVC06,130,Ophthalmology Service,324
+NVC06,300,General Internal Medicine Service,350
+NVC06,301,Gastroenterology Service,142
+NVC06,410,Rheumatology Service,88
+NVC06,502,Gynaecology Service,907
+NVC06,999,Total,7576
+NVC06,X02,Other - Medical Services,482
+NVC06,X05,Other - Surgical Services,1
+NVC06,X06,Other - Other Services,22
+NVC07,100,General Surgery Service,730
+NVC07,101,Urology Service,696
+NVC07,110,Trauma and Orthopaedic Service,2948
+NVC07,130,Ophthalmology Service,140
+NVC07,160,Plastic Surgery Service,23
+NVC07,301,Gastroenterology Service,64
+NVC07,400,Neurology Service,21
+NVC07,502,Gynaecology Service,687
+NVC07,999,Total,5835
+NVC07,X02,Other - Medical Services,518
+NVC07,X05,Other - Surgical Services,7
+NVC07,X06,Other - Other Services,1
+NVC08,100,General Surgery Service,286
+NVC08,101,Urology Service,268
+NVC08,110,Trauma and Orthopaedic Service,535
+NVC08,130,Ophthalmology Service,97
+NVC08,160,Plastic Surgery Service,23
+NVC08,301,Gastroenterology Service,9
+NVC08,502,Gynaecology Service,594
+NVC08,999,Total,1812
+NVC09,100,General Surgery Service,204
+NVC09,101,Urology Service,242
+NVC09,110,Trauma and Orthopaedic Service,3049
+NVC09,130,Ophthalmology Service,83
+NVC09,301,Gastroenterology Service,218
+NVC09,400,Neurology Service,3
+NVC09,502,Gynaecology Service,180
+NVC09,999,Total,3980
+NVC09,X06,Other - Other Services,1
+NVC0I,100,General Surgery Service,201
+NVC0I,101,Urology Service,447
+NVC0I,110,Trauma and Orthopaedic Service,460
+NVC0I,130,Ophthalmology Service,168
+NVC0I,301,Gastroenterology Service,294
+NVC0I,502,Gynaecology Service,309
+NVC0I,999,Total,1956
+NVC0I,X02,Other - Medical Services,77
+NVC0R,100,General Surgery Service,1229
+NVC0R,101,Urology Service,849
+NVC0R,110,Trauma and Orthopaedic Service,1289
+NVC0R,140,Oral Surgery Service,526
+NVC0R,160,Plastic Surgery Service,1049
+NVC0R,301,Gastroenterology Service,1881
+NVC0R,330,Dermatology Service,1952
+NVC0R,502,Gynaecology Service,375
+NVC0R,999,Total,9150
+NVC0Y,101,Urology Service,133
+NVC0Y,110,Trauma and Orthopaedic Service,22
+NVC0Y,160,Plastic Surgery Service,71
+NVC0Y,330,Dermatology Service,66
+NVC0Y,999,Total,292
+NVC11,100,General Surgery Service,203
+NVC11,101,Urology Service,126
+NVC11,110,Trauma and Orthopaedic Service,867
+NVC11,130,Ophthalmology Service,64
+NVC11,160,Plastic Surgery Service,19
+NVC11,301,Gastroenterology Service,40
+NVC11,502,Gynaecology Service,245
+NVC11,999,Total,1670
+NVC11,X02,Other - Medical Services,106
+NVC12,100,General Surgery Service,2460
+NVC12,101,Urology Service,568
+NVC12,110,Trauma and Orthopaedic Service,4870
+NVC12,120,Ear Nose and Throat Service,135
+NVC12,130,Ophthalmology Service,12
+NVC12,160,Plastic Surgery Service,1
+NVC12,301,Gastroenterology Service,380
+NVC12,320,Cardiology Service,81
+NVC12,502,Gynaecology Service,478
+NVC12,999,Total,8985
+NVC13,100,General Surgery Service,154
+NVC13,101,Urology Service,46
+NVC13,110,Trauma and Orthopaedic Service,231
+NVC13,120,Ear Nose and Throat Service,59
+NVC13,130,Ophthalmology Service,14
+NVC13,301,Gastroenterology Service,51
+NVC13,400,Neurology Service,2
+NVC13,502,Gynaecology Service,230
+NVC13,999,Total,871
+NVC13,X02,Other - Medical Services,84
+NVC14,110,Trauma and Orthopaedic Service,1110
+NVC14,999,Total,1110
+NVC15,100,General Surgery Service,334
+NVC15,101,Urology Service,24
+NVC15,110,Trauma and Orthopaedic Service,955
+NVC15,130,Ophthalmology Service,56
+NVC15,301,Gastroenterology Service,395
+NVC15,999,Total,2015
+NVC15,X02,Other - Medical Services,242
+NVC15,X06,Other - Other Services,9
+NVC16,100,General Surgery Service,1159
+NVC16,101,Urology Service,919
+NVC16,110,Trauma and Orthopaedic Service,3227
+NVC16,120,Ear Nose and Throat Service,86
+NVC16,160,Plastic Surgery Service,9
+NVC16,301,Gastroenterology Service,551
+NVC16,999,Total,6481
+NVC16,X02,Other - Medical Services,523
+NVC16,X06,Other - Other Services,7
+NVC17,100,General Surgery Service,374
+NVC17,101,Urology Service,12
+NVC17,110,Trauma and Orthopaedic Service,2183
+NVC17,301,Gastroenterology Service,169
+NVC17,502,Gynaecology Service,595
+NVC17,999,Total,3434
+NVC17,X02,Other - Medical Services,100
+NVC17,X06,Other - Other Services,1
+NVC18,100,General Surgery Service,701
+NVC18,101,Urology Service,1537
+NVC18,110,Trauma and Orthopaedic Service,2474
+NVC18,120,Ear Nose and Throat Service,1732
+NVC18,160,Plastic Surgery Service,68
+NVC18,301,Gastroenterology Service,365
+NVC18,330,Dermatology Service,1
+NVC18,400,Neurology Service,14
+NVC18,502,Gynaecology Service,415
+NVC18,999,Total,7317
+NVC18,X05,Other - Surgical Services,3
+NVC18,X06,Other - Other Services,7
+NVC19,100,General Surgery Service,572
+NVC19,101,Urology Service,861
+NVC19,110,Trauma and Orthopaedic Service,1401
+NVC19,120,Ear Nose and Throat Service,118
+NVC19,130,Ophthalmology Service,308
+NVC19,301,Gastroenterology Service,2009
+NVC19,400,Neurology Service,2
+NVC19,502,Gynaecology Service,412
+NVC19,999,Total,5849
+NVC19,X02,Other - Medical Services,135
+NVC19,X06,Other - Other Services,31
+NVC1H,100,General Surgery Service,816
+NVC1H,101,Urology Service,341
+NVC1H,110,Trauma and Orthopaedic Service,1718
+NVC1H,120,Ear Nose and Throat Service,1
+NVC1H,130,Ophthalmology Service,108
+NVC1H,301,Gastroenterology Service,39
+NVC1H,502,Gynaecology Service,926
+NVC1H,999,Total,4089
+NVC1H,X02,Other - Medical Services,135
+NVC1H,X06,Other - Other Services,5
+NVC20,100,General Surgery Service,2476
+NVC20,101,Urology Service,2134
+NVC20,110,Trauma and Orthopaedic Service,1553
+NVC20,120,Ear Nose and Throat Service,674
+NVC20,130,Ophthalmology Service,727
+NVC20,160,Plastic Surgery Service,260
+NVC20,300,General Internal Medicine Service,25
+NVC20,301,Gastroenterology Service,524
+NVC20,340,Respiratory Medicine Service,1803
+NVC20,400,Neurology Service,288
+NVC20,502,Gynaecology Service,315
+NVC20,999,Total,11718
+NVC20,X02,Other - Medical Services,938
+NVC20,X06,Other - Other Services,1
+NVC21,100,General Surgery Service,313
+NVC21,101,Urology Service,196
+NVC21,110,Trauma and Orthopaedic Service,450
+NVC21,130,Ophthalmology Service,1
+NVC21,301,Gastroenterology Service,22
+NVC21,502,Gynaecology Service,88
+NVC21,999,Total,1084
+NVC21,X02,Other - Medical Services,10
+NVC21,X06,Other - Other Services,4
+NVC22,100,General Surgery Service,391
+NVC22,101,Urology Service,69
+NVC22,110,Trauma and Orthopaedic Service,514
+NVC22,120,Ear Nose and Throat Service,77
+NVC22,160,Plastic Surgery Service,35
+NVC22,301,Gastroenterology Service,779
+NVC22,999,Total,1865
+NVC23,100,General Surgery Service,380
+NVC23,101,Urology Service,600
+NVC23,110,Trauma and Orthopaedic Service,2967
+NVC23,120,Ear Nose and Throat Service,10
+NVC23,130,Ophthalmology Service,6
+NVC23,160,Plastic Surgery Service,42
+NVC23,301,Gastroenterology Service,96
+NVC23,330,Dermatology Service,3
+NVC23,400,Neurology Service,23
+NVC23,502,Gynaecology Service,747
+NVC23,999,Total,4894
+NVC23,X02,Other - Medical Services,19
+NVC23,X06,Other - Other Services,1
+NVC25,110,Trauma and Orthopaedic Service,2119
+NVC25,130,Ophthalmology Service,1
+NVC25,999,Total,2121
+NVC25,X06,Other - Other Services,1
+NVC27,100,General Surgery Service,371
+NVC27,101,Urology Service,370
+NVC27,110,Trauma and Orthopaedic Service,771
+NVC27,130,Ophthalmology Service,567
+NVC27,300,General Internal Medicine Service,2
+NVC27,301,Gastroenterology Service,610
+NVC27,502,Gynaecology Service,406
+NVC27,999,Total,3102
+NVC27,X06,Other - Other Services,5
+NVC28,110,Trauma and Orthopaedic Service,942
+NVC28,160,Plastic Surgery Service,1
+NVC28,999,Total,943
+NVC29,100,General Surgery Service,226
+NVC29,110,Trauma and Orthopaedic Service,187
+NVC29,160,Plastic Surgery Service,291
+NVC29,301,Gastroenterology Service,1788
+NVC29,999,Total,2493
+NVC29,X06,Other - Other Services,1
+NVC31,100,General Surgery Service,713
+NVC31,101,Urology Service,186
+NVC31,110,Trauma and Orthopaedic Service,618
+NVC31,130,Ophthalmology Service,321
+NVC31,301,Gastroenterology Service,1263
+NVC31,999,Total,3102
+NVC31,X06,Other - Other Services,1
+NVC40,100,General Surgery Service,302
+NVC40,101,Urology Service,439
+NVC40,110,Trauma and Orthopaedic Service,2605
+NVC40,130,Ophthalmology Service,689
+NVC40,301,Gastroenterology Service,761
+NVC40,502,Gynaecology Service,575
+NVC40,999,Total,5422
+NVC40,X02,Other - Medical Services,51
+NVC44,100,General Surgery Service,335
+NVC44,110,Trauma and Orthopaedic Service,615
+NVC44,130,Ophthalmology Service,66
+NVC44,140,Oral Surgery Service,1962
+NVC44,160,Plastic Surgery Service,3
+NVC44,999,Total,2982
+NVC44,X06,Other - Other Services,1
+NVG01,100,General Surgery Service,947
+NVG01,101,Urology Service,276
+NVG01,110,Trauma and Orthopaedic Service,1739
+NVG01,120,Ear Nose and Throat Service,1159
+NVG01,130,Ophthalmology Service,112
+NVG01,301,Gastroenterology Service,340
+NVG01,999,Total,4573
+NVM,100,General Surgery Service,276
+NVM,101,Urology Service,644
+NVM,110,Trauma and Orthopaedic Service,486
+NVM,120,Ear Nose and Throat Service,1087
+NVM,130,Ophthalmology Service,744
+NVM,160,Plastic Surgery Service,266
+NVM,301,Gastroenterology Service,663
+NVM,320,Cardiology Service,145
+NVM,330,Dermatology Service,2575
+NVM,340,Respiratory Medicine Service,122
+NVM,410,Rheumatology Service,169
+NVM,502,Gynaecology Service,628
+NVM,999,Total,8044
+NVM,X05,Other - Surgical Services,239
+NWF01,100,General Surgery Service,464
+NWF01,101,Urology Service,67
+NWF01,110,Trauma and Orthopaedic Service,583
+NWF01,120,Ear Nose and Throat Service,310
+NWF01,130,Ophthalmology Service,343
+NWF01,301,Gastroenterology Service,657
+NWF01,502,Gynaecology Service,8
+NWF01,999,Total,2433
+NWF01,X06,Other - Other Services,1
+NWV01,101,Urology Service,1350
+NWV01,999,Total,1350
+NWX,100,General Surgery Service,14
+NWX,110,Trauma and Orthopaedic Service,15429
+NWX,410,Rheumatology Service,2452
+NWX,999,Total,18548
+NWX,X05,Other - Surgical Services,233
+NWX,X06,Other - Other Services,420
+NX5,130,Ophthalmology Service,1432
+NX5,999,Total,1432
+NXM01,110,Trauma and Orthopaedic Service,117
+NXM01,999,Total,117
+NXP,100,General Surgery Service,1632
+NXP,101,Urology Service,106
+NXP,110,Trauma and Orthopaedic Service,248
+NXP,130,Ophthalmology Service,151
+NXP,999,Total,2137
+NYG,330,Dermatology Service,74381
+NYG,999,Total,74381
+NYR,101,Urology Service,31
+NYR,110,Trauma and Orthopaedic Service,321
+NYR,130,Ophthalmology Service,75
+NYR,160,Plastic Surgery Service,72
+NYR,330,Dermatology Service,58
+NYR,410,Rheumatology Service,64
+NYR,502,Gynaecology Service,229
+NYR,999,Total,850
+NYW17,130,Ophthalmology Service,1626
+NYW17,999,Total,1626
+O1P6X,130,Ophthalmology Service,757
+O1P6X,999,Total,757
+O5Y9D,130,Ophthalmology Service,344
+O5Y9D,999,Total,344
+O6X7Z,130,Ophthalmology Service,26
+O6X7Z,999,Total,26
+P0C3F,130,Ophthalmology Service,341
+P0C3F,999,Total,341
+P1B7M,130,Ophthalmology Service,399
+P1B7M,999,Total,399
+P5Y6K,130,Ophthalmology Service,1938
+P5Y6K,999,Total,1938
+Q1S8W,130,Ophthalmology Service,81
+Q1S8W,999,Total,81
+Q1W6P,130,Ophthalmology Service,696
+Q1W6P,999,Total,696
+Q8X0X,130,Ophthalmology Service,6
+Q8X0X,999,Total,6
+R0A,100,General Surgery Service,7353
+R0A,101,Urology Service,10607
+R0A,110,Trauma and Orthopaedic Service,10411
+R0A,120,Ear Nose and Throat Service,19643
+R0A,130,Ophthalmology Service,22082
+R0A,140,Oral Surgery Service,23047
+R0A,150,Neurosurgical Service,1
+R0A,160,Plastic Surgery Service,3286
+R0A,170,Cardiothoracic Surgery Service,343
+R0A,300,General Internal Medicine Service,746
+R0A,301,Gastroenterology Service,15449
+R0A,320,Cardiology Service,14313
+R0A,330,Dermatology Service,9392
+R0A,340,Respiratory Medicine Service,17140
+R0A,400,Neurology Service,117
+R0A,410,Rheumatology Service,5859
+R0A,430,Elderly Medicine Service,2395
+R0A,502,Gynaecology Service,27069
+R0A,999,Total,337030
+R0A,X02,Other - Medical Services,60610
+R0A,X03,Other - Mental Health Services,21
+R0A,X04,Other - Paediatric Services,26808
+R0A,X05,Other - Surgical Services,47812
+R0A,X06,Other - Other Services,12526
+R0B,100,General Surgery Service,11384
+R0B,101,Urology Service,11779
+R0B,110,Trauma and Orthopaedic Service,13899
+R0B,120,Ear Nose and Throat Service,13444
+R0B,130,Ophthalmology Service,16038
+R0B,140,Oral Surgery Service,5003
+R0B,301,Gastroenterology Service,7836
+R0B,320,Cardiology Service,7682
+R0B,340,Respiratory Medicine Service,8075
+R0B,400,Neurology Service,4397
+R0B,410,Rheumatology Service,4160
+R0B,430,Elderly Medicine Service,6173
+R0B,502,Gynaecology Service,12110
+R0B,999,Total,155157
+R0B,X02,Other - Medical Services,7800
+R0B,X04,Other - Paediatric Services,7018
+R0B,X05,Other - Surgical Services,253
+R0B,X06,Other - Other Services,18106
+R0D,100,General Surgery Service,575
+R0D,101,Urology Service,4945
+R0D,110,Trauma and Orthopaedic Service,12832
+R0D,120,Ear Nose and Throat Service,8038
+R0D,130,Ophthalmology Service,8236
+R0D,140,Oral Surgery Service,4130
+R0D,300,General Internal Medicine Service,314
+R0D,301,Gastroenterology Service,5636
+R0D,320,Cardiology Service,7686
+R0D,330,Dermatology Service,5825
+R0D,340,Respiratory Medicine Service,3349
+R0D,400,Neurology Service,3967
+R0D,410,Rheumatology Service,3181
+R0D,430,Elderly Medicine Service,1338
+R0D,502,Gynaecology Service,10382
+R0D,999,Total,107775
+R0D,X02,Other - Medical Services,10198
+R0D,X04,Other - Paediatric Services,3778
+R0D,X05,Other - Surgical Services,13015
+R0D,X06,Other - Other Services,350
+R0F4N,100,General Surgery Service,48
+R0F4N,101,Urology Service,43
+R0F4N,110,Trauma and Orthopaedic Service,915
+R0F4N,120,Ear Nose and Throat Service,463
+R0F4N,160,Plastic Surgery Service,35
+R0F4N,999,Total,1591
+R0F4N,X02,Other - Medical Services,1
+R0F4N,X05,Other - Surgical Services,86
+R1A,110,Trauma and Orthopaedic Service,29
+R1A,999,Total,29
+R1C,999,Total,1077
+R1C,X02,Other - Medical Services,1
+R1C,X03,Other - Mental Health Services,1076
+R1D,100,General Surgery Service,78
+R1D,110,Trauma and Orthopaedic Service,22819
+R1D,120,Ear Nose and Throat Service,1161
+R1D,320,Cardiology Service,169
+R1D,340,Respiratory Medicine Service,85
+R1D,410,Rheumatology Service,62
+R1D,502,Gynaecology Service,243
+R1D,999,Total,24740
+R1D,X04,Other - Paediatric Services,123
+R1F,100,General Surgery Service,1033
+R1F,101,Urology Service,1726
+R1F,110,Trauma and Orthopaedic Service,2277
+R1F,120,Ear Nose and Throat Service,3078
+R1F,130,Ophthalmology Service,4117
+R1F,140,Oral Surgery Service,901
+R1F,300,General Internal Medicine Service,4
+R1F,301,Gastroenterology Service,1193
+R1F,320,Cardiology Service,1677
+R1F,330,Dermatology Service,421
+R1F,340,Respiratory Medicine Service,521
+R1F,410,Rheumatology Service,1242
+R1F,430,Elderly Medicine Service,282
+R1F,502,Gynaecology Service,2639
+R1F,999,Total,26986
+R1F,X02,Other - Medical Services,2262
+R1F,X03,Other - Mental Health Services,340
+R1F,X05,Other - Surgical Services,3128
+R1F,X06,Other - Other Services,145
+R1G7E,130,Ophthalmology Service,540
+R1G7E,999,Total,540
+R1H,100,General Surgery Service,2951
+R1H,101,Urology Service,5687
+R1H,110,Trauma and Orthopaedic Service,8610
+R1H,120,Ear Nose and Throat Service,6703
+R1H,130,Ophthalmology Service,6111
+R1H,140,Oral Surgery Service,7354
+R1H,150,Neurosurgical Service,1276
+R1H,160,Plastic Surgery Service,745
+R1H,170,Cardiothoracic Surgery Service,19
+R1H,300,General Internal Medicine Service,46
+R1H,301,Gastroenterology Service,6551
+R1H,320,Cardiology Service,13179
+R1H,330,Dermatology Service,13033
+R1H,340,Respiratory Medicine Service,5355
+R1H,400,Neurology Service,2297
+R1H,410,Rheumatology Service,2692
+R1H,430,Elderly Medicine Service,1001
+R1H,502,Gynaecology Service,13914
+R1H,999,Total,164524
+R1H,X02,Other - Medical Services,28316
+R1H,X04,Other - Paediatric Services,10272
+R1H,X05,Other - Surgical Services,26964
+R1H,X06,Other - Other Services,1448
+R1K,100,General Surgery Service,2843
+R1K,101,Urology Service,6187
+R1K,110,Trauma and Orthopaedic Service,4733
+R1K,120,Ear Nose and Throat Service,10405
+R1K,130,Ophthalmology Service,3017
+R1K,140,Oral Surgery Service,11411
+R1K,160,Plastic Surgery Service,8
+R1K,300,General Internal Medicine Service,40
+R1K,301,Gastroenterology Service,13501
+R1K,320,Cardiology Service,7566
+R1K,330,Dermatology Service,11217
+R1K,340,Respiratory Medicine Service,4507
+R1K,400,Neurology Service,4447
+R1K,410,Rheumatology Service,3965
+R1K,430,Elderly Medicine Service,721
+R1K,502,Gynaecology Service,9746
+R1K,999,Total,143033
+R1K,X02,Other - Medical Services,23614
+R1K,X03,Other - Mental Health Services,9
+R1K,X04,Other - Paediatric Services,5914
+R1K,X05,Other - Surgical Services,18513
+R1K,X06,Other - Other Services,669
+R1L,999,Total,3265
+R1L,X04,Other - Paediatric Services,3265
+R3I5E,130,Ophthalmology Service,36
+R3I5E,999,Total,36
+R7W2O,130,Ophthalmology Service,1353
+R7W2O,999,Total,1353
+RA2,100,General Surgery Service,2745
+RA2,101,Urology Service,3228
+RA2,110,Trauma and Orthopaedic Service,6473
+RA2,120,Ear Nose and Throat Service,5510
+RA2,130,Ophthalmology Service,4274
+RA2,140,Oral Surgery Service,4345
+RA2,160,Plastic Surgery Service,227
+RA2,170,Cardiothoracic Surgery Service,3
+RA2,300,General Internal Medicine Service,1
+RA2,301,Gastroenterology Service,1235
+RA2,320,Cardiology Service,2197
+RA2,340,Respiratory Medicine Service,1434
+RA2,400,Neurology Service,1271
+RA2,410,Rheumatology Service,1262
+RA2,430,Elderly Medicine Service,95
+RA2,502,Gynaecology Service,3986
+RA2,999,Total,53005
+RA2,X02,Other - Medical Services,7060
+RA2,X04,Other - Paediatric Services,1527
+RA2,X05,Other - Surgical Services,4233
+RA2,X06,Other - Other Services,1899
+RA7,100,General Surgery Service,135
+RA7,110,Trauma and Orthopaedic Service,3145
+RA7,120,Ear Nose and Throat Service,14521
+RA7,130,Ophthalmology Service,19846
+RA7,140,Oral Surgery Service,4780
+RA7,170,Cardiothoracic Surgery Service,448
+RA7,300,General Internal Medicine Service,30
+RA7,301,Gastroenterology Service,1308
+RA7,320,Cardiology Service,5371
+RA7,330,Dermatology Service,8290
+RA7,340,Respiratory Medicine Service,4065
+RA7,400,Neurology Service,1662
+RA7,410,Rheumatology Service,3220
+RA7,430,Elderly Medicine Service,496
+RA7,502,Gynaecology Service,9002
+RA7,999,Total,123470
+RA7,X02,Other - Medical Services,13387
+RA7,X03,Other - Mental Health Services,467
+RA7,X04,Other - Paediatric Services,15214
+RA7,X05,Other - Surgical Services,11792
+RA7,X06,Other - Other Services,6291
+RA9,100,General Surgery Service,2
+RA9,101,Urology Service,4202
+RA9,110,Trauma and Orthopaedic Service,5937
+RA9,120,Ear Nose and Throat Service,5673
+RA9,130,Ophthalmology Service,9904
+RA9,140,Oral Surgery Service,3712
+RA9,160,Plastic Surgery Service,384
+RA9,170,Cardiothoracic Surgery Service,126
+RA9,300,General Internal Medicine Service,424
+RA9,301,Gastroenterology Service,6800
+RA9,320,Cardiology Service,3926
+RA9,330,Dermatology Service,10140
+RA9,340,Respiratory Medicine Service,4084
+RA9,400,Neurology Service,1676
+RA9,410,Rheumatology Service,2583
+RA9,430,Elderly Medicine Service,1229
+RA9,502,Gynaecology Service,7086
+RA9,999,Total,84834
+RA9,X02,Other - Medical Services,4030
+RA9,X04,Other - Paediatric Services,2754
+RA9,X05,Other - Surgical Services,8008
+RA9,X06,Other - Other Services,2154
+RAE,100,General Surgery Service,1715
+RAE,101,Urology Service,3885
+RAE,110,Trauma and Orthopaedic Service,1672
+RAE,120,Ear Nose and Throat Service,6310
+RAE,130,Ophthalmology Service,5211
+RAE,140,Oral Surgery Service,3824
+RAE,160,Plastic Surgery Service,708
+RAE,300,General Internal Medicine Service,361
+RAE,301,Gastroenterology Service,2555
+RAE,320,Cardiology Service,2056
+RAE,330,Dermatology Service,6582
+RAE,340,Respiratory Medicine Service,2399
+RAE,400,Neurology Service,1676
+RAE,410,Rheumatology Service,2466
+RAE,430,Elderly Medicine Service,418
+RAE,502,Gynaecology Service,6384
+RAE,999,Total,75155
+RAE,X02,Other - Medical Services,9917
+RAE,X04,Other - Paediatric Services,3680
+RAE,X05,Other - Surgical Services,11956
+RAE,X06,Other - Other Services,1380
+RAJ,100,General Surgery Service,11715
+RAJ,101,Urology Service,13613
+RAJ,110,Trauma and Orthopaedic Service,11134
+RAJ,120,Ear Nose and Throat Service,13799
+RAJ,130,Ophthalmology Service,23004
+RAJ,140,Oral Surgery Service,6208
+RAJ,150,Neurosurgical Service,89
+RAJ,160,Plastic Surgery Service,2671
+RAJ,170,Cardiothoracic Surgery Service,5
+RAJ,300,General Internal Medicine Service,1840
+RAJ,301,Gastroenterology Service,9616
+RAJ,320,Cardiology Service,16736
+RAJ,330,Dermatology Service,17382
+RAJ,340,Respiratory Medicine Service,8513
+RAJ,400,Neurology Service,5857
+RAJ,410,Rheumatology Service,5379
+RAJ,430,Elderly Medicine Service,1903
+RAJ,502,Gynaecology Service,19594
+RAJ,999,Total,242286
+RAJ,X02,Other - Medical Services,40466
+RAJ,X03,Other - Mental Health Services,1
+RAJ,X04,Other - Paediatric Services,5141
+RAJ,X05,Other - Surgical Services,18833
+RAJ,X06,Other - Other Services,8787
+RAL,100,General Surgery Service,1281
+RAL,101,Urology Service,10409
+RAL,110,Trauma and Orthopaedic Service,6144
+RAL,120,Ear Nose and Throat Service,13545
+RAL,130,Ophthalmology Service,7796
+RAL,140,Oral Surgery Service,6
+RAL,160,Plastic Surgery Service,3365
+RAL,170,Cardiothoracic Surgery Service,1
+RAL,300,General Internal Medicine Service,861
+RAL,301,Gastroenterology Service,8645
+RAL,320,Cardiology Service,7675
+RAL,330,Dermatology Service,18855
+RAL,340,Respiratory Medicine Service,7820
+RAL,400,Neurology Service,5735
+RAL,410,Rheumatology Service,4047
+RAL,430,Elderly Medicine Service,279
+RAL,502,Gynaecology Service,8074
+RAL,999,Total,174881
+RAL,X02,Other - Medical Services,28510
+RAL,X03,Other - Mental Health Services,2
+RAL,X04,Other - Paediatric Services,6165
+RAL,X05,Other - Surgical Services,31381
+RAL,X06,Other - Other Services,4285
+RAN,101,Urology Service,151
+RAN,110,Trauma and Orthopaedic Service,14062
+RAN,160,Plastic Surgery Service,3
+RAN,301,Gastroenterology Service,67
+RAN,410,Rheumatology Service,712
+RAN,999,Total,19053
+RAN,X02,Other - Medical Services,2661
+RAN,X03,Other - Mental Health Services,11
+RAN,X04,Other - Paediatric Services,1310
+RAN,X06,Other - Other Services,76
+RAP,100,General Surgery Service,881
+RAP,101,Urology Service,2587
+RAP,110,Trauma and Orthopaedic Service,3562
+RAP,130,Ophthalmology Service,1657
+RAP,300,General Internal Medicine Service,306
+RAP,301,Gastroenterology Service,1622
+RAP,320,Cardiology Service,3040
+RAP,330,Dermatology Service,7553
+RAP,340,Respiratory Medicine Service,1797
+RAP,400,Neurology Service,850
+RAP,410,Rheumatology Service,487
+RAP,430,Elderly Medicine Service,248
+RAP,502,Gynaecology Service,3795
+RAP,999,Total,44294
+RAP,X02,Other - Medical Services,8336
+RAP,X03,Other - Mental Health Services,6
+RAP,X04,Other - Paediatric Services,1393
+RAP,X05,Other - Surgical Services,5266
+RAP,X06,Other - Other Services,908
+RAS,100,General Surgery Service,1542
+RAS,101,Urology Service,3047
+RAS,110,Trauma and Orthopaedic Service,5619
+RAS,120,Ear Nose and Throat Service,5312
+RAS,130,Ophthalmology Service,6117
+RAS,140,Oral Surgery Service,3580
+RAS,160,Plastic Surgery Service,3
+RAS,300,General Internal Medicine Service,113
+RAS,301,Gastroenterology Service,1890
+RAS,320,Cardiology Service,3454
+RAS,330,Dermatology Service,4937
+RAS,340,Respiratory Medicine Service,2483
+RAS,400,Neurology Service,1537
+RAS,410,Rheumatology Service,1585
+RAS,430,Elderly Medicine Service,772
+RAS,502,Gynaecology Service,4601
+RAS,999,Total,66115
+RAS,X02,Other - Medical Services,8144
+RAS,X03,Other - Mental Health Services,1
+RAS,X04,Other - Paediatric Services,2354
+RAS,X05,Other - Surgical Services,6743
+RAS,X06,Other - Other Services,2281
+RAX,100,General Surgery Service,1419
+RAX,101,Urology Service,3759
+RAX,110,Trauma and Orthopaedic Service,3437
+RAX,120,Ear Nose and Throat Service,9661
+RAX,130,Ophthalmology Service,15702
+RAX,140,Oral Surgery Service,3697
+RAX,160,Plastic Surgery Service,581
+RAX,300,General Internal Medicine Service,451
+RAX,301,Gastroenterology Service,2753
+RAX,320,Cardiology Service,3050
+RAX,330,Dermatology Service,9195
+RAX,340,Respiratory Medicine Service,2132
+RAX,400,Neurology Service,2589
+RAX,410,Rheumatology Service,2281
+RAX,430,Elderly Medicine Service,41
+RAX,502,Gynaecology Service,8087
+RAX,999,Total,90931
+RAX,X02,Other - Medical Services,3100
+RAX,X04,Other - Paediatric Services,4295
+RAX,X05,Other - Surgical Services,14557
+RAX,X06,Other - Other Services,144
+RBD,100,General Surgery Service,702
+RBD,101,Urology Service,1787
+RBD,110,Trauma and Orthopaedic Service,1406
+RBD,120,Ear Nose and Throat Service,4186
+RBD,130,Ophthalmology Service,6412
+RBD,140,Oral Surgery Service,877
+RBD,301,Gastroenterology Service,1063
+RBD,320,Cardiology Service,3082
+RBD,330,Dermatology Service,2574
+RBD,340,Respiratory Medicine Service,1019
+RBD,410,Rheumatology Service,136
+RBD,430,Elderly Medicine Service,163
+RBD,502,Gynaecology Service,2985
+RBD,999,Total,35554
+RBD,X02,Other - Medical Services,3524
+RBD,X04,Other - Paediatric Services,388
+RBD,X05,Other - Surgical Services,5240
+RBD,X06,Other - Other Services,10
+RBK,100,General Surgery Service,1761
+RBK,110,Trauma and Orthopaedic Service,5717
+RBK,120,Ear Nose and Throat Service,6486
+RBK,130,Ophthalmology Service,3443
+RBK,140,Oral Surgery Service,3380
+RBK,160,Plastic Surgery Service,186
+RBK,301,Gastroenterology Service,4569
+RBK,320,Cardiology Service,4690
+RBK,330,Dermatology Service,5179
+RBK,340,Respiratory Medicine Service,2748
+RBK,400,Neurology Service,1628
+RBK,410,Rheumatology Service,2307
+RBK,430,Elderly Medicine Service,660
+RBK,502,Gynaecology Service,6237
+RBK,999,Total,74705
+RBK,X02,Other - Medical Services,5334
+RBK,X04,Other - Paediatric Services,11784
+RBK,X05,Other - Surgical Services,7690
+RBK,X06,Other - Other Services,906
+RBL,100,General Surgery Service,65
+RBL,101,Urology Service,2953
+RBL,110,Trauma and Orthopaedic Service,2736
+RBL,120,Ear Nose and Throat Service,4667
+RBL,130,Ophthalmology Service,4776
+RBL,140,Oral Surgery Service,3053
+RBL,300,General Internal Medicine Service,288
+RBL,301,Gastroenterology Service,2569
+RBL,320,Cardiology Service,2016
+RBL,330,Dermatology Service,5215
+RBL,340,Respiratory Medicine Service,3801
+RBL,410,Rheumatology Service,1055
+RBL,430,Elderly Medicine Service,976
+RBL,502,Gynaecology Service,4969
+RBL,999,Total,74079
+RBL,X02,Other - Medical Services,9185
+RBL,X04,Other - Paediatric Services,4010
+RBL,X05,Other - Surgical Services,10055
+RBL,X06,Other - Other Services,11690
+RBN,100,General Surgery Service,8573
+RBN,101,Urology Service,10727
+RBN,110,Trauma and Orthopaedic Service,15694
+RBN,120,Ear Nose and Throat Service,14421
+RBN,130,Ophthalmology Service,7630
+RBN,140,Oral Surgery Service,3748
+RBN,150,Neurosurgical Service,52
+RBN,160,Plastic Surgery Service,6713
+RBN,300,General Internal Medicine Service,1591
+RBN,301,Gastroenterology Service,16249
+RBN,320,Cardiology Service,5771
+RBN,330,Dermatology Service,15442
+RBN,340,Respiratory Medicine Service,3728
+RBN,410,Rheumatology Service,2629
+RBN,430,Elderly Medicine Service,1508
+RBN,502,Gynaecology Service,15119
+RBN,999,Total,172600
+RBN,X02,Other - Medical Services,24009
+RBN,X04,Other - Paediatric Services,9954
+RBN,X05,Other - Surgical Services,8450
+RBN,X06,Other - Other Services,592
+RBQ,170,Cardiothoracic Surgery Service,1253
+RBQ,320,Cardiology Service,4681
+RBQ,340,Respiratory Medicine Service,3044
+RBQ,999,Total,8978
+RBS,999,Total,36305
+RBS,X04,Other - Paediatric Services,36305
+RBT,100,General Surgery Service,3929
+RBT,101,Urology Service,3061
+RBT,110,Trauma and Orthopaedic Service,3080
+RBT,120,Ear Nose and Throat Service,8147
+RBT,130,Ophthalmology Service,9155
+RBT,300,General Internal Medicine Service,39
+RBT,301,Gastroenterology Service,1751
+RBT,320,Cardiology Service,3565
+RBT,330,Dermatology Service,12440
+RBT,340,Respiratory Medicine Service,867
+RBT,410,Rheumatology Service,1814
+RBT,430,Elderly Medicine Service,90
+RBT,502,Gynaecology Service,6509
+RBT,999,Total,72531
+RBT,X02,Other - Medical Services,5780
+RBT,X05,Other - Surgical Services,6689
+RBT,X06,Other - Other Services,5615
+RBV,101,Urology Service,278
+RBV,160,Plastic Surgery Service,176
+RBV,502,Gynaecology Service,30
+RBV,999,Total,18629
+RBV,X02,Other - Medical Services,17803
+RBV,X05,Other - Surgical Services,342
+RC9,100,General Surgery Service,1677
+RC9,101,Urology Service,4412
+RC9,110,Trauma and Orthopaedic Service,2599
+RC9,120,Ear Nose and Throat Service,7098
+RC9,130,Ophthalmology Service,9544
+RC9,140,Oral Surgery Service,3470
+RC9,160,Plastic Surgery Service,1042
+RC9,170,Cardiothoracic Surgery Service,57
+RC9,300,General Internal Medicine Service,4547
+RC9,301,Gastroenterology Service,1716
+RC9,320,Cardiology Service,4126
+RC9,330,Dermatology Service,7722
+RC9,340,Respiratory Medicine Service,3388
+RC9,400,Neurology Service,1803
+RC9,410,Rheumatology Service,1541
+RC9,430,Elderly Medicine Service,399
+RC9,502,Gynaecology Service,11231
+RC9,999,Total,87864
+RC9,X02,Other - Medical Services,4986
+RC9,X04,Other - Paediatric Services,4298
+RC9,X05,Other - Surgical Services,9473
+RC9,X06,Other - Other Services,2735
+RCB,100,General Surgery Service,340
+RCB,101,Urology Service,4215
+RCB,110,Trauma and Orthopaedic Service,5599
+RCB,120,Ear Nose and Throat Service,8141
+RCB,130,Ophthalmology Service,13519
+RCB,140,Oral Surgery Service,3297
+RCB,160,Plastic Surgery Service,211
+RCB,170,Cardiothoracic Surgery Service,53
+RCB,300,General Internal Medicine Service,8
+RCB,301,Gastroenterology Service,2777
+RCB,320,Cardiology Service,3332
+RCB,330,Dermatology Service,6405
+RCB,340,Respiratory Medicine Service,2526
+RCB,400,Neurology Service,2249
+RCB,410,Rheumatology Service,1744
+RCB,430,Elderly Medicine Service,924
+RCB,502,Gynaecology Service,4849
+RCB,999,Total,85342
+RCB,X02,Other - Medical Services,11300
+RCB,X04,Other - Paediatric Services,1
+RCB,X05,Other - Surgical Services,13552
+RCB,X06,Other - Other Services,300
+RCD,100,General Surgery Service,3049
+RCD,101,Urology Service,2982
+RCD,110,Trauma and Orthopaedic Service,4090
+RCD,120,Ear Nose and Throat Service,5128
+RCD,130,Ophthalmology Service,5795
+RCD,140,Oral Surgery Service,1504
+RCD,300,General Internal Medicine Service,8
+RCD,301,Gastroenterology Service,1943
+RCD,320,Cardiology Service,2876
+RCD,330,Dermatology Service,8566
+RCD,340,Respiratory Medicine Service,1021
+RCD,400,Neurology Service,1700
+RCD,410,Rheumatology Service,1405
+RCD,430,Elderly Medicine Service,250
+RCD,502,Gynaecology Service,4060
+RCD,999,Total,52459
+RCD,X02,Other - Medical Services,3109
+RCD,X04,Other - Paediatric Services,1671
+RCD,X05,Other - Surgical Services,3240
+RCD,X06,Other - Other Services,62
+RCF,100,General Surgery Service,5935
+RCF,101,Urology Service,2544
+RCF,110,Trauma and Orthopaedic Service,2021
+RCF,120,Ear Nose and Throat Service,2831
+RCF,130,Ophthalmology Service,1672
+RCF,140,Oral Surgery Service,692
+RCF,160,Plastic Surgery Service,206
+RCF,300,General Internal Medicine Service,409
+RCF,301,Gastroenterology Service,1771
+RCF,320,Cardiology Service,2801
+RCF,330,Dermatology Service,261
+RCF,340,Respiratory Medicine Service,2360
+RCF,400,Neurology Service,1373
+RCF,410,Rheumatology Service,902
+RCF,430,Elderly Medicine Service,133
+RCF,502,Gynaecology Service,3761
+RCF,999,Total,36284
+RCF,X02,Other - Medical Services,4043
+RCF,X04,Other - Paediatric Services,2429
+RCF,X05,Other - Surgical Services,138
+RCF,X06,Other - Other Services,2
+RCU,140,Oral Surgery Service,30
+RCU,999,Total,37264
+RCU,X04,Other - Paediatric Services,37234
+RCX,100,General Surgery Service,408
+RCX,101,Urology Service,695
+RCX,110,Trauma and Orthopaedic Service,5883
+RCX,120,Ear Nose and Throat Service,2708
+RCX,130,Ophthalmology Service,3551
+RCX,140,Oral Surgery Service,535
+RCX,160,Plastic Surgery Service,51
+RCX,170,Cardiothoracic Surgery Service,18
+RCX,300,General Internal Medicine Service,267
+RCX,301,Gastroenterology Service,870
+RCX,320,Cardiology Service,1167
+RCX,330,Dermatology Service,1520
+RCX,340,Respiratory Medicine Service,676
+RCX,400,Neurology Service,630
+RCX,410,Rheumatology Service,819
+RCX,430,Elderly Medicine Service,197
+RCX,502,Gynaecology Service,1055
+RCX,999,Total,26128
+RCX,X02,Other - Medical Services,1984
+RCX,X04,Other - Paediatric Services,1190
+RCX,X05,Other - Surgical Services,1745
+RCX,X06,Other - Other Services,159
+RD1,100,General Surgery Service,7383
+RD1,101,Urology Service,3005
+RD1,110,Trauma and Orthopaedic Service,1842
+RD1,120,Ear Nose and Throat Service,5669
+RD1,130,Ophthalmology Service,10389
+RD1,140,Oral Surgery Service,4399
+RD1,300,General Internal Medicine Service,9
+RD1,301,Gastroenterology Service,1847
+RD1,320,Cardiology Service,3698
+RD1,330,Dermatology Service,4874
+RD1,340,Respiratory Medicine Service,2925
+RD1,400,Neurology Service,2411
+RD1,410,Rheumatology Service,3770
+RD1,430,Elderly Medicine Service,1857
+RD1,502,Gynaecology Service,9330
+RD1,999,Total,78080
+RD1,X02,Other - Medical Services,1870
+RD1,X04,Other - Paediatric Services,3846
+RD1,X05,Other - Surgical Services,2920
+RD1,X06,Other - Other Services,6036
+RD8,100,General Surgery Service,828
+RD8,101,Urology Service,3153
+RD8,110,Trauma and Orthopaedic Service,3618
+RD8,120,Ear Nose and Throat Service,2834
+RD8,130,Ophthalmology Service,3697
+RD8,140,Oral Surgery Service,1464
+RD8,300,General Internal Medicine Service,742
+RD8,301,Gastroenterology Service,1776
+RD8,320,Cardiology Service,3439
+RD8,330,Dermatology Service,6748
+RD8,340,Respiratory Medicine Service,2430
+RD8,400,Neurology Service,1678
+RD8,410,Rheumatology Service,945
+RD8,430,Elderly Medicine Service,23
+RD8,502,Gynaecology Service,2400
+RD8,999,Total,44590
+RD8,X02,Other - Medical Services,4692
+RD8,X05,Other - Surgical Services,3921
+RD8,X06,Other - Other Services,202
+RDE,100,General Surgery Service,22271
+RDE,101,Urology Service,8987
+RDE,110,Trauma and Orthopaedic Service,12852
+RDE,120,Ear Nose and Throat Service,11776
+RDE,130,Ophthalmology Service,18662
+RDE,140,Oral Surgery Service,4973
+RDE,160,Plastic Surgery Service,310
+RDE,170,Cardiothoracic Surgery Service,7
+RDE,300,General Internal Medicine Service,989
+RDE,301,Gastroenterology Service,8999
+RDE,320,Cardiology Service,7967
+RDE,330,Dermatology Service,21276
+RDE,340,Respiratory Medicine Service,4160
+RDE,400,Neurology Service,5703
+RDE,410,Rheumatology Service,3879
+RDE,430,Elderly Medicine Service,1172
+RDE,502,Gynaecology Service,13359
+RDE,999,Total,167422
+RDE,X02,Other - Medical Services,17080
+RDE,X04,Other - Paediatric Services,1321
+RDE,X05,Other - Surgical Services,942
+RDE,X06,Other - Other Services,737
+RDR,110,Trauma and Orthopaedic Service,13382
+RDR,410,Rheumatology Service,841
+RDR,999,Total,14888
+RDR,X05,Other - Surgical Services,665
+RDU,100,General Surgery Service,1112
+RDU,101,Urology Service,9532
+RDU,110,Trauma and Orthopaedic Service,14428
+RDU,120,Ear Nose and Throat Service,13297
+RDU,130,Ophthalmology Service,11119
+RDU,140,Oral Surgery Service,4868
+RDU,160,Plastic Surgery Service,2424
+RDU,300,General Internal Medicine Service,64
+RDU,301,Gastroenterology Service,2439
+RDU,320,Cardiology Service,7667
+RDU,330,Dermatology Service,10200
+RDU,340,Respiratory Medicine Service,5211
+RDU,400,Neurology Service,5713
+RDU,410,Rheumatology Service,3123
+RDU,430,Elderly Medicine Service,132
+RDU,502,Gynaecology Service,13278
+RDU,999,Total,140852
+RDU,X02,Other - Medical Services,13736
+RDU,X03,Other - Mental Health Services,5
+RDU,X04,Other - Paediatric Services,664
+RDU,X05,Other - Surgical Services,17979
+RDU,X06,Other - Other Services,3861
+REF,100,General Surgery Service,3813
+REF,101,Urology Service,3612
+REF,110,Trauma and Orthopaedic Service,4951
+REF,120,Ear Nose and Throat Service,8016
+REF,130,Ophthalmology Service,15171
+REF,140,Oral Surgery Service,3359
+REF,300,General Internal Medicine Service,1
+REF,301,Gastroenterology Service,2592
+REF,320,Cardiology Service,4003
+REF,330,Dermatology Service,10013
+REF,340,Respiratory Medicine Service,2103
+REF,400,Neurology Service,2055
+REF,410,Rheumatology Service,2927
+REF,430,Elderly Medicine Service,1119
+REF,502,Gynaecology Service,5349
+REF,999,Total,103666
+REF,X02,Other - Medical Services,17216
+REF,X04,Other - Paediatric Services,1893
+REF,X05,Other - Surgical Services,10275
+REF,X06,Other - Other Services,5198
+REM,100,General Surgery Service,2099
+REM,101,Urology Service,4224
+REM,110,Trauma and Orthopaedic Service,6041
+REM,120,Ear Nose and Throat Service,9760
+REM,130,Ophthalmology Service,14438
+REM,140,Oral Surgery Service,5516
+REM,160,Plastic Surgery Service,218
+REM,300,General Internal Medicine Service,277
+REM,301,Gastroenterology Service,9960
+REM,320,Cardiology Service,8632
+REM,330,Dermatology Service,13389
+REM,340,Respiratory Medicine Service,3886
+REM,410,Rheumatology Service,2524
+REM,430,Elderly Medicine Service,1579
+REM,999,Total,126938
+REM,X02,Other - Medical Services,13308
+REM,X04,Other - Paediatric Services,1852
+REM,X05,Other - Surgical Services,22291
+REM,X06,Other - Other Services,6944
+REN,999,Total,7772
+REN,X02,Other - Medical Services,4394
+REN,X06,Other - Other Services,3378
+REP,502,Gynaecology Service,25819
+REP,999,Total,30969
+REP,X06,Other - Other Services,5150
+RET,130,Ophthalmology Service,88
+RET,150,Neurosurgical Service,7047
+RET,400,Neurology Service,23724
+RET,999,Total,35467
+RET,X02,Other - Medical Services,3648
+RET,X03,Other - Mental Health Services,16
+RET,X05,Other - Surgical Services,944
+RF4,100,General Surgery Service,8460
+RF4,101,Urology Service,9551
+RF4,110,Trauma and Orthopaedic Service,7584
+RF4,120,Ear Nose and Throat Service,11131
+RF4,130,Ophthalmology Service,10586
+RF4,140,Oral Surgery Service,3956
+RF4,150,Neurosurgical Service,6980
+RF4,300,General Internal Medicine Service,160
+RF4,301,Gastroenterology Service,5397
+RF4,320,Cardiology Service,9505
+RF4,330,Dermatology Service,9254
+RF4,340,Respiratory Medicine Service,8893
+RF4,400,Neurology Service,6226
+RF4,410,Rheumatology Service,3411
+RF4,430,Elderly Medicine Service,507
+RF4,502,Gynaecology Service,11543
+RF4,999,Total,151743
+RF4,X02,Other - Medical Services,19148
+RF4,X04,Other - Paediatric Services,2259
+RF4,X05,Other - Surgical Services,13452
+RF4,X06,Other - Other Services,3740
+RFF,100,General Surgery Service,8077
+RFF,101,Urology Service,2474
+RFF,110,Trauma and Orthopaedic Service,2832
+RFF,120,Ear Nose and Throat Service,7005
+RFF,130,Ophthalmology Service,9502
+RFF,140,Oral Surgery Service,3398
+RFF,300,General Internal Medicine Service,118
+RFF,301,Gastroenterology Service,2356
+RFF,320,Cardiology Service,3451
+RFF,330,Dermatology Service,5007
+RFF,340,Respiratory Medicine Service,2377
+RFF,410,Rheumatology Service,1386
+RFF,430,Elderly Medicine Service,783
+RFF,502,Gynaecology Service,4261
+RFF,999,Total,58099
+RFF,X02,Other - Medical Services,2289
+RFF,X04,Other - Paediatric Services,2488
+RFF,X06,Other - Other Services,295
+RFR,100,General Surgery Service,1361
+RFR,101,Urology Service,2051
+RFR,110,Trauma and Orthopaedic Service,5361
+RFR,120,Ear Nose and Throat Service,8376
+RFR,130,Ophthalmology Service,7374
+RFR,140,Oral Surgery Service,2734
+RFR,300,General Internal Medicine Service,57
+RFR,301,Gastroenterology Service,1155
+RFR,320,Cardiology Service,2879
+RFR,330,Dermatology Service,4456
+RFR,340,Respiratory Medicine Service,2940
+RFR,410,Rheumatology Service,1677
+RFR,430,Elderly Medicine Service,429
+RFR,502,Gynaecology Service,5637
+RFR,999,Total,58147
+RFR,X02,Other - Medical Services,2599
+RFR,X04,Other - Paediatric Services,2653
+RFR,X05,Other - Surgical Services,6408
+RFS,100,General Surgery Service,1419
+RFS,101,Urology Service,2588
+RFS,110,Trauma and Orthopaedic Service,3654
+RFS,120,Ear Nose and Throat Service,4015
+RFS,130,Ophthalmology Service,5259
+RFS,140,Oral Surgery Service,3104
+RFS,170,Cardiothoracic Surgery Service,7
+RFS,300,General Internal Medicine Service,638
+RFS,301,Gastroenterology Service,2977
+RFS,320,Cardiology Service,1416
+RFS,330,Dermatology Service,5504
+RFS,340,Respiratory Medicine Service,1092
+RFS,410,Rheumatology Service,1255
+RFS,502,Gynaecology Service,6033
+RFS,999,Total,56034
+RFS,X02,Other - Medical Services,3222
+RFS,X04,Other - Paediatric Services,5295
+RFS,X05,Other - Surgical Services,8529
+RFS,X06,Other - Other Services,27
+RGM,170,Cardiothoracic Surgery Service,483
+RGM,320,Cardiology Service,1413
+RGM,340,Respiratory Medicine Service,5059
+RGM,999,Total,6955
+RGN,100,General Surgery Service,11616
+RGN,101,Urology Service,9442
+RGN,110,Trauma and Orthopaedic Service,10579
+RGN,120,Ear Nose and Throat Service,10892
+RGN,130,Ophthalmology Service,15705
+RGN,140,Oral Surgery Service,3414
+RGN,160,Plastic Surgery Service,1880
+RGN,300,General Internal Medicine Service,53
+RGN,301,Gastroenterology Service,9179
+RGN,320,Cardiology Service,8117
+RGN,330,Dermatology Service,9413
+RGN,340,Respiratory Medicine Service,5166
+RGN,400,Neurology Service,4052
+RGN,410,Rheumatology Service,2552
+RGN,430,Elderly Medicine Service,2253
+RGN,502,Gynaecology Service,13805
+RGN,999,Total,145619
+RGN,X02,Other - Medical Services,16319
+RGN,X03,Other - Mental Health Services,2
+RGN,X04,Other - Paediatric Services,2394
+RGN,X05,Other - Surgical Services,7435
+RGN,X06,Other - Other Services,1351
+RGP,100,General Surgery Service,2952
+RGP,101,Urology Service,1407
+RGP,110,Trauma and Orthopaedic Service,3566
+RGP,120,Ear Nose and Throat Service,4881
+RGP,130,Ophthalmology Service,4604
+RGP,140,Oral Surgery Service,1465
+RGP,160,Plastic Surgery Service,136
+RGP,300,General Internal Medicine Service,294
+RGP,301,Gastroenterology Service,828
+RGP,320,Cardiology Service,1143
+RGP,330,Dermatology Service,3653
+RGP,340,Respiratory Medicine Service,1959
+RGP,400,Neurology Service,1521
+RGP,410,Rheumatology Service,1866
+RGP,502,Gynaecology Service,2398
+RGP,999,Total,44679
+RGP,X02,Other - Medical Services,2030
+RGP,X04,Other - Paediatric Services,5321
+RGP,X05,Other - Surgical Services,4655
+RGR,100,General Surgery Service,1732
+RGR,101,Urology Service,2604
+RGR,110,Trauma and Orthopaedic Service,3867
+RGR,120,Ear Nose and Throat Service,4659
+RGR,130,Ophthalmology Service,3988
+RGR,160,Plastic Surgery Service,464
+RGR,300,General Internal Medicine Service,483
+RGR,301,Gastroenterology Service,1744
+RGR,320,Cardiology Service,2583
+RGR,330,Dermatology Service,4857
+RGR,340,Respiratory Medicine Service,1119
+RGR,400,Neurology Service,1568
+RGR,410,Rheumatology Service,1650
+RGR,430,Elderly Medicine Service,59
+RGR,502,Gynaecology Service,5637
+RGR,999,Total,50910
+RGR,X02,Other - Medical Services,3560
+RGR,X03,Other - Mental Health Services,7
+RGR,X04,Other - Paediatric Services,2300
+RGR,X05,Other - Surgical Services,7032
+RGR,X06,Other - Other Services,997
+RGT,100,General Surgery Service,983
+RGT,101,Urology Service,5288
+RGT,110,Trauma and Orthopaedic Service,4709
+RGT,120,Ear Nose and Throat Service,6698
+RGT,130,Ophthalmology Service,6291
+RGT,140,Oral Surgery Service,3831
+RGT,150,Neurosurgical Service,2548
+RGT,160,Plastic Surgery Service,4284
+RGT,300,General Internal Medicine Service,527
+RGT,301,Gastroenterology Service,5106
+RGT,320,Cardiology Service,3996
+RGT,330,Dermatology Service,11284
+RGT,340,Respiratory Medicine Service,2934
+RGT,400,Neurology Service,3479
+RGT,410,Rheumatology Service,3709
+RGT,430,Elderly Medicine Service,158
+RGT,502,Gynaecology Service,5975
+RGT,999,Total,126110
+RGT,X02,Other - Medical Services,24725
+RGT,X03,Other - Mental Health Services,53
+RGT,X04,Other - Paediatric Services,8895
+RGT,X05,Other - Surgical Services,15526
+RGT,X06,Other - Other Services,5111
+RH5,100,General Surgery Service,958
+RH5,101,Urology Service,4604
+RH5,110,Trauma and Orthopaedic Service,15182
+RH5,120,Ear Nose and Throat Service,9270
+RH5,130,Ophthalmology Service,9060
+RH5,140,Oral Surgery Service,4204
+RH5,160,Plastic Surgery Service,242
+RH5,170,Cardiothoracic Surgery Service,56
+RH5,300,General Internal Medicine Service,205
+RH5,301,Gastroenterology Service,3515
+RH5,320,Cardiology Service,6658
+RH5,330,Dermatology Service,7104
+RH5,340,Respiratory Medicine Service,3773
+RH5,400,Neurology Service,3197
+RH5,410,Rheumatology Service,2181
+RH5,430,Elderly Medicine Service,1302
+RH5,502,Gynaecology Service,6507
+RH5,999,Total,103991
+RH5,X02,Other - Medical Services,6257
+RH5,X04,Other - Paediatric Services,4341
+RH5,X05,Other - Surgical Services,13146
+RH5,X06,Other - Other Services,2229
+RH8,100,General Surgery Service,724
+RH8,101,Urology Service,5749
+RH8,110,Trauma and Orthopaedic Service,10104
+RH8,120,Ear Nose and Throat Service,9114
+RH8,130,Ophthalmology Service,15791
+RH8,140,Oral Surgery Service,5890
+RH8,160,Plastic Surgery Service,3336
+RH8,170,Cardiothoracic Surgery Service,1
+RH8,300,General Internal Medicine Service,641
+RH8,301,Gastroenterology Service,3601
+RH8,320,Cardiology Service,8686
+RH8,330,Dermatology Service,13056
+RH8,340,Respiratory Medicine Service,4127
+RH8,400,Neurology Service,4054
+RH8,410,Rheumatology Service,3598
+RH8,430,Elderly Medicine Service,1590
+RH8,502,Gynaecology Service,9396
+RH8,999,Total,140688
+RH8,X02,Other - Medical Services,21727
+RH8,X04,Other - Paediatric Services,3083
+RH8,X05,Other - Surgical Services,13959
+RH8,X06,Other - Other Services,2461
+RHM,100,General Surgery Service,1488
+RHM,101,Urology Service,5533
+RHM,110,Trauma and Orthopaedic Service,6511
+RHM,120,Ear Nose and Throat Service,4330
+RHM,130,Ophthalmology Service,13607
+RHM,140,Oral Surgery Service,3979
+RHM,150,Neurosurgical Service,2475
+RHM,170,Cardiothoracic Surgery Service,742
+RHM,300,General Internal Medicine Service,426
+RHM,301,Gastroenterology Service,3769
+RHM,320,Cardiology Service,3725
+RHM,330,Dermatology Service,12737
+RHM,340,Respiratory Medicine Service,3273
+RHM,400,Neurology Service,14153
+RHM,410,Rheumatology Service,2704
+RHM,430,Elderly Medicine Service,919
+RHM,502,Gynaecology Service,7427
+RHM,999,Total,142838
+RHM,X02,Other - Medical Services,19854
+RHM,X03,Other - Mental Health Services,1
+RHM,X04,Other - Paediatric Services,17998
+RHM,X05,Other - Surgical Services,13953
+RHM,X06,Other - Other Services,3234
+RHQ,100,General Surgery Service,1458
+RHQ,101,Urology Service,8171
+RHQ,110,Trauma and Orthopaedic Service,8773
+RHQ,120,Ear Nose and Throat Service,9567
+RHQ,130,Ophthalmology Service,11648
+RHQ,140,Oral Surgery Service,4904
+RHQ,150,Neurosurgical Service,3588
+RHQ,160,Plastic Surgery Service,5545
+RHQ,170,Cardiothoracic Surgery Service,993
+RHQ,300,General Internal Medicine Service,24
+RHQ,301,Gastroenterology Service,6625
+RHQ,320,Cardiology Service,7362
+RHQ,330,Dermatology Service,9662
+RHQ,340,Respiratory Medicine Service,4900
+RHQ,400,Neurology Service,11792
+RHQ,410,Rheumatology Service,3442
+RHQ,430,Elderly Medicine Service,452
+RHQ,502,Gynaecology Service,16932
+RHQ,999,Total,182694
+RHQ,X02,Other - Medical Services,35525
+RHQ,X05,Other - Surgical Services,24546
+RHQ,X06,Other - Other Services,6785
+RHU,100,General Surgery Service,16513
+RHU,101,Urology Service,4237
+RHU,110,Trauma and Orthopaedic Service,6708
+RHU,120,Ear Nose and Throat Service,13358
+RHU,130,Ophthalmology Service,12402
+RHU,140,Oral Surgery Service,3908
+RHU,160,Plastic Surgery Service,742
+RHU,300,General Internal Medicine Service,1
+RHU,301,Gastroenterology Service,2904
+RHU,320,Cardiology Service,6477
+RHU,330,Dermatology Service,13778
+RHU,340,Respiratory Medicine Service,4332
+RHU,410,Rheumatology Service,3757
+RHU,430,Elderly Medicine Service,638
+RHU,502,Gynaecology Service,8390
+RHU,999,Total,114055
+RHU,X02,Other - Medical Services,5820
+RHU,X04,Other - Paediatric Services,3251
+RHU,X05,Other - Surgical Services,1210
+RHU,X06,Other - Other Services,5629
+RHW,100,General Surgery Service,1805
+RHW,101,Urology Service,2179
+RHW,110,Trauma and Orthopaedic Service,3043
+RHW,120,Ear Nose and Throat Service,2940
+RHW,130,Ophthalmology Service,4052
+RHW,140,Oral Surgery Service,1097
+RHW,160,Plastic Surgery Service,237
+RHW,301,Gastroenterology Service,1241
+RHW,320,Cardiology Service,2191
+RHW,330,Dermatology Service,2173
+RHW,340,Respiratory Medicine Service,2800
+RHW,400,Neurology Service,663
+RHW,410,Rheumatology Service,510
+RHW,502,Gynaecology Service,1903
+RHW,999,Total,32922
+RHW,X02,Other - Medical Services,3306
+RHW,X04,Other - Paediatric Services,2301
+RHW,X06,Other - Other Services,481
+RJ1,100,General Surgery Service,873
+RJ1,101,Urology Service,6642
+RJ1,110,Trauma and Orthopaedic Service,7333
+RJ1,120,Ear Nose and Throat Service,16935
+RJ1,130,Ophthalmology Service,6541
+RJ1,140,Oral Surgery Service,15902
+RJ1,150,Neurosurgical Service,6
+RJ1,160,Plastic Surgery Service,4591
+RJ1,170,Cardiothoracic Surgery Service,136
+RJ1,300,General Internal Medicine Service,910
+RJ1,301,Gastroenterology Service,6368
+RJ1,320,Cardiology Service,10981
+RJ1,330,Dermatology Service,19855
+RJ1,340,Respiratory Medicine Service,15588
+RJ1,400,Neurology Service,4134
+RJ1,410,Rheumatology Service,1934
+RJ1,430,Elderly Medicine Service,2804
+RJ1,502,Gynaecology Service,7259
+RJ1,999,Total,217428
+RJ1,X02,Other - Medical Services,37367
+RJ1,X03,Other - Mental Health Services,7
+RJ1,X04,Other - Paediatric Services,23834
+RJ1,X05,Other - Surgical Services,24888
+RJ1,X06,Other - Other Services,2540
+RJ2,100,General Surgery Service,14764
+RJ2,101,Urology Service,3573
+RJ2,110,Trauma and Orthopaedic Service,8583
+RJ2,120,Ear Nose and Throat Service,21683
+RJ2,160,Plastic Surgery Service,24
+RJ2,300,General Internal Medicine Service,3296
+RJ2,301,Gastroenterology Service,4592
+RJ2,320,Cardiology Service,5209
+RJ2,330,Dermatology Service,11000
+RJ2,340,Respiratory Medicine Service,4023
+RJ2,400,Neurology Service,4558
+RJ2,410,Rheumatology Service,2518
+RJ2,430,Elderly Medicine Service,936
+RJ2,502,Gynaecology Service,12997
+RJ2,999,Total,113397
+RJ2,X02,Other - Medical Services,5362
+RJ2,X04,Other - Paediatric Services,7704
+RJ2,X05,Other - Surgical Services,2491
+RJ2,X06,Other - Other Services,84
+RJ6,100,General Surgery Service,2622
+RJ6,101,Urology Service,4583
+RJ6,110,Trauma and Orthopaedic Service,7210
+RJ6,120,Ear Nose and Throat Service,3468
+RJ6,140,Oral Surgery Service,2492
+RJ6,160,Plastic Surgery Service,81
+RJ6,300,General Internal Medicine Service,87
+RJ6,301,Gastroenterology Service,3988
+RJ6,320,Cardiology Service,4187
+RJ6,330,Dermatology Service,6926
+RJ6,340,Respiratory Medicine Service,5541
+RJ6,400,Neurology Service,2508
+RJ6,410,Rheumatology Service,2479
+RJ6,430,Elderly Medicine Service,581
+RJ6,502,Gynaecology Service,5536
+RJ6,999,Total,78627
+RJ6,X02,Other - Medical Services,9673
+RJ6,X04,Other - Paediatric Services,860
+RJ6,X05,Other - Surgical Services,15804
+RJ6,X06,Other - Other Services,1
+RJ7,100,General Surgery Service,1231
+RJ7,101,Urology Service,5806
+RJ7,110,Trauma and Orthopaedic Service,7219
+RJ7,120,Ear Nose and Throat Service,8582
+RJ7,130,Ophthalmology Service,330
+RJ7,140,Oral Surgery Service,3727
+RJ7,150,Neurosurgical Service,4230
+RJ7,160,Plastic Surgery Service,3452
+RJ7,170,Cardiothoracic Surgery Service,827
+RJ7,300,General Internal Medicine Service,612
+RJ7,301,Gastroenterology Service,4702
+RJ7,320,Cardiology Service,9587
+RJ7,330,Dermatology Service,14260
+RJ7,340,Respiratory Medicine Service,6745
+RJ7,400,Neurology Service,8256
+RJ7,410,Rheumatology Service,2824
+RJ7,430,Elderly Medicine Service,367
+RJ7,502,Gynaecology Service,6673
+RJ7,999,Total,139797
+RJ7,X02,Other - Medical Services,27380
+RJ7,X04,Other - Paediatric Services,5426
+RJ7,X05,Other - Surgical Services,13494
+RJ7,X06,Other - Other Services,4067
+RJ8,110,Trauma and Orthopaedic Service,518
+RJ8,999,Total,2301
+RJ8,X02,Other - Medical Services,1783
+RJC,100,General Surgery Service,1012
+RJC,101,Urology Service,1737
+RJC,110,Trauma and Orthopaedic Service,4690
+RJC,120,Ear Nose and Throat Service,5505
+RJC,130,Ophthalmology Service,6810
+RJC,140,Oral Surgery Service,1821
+RJC,160,Plastic Surgery Service,348
+RJC,300,General Internal Medicine Service,364
+RJC,301,Gastroenterology Service,1053
+RJC,320,Cardiology Service,1797
+RJC,330,Dermatology Service,6662
+RJC,340,Respiratory Medicine Service,1481
+RJC,410,Rheumatology Service,1402
+RJC,430,Elderly Medicine Service,295
+RJC,502,Gynaecology Service,3980
+RJC,999,Total,50000
+RJC,X02,Other - Medical Services,4336
+RJC,X03,Other - Mental Health Services,1
+RJC,X04,Other - Paediatric Services,456
+RJC,X05,Other - Surgical Services,5566
+RJC,X06,Other - Other Services,684
+RJE,100,General Surgery Service,22401
+RJE,101,Urology Service,8216
+RJE,110,Trauma and Orthopaedic Service,5831
+RJE,120,Ear Nose and Throat Service,5366
+RJE,130,Ophthalmology Service,7157
+RJE,140,Oral Surgery Service,4825
+RJE,150,Neurosurgical Service,1196
+RJE,160,Plastic Surgery Service,2717
+RJE,170,Cardiothoracic Surgery Service,373
+RJE,301,Gastroenterology Service,7684
+RJE,320,Cardiology Service,16691
+RJE,330,Dermatology Service,8298
+RJE,340,Respiratory Medicine Service,14189
+RJE,400,Neurology Service,10324
+RJE,410,Rheumatology Service,11
+RJE,430,Elderly Medicine Service,168
+RJE,502,Gynaecology Service,8306
+RJE,999,Total,151799
+RJE,X02,Other - Medical Services,18954
+RJE,X03,Other - Mental Health Services,7
+RJE,X04,Other - Paediatric Services,6723
+RJE,X05,Other - Surgical Services,29
+RJE,X06,Other - Other Services,2333
+RJL,100,General Surgery Service,8200
+RJL,101,Urology Service,6384
+RJL,110,Trauma and Orthopaedic Service,5640
+RJL,120,Ear Nose and Throat Service,10697
+RJL,130,Ophthalmology Service,8869
+RJL,140,Oral Surgery Service,2221
+RJL,150,Neurosurgical Service,1
+RJL,170,Cardiothoracic Surgery Service,1
+RJL,300,General Internal Medicine Service,147
+RJL,301,Gastroenterology Service,4117
+RJL,320,Cardiology Service,5773
+RJL,330,Dermatology Service,2
+RJL,340,Respiratory Medicine Service,3743
+RJL,400,Neurology Service,5
+RJL,410,Rheumatology Service,1748
+RJL,430,Elderly Medicine Service,868
+RJL,502,Gynaecology Service,11296
+RJL,999,Total,85279
+RJL,X02,Other - Medical Services,9687
+RJL,X04,Other - Paediatric Services,824
+RJL,X05,Other - Surgical Services,4001
+RJL,X06,Other - Other Services,1055
+RJN,100,General Surgery Service,2263
+RJN,101,Urology Service,1676
+RJN,110,Trauma and Orthopaedic Service,2403
+RJN,120,Ear Nose and Throat Service,1581
+RJN,130,Ophthalmology Service,4710
+RJN,160,Plastic Surgery Service,77
+RJN,300,General Internal Medicine Service,174
+RJN,301,Gastroenterology Service,2102
+RJN,320,Cardiology Service,1088
+RJN,340,Respiratory Medicine Service,934
+RJN,430,Elderly Medicine Service,146
+RJN,502,Gynaecology Service,3204
+RJN,999,Total,26829
+RJN,X02,Other - Medical Services,1385
+RJN,X04,Other - Paediatric Services,303
+RJN,X05,Other - Surgical Services,4783
+RJR,100,General Surgery Service,1210
+RJR,101,Urology Service,2391
+RJR,110,Trauma and Orthopaedic Service,3424
+RJR,120,Ear Nose and Throat Service,6566
+RJR,130,Ophthalmology Service,8908
+RJR,140,Oral Surgery Service,1750
+RJR,160,Plastic Surgery Service,1208
+RJR,300,General Internal Medicine Service,332
+RJR,301,Gastroenterology Service,1565
+RJR,320,Cardiology Service,2565
+RJR,330,Dermatology Service,4299
+RJR,340,Respiratory Medicine Service,4050
+RJR,410,Rheumatology Service,1569
+RJR,430,Elderly Medicine Service,2145
+RJR,502,Gynaecology Service,5001
+RJR,999,Total,64225
+RJR,X02,Other - Medical Services,5619
+RJR,X05,Other - Surgical Services,10961
+RJR,X06,Other - Other Services,662
+RJZ,100,General Surgery Service,2905
+RJZ,101,Urology Service,7240
+RJZ,110,Trauma and Orthopaedic Service,4687
+RJZ,120,Ear Nose and Throat Service,2152
+RJZ,130,Ophthalmology Service,23460
+RJZ,140,Oral Surgery Service,22626
+RJZ,150,Neurosurgical Service,4225
+RJZ,160,Plastic Surgery Service,16
+RJZ,170,Cardiothoracic Surgery Service,126
+RJZ,300,General Internal Medicine Service,1322
+RJZ,301,Gastroenterology Service,5939
+RJZ,320,Cardiology Service,6825
+RJZ,330,Dermatology Service,8894
+RJZ,340,Respiratory Medicine Service,5697
+RJZ,400,Neurology Service,6095
+RJZ,410,Rheumatology Service,4623
+RJZ,430,Elderly Medicine Service,1398
+RJZ,502,Gynaecology Service,19195
+RJZ,999,Total,178977
+RJZ,X02,Other - Medical Services,17111
+RJZ,X03,Other - Mental Health Services,16
+RJZ,X04,Other - Paediatric Services,9882
+RJZ,X05,Other - Surgical Services,24050
+RJZ,X06,Other - Other Services,493
+RK5,100,General Surgery Service,11255
+RK5,101,Urology Service,4304
+RK5,110,Trauma and Orthopaedic Service,3592
+RK5,120,Ear Nose and Throat Service,7055
+RK5,130,Ophthalmology Service,6036
+RK5,140,Oral Surgery Service,1297
+RK5,160,Plastic Surgery Service,264
+RK5,301,Gastroenterology Service,5460
+RK5,320,Cardiology Service,3648
+RK5,330,Dermatology Service,4584
+RK5,340,Respiratory Medicine Service,4779
+RK5,410,Rheumatology Service,1188
+RK5,430,Elderly Medicine Service,717
+RK5,502,Gynaecology Service,5788
+RK5,999,Total,67712
+RK5,X02,Other - Medical Services,4136
+RK5,X04,Other - Paediatric Services,3444
+RK5,X05,Other - Surgical Services,165
+RK9,100,General Surgery Service,77
+RK9,101,Urology Service,7517
+RK9,110,Trauma and Orthopaedic Service,4246
+RK9,120,Ear Nose and Throat Service,10258
+RK9,130,Ophthalmology Service,9232
+RK9,150,Neurosurgical Service,3570
+RK9,160,Plastic Surgery Service,8347
+RK9,170,Cardiothoracic Surgery Service,479
+RK9,300,General Internal Medicine Service,417
+RK9,301,Gastroenterology Service,2714
+RK9,320,Cardiology Service,5280
+RK9,330,Dermatology Service,7918
+RK9,340,Respiratory Medicine Service,7536
+RK9,400,Neurology Service,3538
+RK9,410,Rheumatology Service,1695
+RK9,430,Elderly Medicine Service,88
+RK9,502,Gynaecology Service,6133
+RK9,999,Total,120362
+RK9,X02,Other - Medical Services,12456
+RK9,X04,Other - Paediatric Services,3139
+RK9,X05,Other - Surgical Services,22338
+RK9,X06,Other - Other Services,3384
+RKB,100,General Surgery Service,6812
+RKB,101,Urology Service,2864
+RKB,110,Trauma and Orthopaedic Service,7651
+RKB,120,Ear Nose and Throat Service,5469
+RKB,130,Ophthalmology Service,5469
+RKB,140,Oral Surgery Service,3978
+RKB,150,Neurosurgical Service,2944
+RKB,160,Plastic Surgery Service,883
+RKB,170,Cardiothoracic Surgery Service,383
+RKB,300,General Internal Medicine Service,1200
+RKB,301,Gastroenterology Service,3582
+RKB,320,Cardiology Service,4458
+RKB,330,Dermatology Service,13013
+RKB,340,Respiratory Medicine Service,2740
+RKB,400,Neurology Service,5373
+RKB,410,Rheumatology Service,2107
+RKB,430,Elderly Medicine Service,435
+RKB,502,Gynaecology Service,7126
+RKB,999,Total,93028
+RKB,X02,Other - Medical Services,13085
+RKB,X04,Other - Paediatric Services,2109
+RKB,X06,Other - Other Services,1347
+RKE,100,General Surgery Service,10495
+RKE,101,Urology Service,5311
+RKE,110,Trauma and Orthopaedic Service,6506
+RKE,120,Ear Nose and Throat Service,2914
+RKE,130,Ophthalmology Service,2780
+RKE,140,Oral Surgery Service,368
+RKE,160,Plastic Surgery Service,88
+RKE,300,General Internal Medicine Service,210
+RKE,301,Gastroenterology Service,4753
+RKE,320,Cardiology Service,2734
+RKE,330,Dermatology Service,4318
+RKE,340,Respiratory Medicine Service,4116
+RKE,400,Neurology Service,1402
+RKE,410,Rheumatology Service,1697
+RKE,430,Elderly Medicine Service,435
+RKE,502,Gynaecology Service,7317
+RKE,999,Total,65390
+RKE,X02,Other - Medical Services,9938
+RKE,X04,Other - Paediatric Services,8
+RKL,110,Trauma and Orthopaedic Service,1408
+RKL,999,Total,1659
+RKL,X04,Other - Paediatric Services,251
+RL1,100,General Surgery Service,2
+RL1,110,Trauma and Orthopaedic Service,13490
+RL1,300,General Internal Medicine Service,9867
+RL1,400,Neurology Service,901
+RL1,410,Rheumatology Service,2861
+RL1,430,Elderly Medicine Service,71
+RL1,999,Total,29434
+RL1,X02,Other - Medical Services,248
+RL1,X06,Other - Other Services,1994
+RL4,100,General Surgery Service,17711
+RL4,101,Urology Service,14021
+RL4,110,Trauma and Orthopaedic Service,16326
+RL4,120,Ear Nose and Throat Service,10722
+RL4,130,Ophthalmology Service,20392
+RL4,140,Oral Surgery Service,5548
+RL4,160,Plastic Surgery Service,472
+RL4,300,General Internal Medicine Service,107
+RL4,301,Gastroenterology Service,9020
+RL4,320,Cardiology Service,9236
+RL4,330,Dermatology Service,4701
+RL4,340,Respiratory Medicine Service,5576
+RL4,400,Neurology Service,7622
+RL4,410,Rheumatology Service,7549
+RL4,430,Elderly Medicine Service,578
+RL4,502,Gynaecology Service,14191
+RL4,999,Total,165202
+RL4,X02,Other - Medical Services,15542
+RL4,X04,Other - Paediatric Services,3797
+RL4,X05,Other - Surgical Services,1862
+RL4,X06,Other - Other Services,229
+RLQ,100,General Surgery Service,1107
+RLQ,101,Urology Service,2829
+RLQ,110,Trauma and Orthopaedic Service,3088
+RLQ,120,Ear Nose and Throat Service,3549
+RLQ,130,Ophthalmology Service,6703
+RLQ,140,Oral Surgery Service,696
+RLQ,160,Plastic Surgery Service,336
+RLQ,170,Cardiothoracic Surgery Service,41
+RLQ,300,General Internal Medicine Service,24
+RLQ,301,Gastroenterology Service,2093
+RLQ,320,Cardiology Service,2281
+RLQ,330,Dermatology Service,3246
+RLQ,340,Respiratory Medicine Service,2847
+RLQ,400,Neurology Service,1233
+RLQ,410,Rheumatology Service,1304
+RLQ,430,Elderly Medicine Service,249
+RLQ,502,Gynaecology Service,4125
+RLQ,999,Total,46944
+RLQ,X02,Other - Medical Services,4558
+RLQ,X04,Other - Paediatric Services,746
+RLQ,X05,Other - Surgical Services,5889
+RLT,100,General Surgery Service,1861
+RLT,101,Urology Service,2018
+RLT,110,Trauma and Orthopaedic Service,2623
+RLT,120,Ear Nose and Throat Service,2076
+RLT,130,Ophthalmology Service,1960
+RLT,140,Oral Surgery Service,315
+RLT,160,Plastic Surgery Service,544
+RLT,300,General Internal Medicine Service,2445
+RLT,301,Gastroenterology Service,1282
+RLT,320,Cardiology Service,2353
+RLT,340,Respiratory Medicine Service,782
+RLT,410,Rheumatology Service,1402
+RLT,430,Elderly Medicine Service,244
+RLT,502,Gynaecology Service,2070
+RLT,999,Total,29950
+RLT,X02,Other - Medical Services,2201
+RLT,X04,Other - Paediatric Services,1879
+RLT,X05,Other - Surgical Services,3042
+RLT,X06,Other - Other Services,853
+RM1,100,General Surgery Service,15547
+RM1,101,Urology Service,8604
+RM1,110,Trauma and Orthopaedic Service,9720
+RM1,120,Ear Nose and Throat Service,8398
+RM1,130,Ophthalmology Service,9969
+RM1,140,Oral Surgery Service,3639
+RM1,160,Plastic Surgery Service,1453
+RM1,301,Gastroenterology Service,9545
+RM1,320,Cardiology Service,5493
+RM1,330,Dermatology Service,12149
+RM1,340,Respiratory Medicine Service,3293
+RM1,400,Neurology Service,5191
+RM1,410,Rheumatology Service,3212
+RM1,430,Elderly Medicine Service,250
+RM1,502,Gynaecology Service,10163
+RM1,999,Total,136450
+RM1,X02,Other - Medical Services,13666
+RM1,X04,Other - Paediatric Services,9952
+RM1,X05,Other - Surgical Services,2182
+RM1,X06,Other - Other Services,4024
+RM3,100,General Surgery Service,4678
+RM3,101,Urology Service,8314
+RM3,110,Trauma and Orthopaedic Service,21621
+RM3,120,Ear Nose and Throat Service,12267
+RM3,130,Ophthalmology Service,7005
+RM3,140,Oral Surgery Service,2121
+RM3,150,Neurosurgical Service,6640
+RM3,160,Plastic Surgery Service,863
+RM3,170,Cardiothoracic Surgery Service,18
+RM3,300,General Internal Medicine Service,128
+RM3,301,Gastroenterology Service,13105
+RM3,320,Cardiology Service,7267
+RM3,330,Dermatology Service,24558
+RM3,340,Respiratory Medicine Service,5811
+RM3,400,Neurology Service,20067
+RM3,410,Rheumatology Service,3983
+RM3,430,Elderly Medicine Service,961
+RM3,502,Gynaecology Service,12500
+RM3,999,Total,183209
+RM3,X02,Other - Medical Services,10978
+RM3,X04,Other - Paediatric Services,8590
+RM3,X05,Other - Surgical Services,11598
+RM3,X06,Other - Other Services,136
+RMC,100,General Surgery Service,8696
+RMC,101,Urology Service,3374
+RMC,110,Trauma and Orthopaedic Service,5088
+RMC,120,Ear Nose and Throat Service,5953
+RMC,130,Ophthalmology Service,12644
+RMC,140,Oral Surgery Service,2219
+RMC,160,Plastic Surgery Service,312
+RMC,170,Cardiothoracic Surgery Service,44
+RMC,300,General Internal Medicine Service,46
+RMC,301,Gastroenterology Service,3037
+RMC,320,Cardiology Service,2875
+RMC,330,Dermatology Service,5199
+RMC,340,Respiratory Medicine Service,2298
+RMC,400,Neurology Service,27
+RMC,410,Rheumatology Service,1940
+RMC,430,Elderly Medicine Service,875
+RMC,502,Gynaecology Service,4160
+RMC,999,Total,64736
+RMC,X02,Other - Medical Services,4829
+RMC,X04,Other - Paediatric Services,213
+RMC,X05,Other - Surgical Services,842
+RMC,X06,Other - Other Services,65
+RMP,100,General Surgery Service,1627
+RMP,101,Urology Service,3593
+RMP,110,Trauma and Orthopaedic Service,4275
+RMP,120,Ear Nose and Throat Service,4609
+RMP,130,Ophthalmology Service,143
+RMP,140,Oral Surgery Service,1927
+RMP,170,Cardiothoracic Surgery Service,21
+RMP,300,General Internal Medicine Service,161
+RMP,301,Gastroenterology Service,1999
+RMP,320,Cardiology Service,3031
+RMP,330,Dermatology Service,1865
+RMP,340,Respiratory Medicine Service,1559
+RMP,410,Rheumatology Service,966
+RMP,430,Elderly Medicine Service,43
+RMP,502,Gynaecology Service,5074
+RMP,999,Total,43338
+RMP,X02,Other - Medical Services,2229
+RMP,X04,Other - Paediatric Services,3352
+RMP,X05,Other - Surgical Services,6864
+RN3,100,General Surgery Service,4174
+RN3,101,Urology Service,3142
+RN3,110,Trauma and Orthopaedic Service,4199
+RN3,120,Ear Nose and Throat Service,5900
+RN3,130,Ophthalmology Service,4605
+RN3,140,Oral Surgery Service,3159
+RN3,160,Plastic Surgery Service,916
+RN3,300,General Internal Medicine Service,3
+RN3,301,Gastroenterology Service,6334
+RN3,320,Cardiology Service,2304
+RN3,330,Dermatology Service,8655
+RN3,340,Respiratory Medicine Service,1602
+RN3,400,Neurology Service,2217
+RN3,410,Rheumatology Service,1841
+RN3,430,Elderly Medicine Service,324
+RN3,502,Gynaecology Service,5943
+RN3,999,Total,69238
+RN3,X02,Other - Medical Services,5398
+RN3,X04,Other - Paediatric Services,1994
+RN3,X05,Other - Surgical Services,3516
+RN3,X06,Other - Other Services,3012
+RN5,100,General Surgery Service,5144
+RN5,101,Urology Service,6502
+RN5,110,Trauma and Orthopaedic Service,13658
+RN5,120,Ear Nose and Throat Service,9742
+RN5,130,Ophthalmology Service,9710
+RN5,140,Oral Surgery Service,3154
+RN5,170,Cardiothoracic Surgery Service,16
+RN5,300,General Internal Medicine Service,3084
+RN5,301,Gastroenterology Service,7349
+RN5,320,Cardiology Service,7373
+RN5,330,Dermatology Service,10196
+RN5,340,Respiratory Medicine Service,4342
+RN5,400,Neurology Service,4469
+RN5,410,Rheumatology Service,3723
+RN5,430,Elderly Medicine Service,871
+RN5,502,Gynaecology Service,13500
+RN5,999,Total,154565
+RN5,X02,Other - Medical Services,27710
+RN5,X04,Other - Paediatric Services,7409
+RN5,X05,Other - Surgical Services,15546
+RN5,X06,Other - Other Services,1067
+RN7,100,General Surgery Service,8836
+RN7,101,Urology Service,4388
+RN7,110,Trauma and Orthopaedic Service,3663
+RN7,300,General Internal Medicine Service,2951
+RN7,301,Gastroenterology Service,2936
+RN7,320,Cardiology Service,3287
+RN7,340,Respiratory Medicine Service,1300
+RN7,400,Neurology Service,2072
+RN7,430,Elderly Medicine Service,401
+RN7,502,Gynaecology Service,4997
+RN7,999,Total,41527
+RN7,X02,Other - Medical Services,1129
+RN7,X04,Other - Paediatric Services,4477
+RN7,X05,Other - Surgical Services,1008
+RN7,X06,Other - Other Services,82
+RNA,100,General Surgery Service,3499
+RNA,101,Urology Service,4529
+RNA,110,Trauma and Orthopaedic Service,6424
+RNA,120,Ear Nose and Throat Service,7222
+RNA,130,Ophthalmology Service,5207
+RNA,140,Oral Surgery Service,1976
+RNA,160,Plastic Surgery Service,1512
+RNA,300,General Internal Medicine Service,44
+RNA,301,Gastroenterology Service,3342
+RNA,320,Cardiology Service,4236
+RNA,330,Dermatology Service,7155
+RNA,340,Respiratory Medicine Service,2438
+RNA,400,Neurology Service,2082
+RNA,410,Rheumatology Service,2172
+RNA,430,Elderly Medicine Service,587
+RNA,502,Gynaecology Service,6206
+RNA,999,Total,81596
+RNA,X02,Other - Medical Services,8747
+RNA,X04,Other - Paediatric Services,4521
+RNA,X05,Other - Surgical Services,6868
+RNA,X06,Other - Other Services,2829
+RNN,100,General Surgery Service,846
+RNN,101,Urology Service,4004
+RNN,110,Trauma and Orthopaedic Service,3129
+RNN,120,Ear Nose and Throat Service,6567
+RNN,130,Ophthalmology Service,6518
+RNN,140,Oral Surgery Service,2630
+RNN,300,General Internal Medicine Service,290
+RNN,301,Gastroenterology Service,1724
+RNN,320,Cardiology Service,4170
+RNN,330,Dermatology Service,6462
+RNN,340,Respiratory Medicine Service,1970
+RNN,400,Neurology Service,2593
+RNN,410,Rheumatology Service,2219
+RNN,430,Elderly Medicine Service,296
+RNN,502,Gynaecology Service,5416
+RNN,999,Total,77343
+RNN,X02,Other - Medical Services,4159
+RNN,X04,Other - Paediatric Services,2313
+RNN,X05,Other - Surgical Services,10245
+RNN,X06,Other - Other Services,11792
+RNQ,100,General Surgery Service,1646
+RNQ,101,Urology Service,2600
+RNQ,110,Trauma and Orthopaedic Service,2662
+RNQ,120,Ear Nose and Throat Service,5808
+RNQ,130,Ophthalmology Service,6886
+RNQ,140,Oral Surgery Service,1724
+RNQ,160,Plastic Surgery Service,107
+RNQ,300,General Internal Medicine Service,1
+RNQ,301,Gastroenterology Service,1318
+RNQ,320,Cardiology Service,3020
+RNQ,330,Dermatology Service,5034
+RNQ,340,Respiratory Medicine Service,2094
+RNQ,400,Neurology Service,2059
+RNQ,410,Rheumatology Service,2443
+RNQ,430,Elderly Medicine Service,704
+RNQ,502,Gynaecology Service,4677
+RNQ,999,Total,58140
+RNQ,X02,Other - Medical Services,7378
+RNQ,X04,Other - Paediatric Services,1309
+RNQ,X05,Other - Surgical Services,6343
+RNQ,X06,Other - Other Services,327
+RNS,100,General Surgery Service,8544
+RNS,101,Urology Service,4113
+RNS,110,Trauma and Orthopaedic Service,4066
+RNS,120,Ear Nose and Throat Service,5200
+RNS,130,Ophthalmology Service,5525
+RNS,140,Oral Surgery Service,2584
+RNS,150,Neurosurgical Service,50
+RNS,160,Plastic Surgery Service,364
+RNS,170,Cardiothoracic Surgery Service,109
+RNS,300,General Internal Medicine Service,590
+RNS,301,Gastroenterology Service,4916
+RNS,320,Cardiology Service,3682
+RNS,330,Dermatology Service,7847
+RNS,340,Respiratory Medicine Service,3973
+RNS,400,Neurology Service,2559
+RNS,410,Rheumatology Service,2220
+RNS,430,Elderly Medicine Service,430
+RNS,502,Gynaecology Service,6897
+RNS,999,Total,72850
+RNS,X02,Other - Medical Services,6100
+RNS,X04,Other - Paediatric Services,1181
+RNS,X05,Other - Surgical Services,1077
+RNS,X06,Other - Other Services,823
+RNZ,100,General Surgery Service,1059
+RNZ,101,Urology Service,2889
+RNZ,110,Trauma and Orthopaedic Service,5652
+RNZ,120,Ear Nose and Throat Service,4888
+RNZ,130,Ophthalmology Service,4052
+RNZ,140,Oral Surgery Service,3074
+RNZ,160,Plastic Surgery Service,3797
+RNZ,300,General Internal Medicine Service,10
+RNZ,301,Gastroenterology Service,1418
+RNZ,320,Cardiology Service,2356
+RNZ,330,Dermatology Service,1319
+RNZ,340,Respiratory Medicine Service,1695
+RNZ,410,Rheumatology Service,1168
+RNZ,430,Elderly Medicine Service,533
+RNZ,502,Gynaecology Service,5458
+RNZ,999,Total,54633
+RNZ,X02,Other - Medical Services,6869
+RNZ,X03,Other - Mental Health Services,420
+RNZ,X04,Other - Paediatric Services,177
+RNZ,X05,Other - Surgical Services,4982
+RNZ,X06,Other - Other Services,2817
+RP4,999,Total,18341
+RP4,X02,Other - Medical Services,5755
+RP4,X03,Other - Mental Health Services,328
+RP4,X04,Other - Paediatric Services,12043
+RP4,X05,Other - Surgical Services,80
+RP4,X06,Other - Other Services,135
+RP5,100,General Surgery Service,8517
+RP5,101,Urology Service,6501
+RP5,110,Trauma and Orthopaedic Service,13109
+RP5,120,Ear Nose and Throat Service,8177
+RP5,130,Ophthalmology Service,6694
+RP5,140,Oral Surgery Service,4922
+RP5,300,General Internal Medicine Service,479
+RP5,301,Gastroenterology Service,7196
+RP5,320,Cardiology Service,6406
+RP5,330,Dermatology Service,13177
+RP5,340,Respiratory Medicine Service,3838
+RP5,410,Rheumatology Service,2080
+RP5,430,Elderly Medicine Service,867
+RP5,502,Gynaecology Service,10742
+RP5,999,Total,116846
+RP5,X02,Other - Medical Services,13272
+RP5,X04,Other - Paediatric Services,818
+RP5,X05,Other - Surgical Services,9214
+RP5,X06,Other - Other Services,837
+RP6,130,Ophthalmology Service,95264
+RP6,999,Total,95264
+RP7,999,Total,411
+RP7,X02,Other - Medical Services,39
+RP7,X03,Other - Mental Health Services,372
+RPA,100,General Surgery Service,1665
+RPA,101,Urology Service,5883
+RPA,110,Trauma and Orthopaedic Service,2703
+RPA,120,Ear Nose and Throat Service,6683
+RPA,300,General Internal Medicine Service,512
+RPA,301,Gastroenterology Service,6349
+RPA,320,Cardiology Service,5637
+RPA,340,Respiratory Medicine Service,2094
+RPA,400,Neurology Service,2388
+RPA,410,Rheumatology Service,3792
+RPA,430,Elderly Medicine Service,798
+RPA,502,Gynaecology Service,7922
+RPA,999,Total,75246
+RPA,X02,Other - Medical Services,12771
+RPA,X04,Other - Paediatric Services,95
+RPA,X05,Other - Surgical Services,14702
+RPA,X06,Other - Other Services,1252
+RPC,120,Ear Nose and Throat Service,627
+RPC,130,Ophthalmology Service,3091
+RPC,140,Oral Surgery Service,10232
+RPC,160,Plastic Surgery Service,6553
+RPC,320,Cardiology Service,355
+RPC,340,Respiratory Medicine Service,76
+RPC,410,Rheumatology Service,121
+RPC,999,Total,27245
+RPC,X02,Other - Medical Services,87
+RPC,X03,Other - Mental Health Services,10
+RPC,X04,Other - Paediatric Services,40
+RPC,X06,Other - Other Services,6053
+RPG,999,Total,5965
+RPG,X06,Other - Other Services,5965
+RPY,100,General Surgery Service,273
+RPY,101,Urology Service,450
+RPY,140,Oral Surgery Service,706
+RPY,160,Plastic Surgery Service,73
+RPY,170,Cardiothoracic Surgery Service,1
+RPY,301,Gastroenterology Service,74
+RPY,320,Cardiology Service,13
+RPY,330,Dermatology Service,72
+RPY,340,Respiratory Medicine Service,2
+RPY,400,Neurology Service,1
+RPY,999,Total,16389
+RPY,X02,Other - Medical Services,3696
+RPY,X04,Other - Paediatric Services,43
+RPY,X05,Other - Surgical Services,7254
+RPY,X06,Other - Other Services,3731
+RQ3,502,Gynaecology Service,19446
+RQ3,999,Total,61700
+RQ3,X04,Other - Paediatric Services,28652
+RQ3,X06,Other - Other Services,13602
+RQM,100,General Surgery Service,4017
+RQM,101,Urology Service,7805
+RQM,110,Trauma and Orthopaedic Service,4646
+RQM,120,Ear Nose and Throat Service,6042
+RQM,130,Ophthalmology Service,3267
+RQM,140,Oral Surgery Service,2373
+RQM,160,Plastic Surgery Service,2045
+RQM,300,General Internal Medicine Service,114
+RQM,301,Gastroenterology Service,3974
+RQM,320,Cardiology Service,4035
+RQM,330,Dermatology Service,16441
+RQM,340,Respiratory Medicine Service,4019
+RQM,400,Neurology Service,4629
+RQM,410,Rheumatology Service,3202
+RQM,430,Elderly Medicine Service,794
+RQM,502,Gynaecology Service,13844
+RQM,999,Total,115823
+RQM,X02,Other - Medical Services,3650
+RQM,X04,Other - Paediatric Services,10829
+RQM,X05,Other - Surgical Services,11444
+RQM,X06,Other - Other Services,8653
+RQW,100,General Surgery Service,8382
+RQW,101,Urology Service,3969
+RQW,110,Trauma and Orthopaedic Service,5220
+RQW,120,Ear Nose and Throat Service,5855
+RQW,130,Ophthalmology Service,6418
+RQW,140,Oral Surgery Service,2033
+RQW,300,General Internal Medicine Service,1015
+RQW,301,Gastroenterology Service,2414
+RQW,320,Cardiology Service,4317
+RQW,330,Dermatology Service,7643
+RQW,340,Respiratory Medicine Service,1642
+RQW,400,Neurology Service,1545
+RQW,410,Rheumatology Service,1310
+RQW,430,Elderly Medicine Service,71
+RQW,502,Gynaecology Service,5647
+RQW,999,Total,64557
+RQW,X02,Other - Medical Services,1160
+RQW,X04,Other - Paediatric Services,2531
+RQW,X05,Other - Surgical Services,305
+RQW,X06,Other - Other Services,3080
+RQX,100,General Surgery Service,6276
+RQX,101,Urology Service,3185
+RQX,110,Trauma and Orthopaedic Service,2518
+RQX,120,Ear Nose and Throat Service,5491
+RQX,130,Ophthalmology Service,56
+RQX,140,Oral Surgery Service,4830
+RQX,160,Plastic Surgery Service,349
+RQX,300,General Internal Medicine Service,349
+RQX,301,Gastroenterology Service,2524
+RQX,320,Cardiology Service,2681
+RQX,330,Dermatology Service,5122
+RQX,340,Respiratory Medicine Service,2959
+RQX,400,Neurology Service,2658
+RQX,410,Rheumatology Service,1155
+RQX,430,Elderly Medicine Service,465
+RQX,502,Gynaecology Service,8243
+RQX,999,Total,66909
+RQX,X02,Other - Medical Services,8386
+RQX,X04,Other - Paediatric Services,5035
+RQX,X05,Other - Surgical Services,4413
+RQX,X06,Other - Other Services,214
+RR7,100,General Surgery Service,9102
+RR7,101,Urology Service,1072
+RR7,110,Trauma and Orthopaedic Service,834
+RR7,300,General Internal Medicine Service,23
+RR7,301,Gastroenterology Service,2002
+RR7,320,Cardiology Service,1912
+RR7,340,Respiratory Medicine Service,1742
+RR7,410,Rheumatology Service,851
+RR7,430,Elderly Medicine Service,943
+RR7,502,Gynaecology Service,3564
+RR7,999,Total,30033
+RR7,X02,Other - Medical Services,4191
+RR7,X03,Other - Mental Health Services,917
+RR7,X05,Other - Surgical Services,70
+RR7,X06,Other - Other Services,2810
+RR8,100,General Surgery Service,4289
+RR8,101,Urology Service,7478
+RR8,110,Trauma and Orthopaedic Service,8525
+RR8,120,Ear Nose and Throat Service,6373
+RR8,130,Ophthalmology Service,10848
+RR8,140,Oral Surgery Service,5821
+RR8,150,Neurosurgical Service,912
+RR8,160,Plastic Surgery Service,2228
+RR8,170,Cardiothoracic Surgery Service,748
+RR8,300,General Internal Medicine Service,7
+RR8,301,Gastroenterology Service,5807
+RR8,320,Cardiology Service,12768
+RR8,330,Dermatology Service,17287
+RR8,340,Respiratory Medicine Service,4518
+RR8,400,Neurology Service,7171
+RR8,410,Rheumatology Service,5079
+RR8,430,Elderly Medicine Service,306
+RR8,502,Gynaecology Service,13567
+RR8,999,Total,193063
+RR8,X02,Other - Medical Services,34655
+RR8,X04,Other - Paediatric Services,15488
+RR8,X05,Other - Surgical Services,23744
+RR8,X06,Other - Other Services,5444
+RRE,400,Neurology Service,63
+RRE,410,Rheumatology Service,14477
+RRE,430,Elderly Medicine Service,77
+RRE,999,Total,38320
+RRE,X02,Other - Medical Services,140
+RRE,X06,Other - Other Services,23563
+RRF,100,General Surgery Service,1169
+RRF,101,Urology Service,3999
+RRF,110,Trauma and Orthopaedic Service,9812
+RRF,120,Ear Nose and Throat Service,7663
+RRF,130,Ophthalmology Service,9608
+RRF,140,Oral Surgery Service,2141
+RRF,150,Neurosurgical Service,51
+RRF,160,Plastic Surgery Service,526
+RRF,170,Cardiothoracic Surgery Service,69
+RRF,300,General Internal Medicine Service,406
+RRF,301,Gastroenterology Service,2531
+RRF,320,Cardiology Service,6420
+RRF,330,Dermatology Service,7336
+RRF,340,Respiratory Medicine Service,5282
+RRF,400,Neurology Service,2
+RRF,410,Rheumatology Service,2397
+RRF,430,Elderly Medicine Service,835
+RRF,502,Gynaecology Service,7745
+RRF,999,Total,85993
+RRF,X02,Other - Medical Services,4321
+RRF,X04,Other - Paediatric Services,4224
+RRF,X05,Other - Surgical Services,9424
+RRF,X06,Other - Other Services,32
+RRJ,110,Trauma and Orthopaedic Service,15920
+RRJ,300,General Internal Medicine Service,503
+RRJ,999,Total,21183
+RRJ,X02,Other - Medical Services,1368
+RRJ,X06,Other - Other Services,3392
+RRK,100,General Surgery Service,5560
+RRK,101,Urology Service,10722
+RRK,110,Trauma and Orthopaedic Service,11028
+RRK,120,Ear Nose and Throat Service,20087
+RRK,130,Ophthalmology Service,16627
+RRK,140,Oral Surgery Service,4551
+RRK,150,Neurosurgical Service,3378
+RRK,160,Plastic Surgery Service,2003
+RRK,170,Cardiothoracic Surgery Service,496
+RRK,300,General Internal Medicine Service,1033
+RRK,301,Gastroenterology Service,10497
+RRK,320,Cardiology Service,16353
+RRK,330,Dermatology Service,17366
+RRK,340,Respiratory Medicine Service,8815
+RRK,400,Neurology Service,5553
+RRK,410,Rheumatology Service,3518
+RRK,430,Elderly Medicine Service,1067
+RRK,502,Gynaecology Service,12958
+RRK,999,Total,228383
+RRK,X02,Other - Medical Services,40594
+RRK,X03,Other - Mental Health Services,246
+RRK,X04,Other - Paediatric Services,4793
+RRK,X05,Other - Surgical Services,23229
+RRK,X06,Other - Other Services,7909
+RRV,100,General Surgery Service,97
+RRV,101,Urology Service,6211
+RRV,110,Trauma and Orthopaedic Service,5371
+RRV,120,Ear Nose and Throat Service,11805
+RRV,140,Oral Surgery Service,5620
+RRV,150,Neurosurgical Service,4338
+RRV,170,Cardiothoracic Surgery Service,220
+RRV,300,General Internal Medicine Service,6524
+RRV,301,Gastroenterology Service,7837
+RRV,320,Cardiology Service,2271
+RRV,330,Dermatology Service,6557
+RRV,340,Respiratory Medicine Service,2280
+RRV,400,Neurology Service,7721
+RRV,410,Rheumatology Service,2540
+RRV,430,Elderly Medicine Service,310
+RRV,502,Gynaecology Service,7186
+RRV,999,Total,137401
+RRV,X02,Other - Medical Services,22456
+RRV,X03,Other - Mental Health Services,1296
+RRV,X04,Other - Paediatric Services,8187
+RRV,X05,Other - Surgical Services,24228
+RRV,X06,Other - Other Services,4346
+RT1,999,Total,269
+RT1,X06,Other - Other Services,269
+RTD,100,General Surgery Service,754
+RTD,101,Urology Service,2564
+RTD,110,Trauma and Orthopaedic Service,33711
+RTD,120,Ear Nose and Throat Service,17604
+RTD,130,Ophthalmology Service,18808
+RTD,140,Oral Surgery Service,9590
+RTD,150,Neurosurgical Service,2129
+RTD,160,Plastic Surgery Service,1130
+RTD,170,Cardiothoracic Surgery Service,74
+RTD,300,General Internal Medicine Service,1461
+RTD,301,Gastroenterology Service,1437
+RTD,320,Cardiology Service,3849
+RTD,330,Dermatology Service,22898
+RTD,340,Respiratory Medicine Service,3447
+RTD,400,Neurology Service,3390
+RTD,410,Rheumatology Service,2489
+RTD,430,Elderly Medicine Service,1734
+RTD,502,Gynaecology Service,8520
+RTD,999,Total,203176
+RTD,X02,Other - Medical Services,23422
+RTD,X03,Other - Mental Health Services,684
+RTD,X04,Other - Paediatric Services,16349
+RTD,X05,Other - Surgical Services,16755
+RTD,X06,Other - Other Services,10377
+RTE,100,General Surgery Service,58
+RTE,101,Urology Service,3328
+RTE,110,Trauma and Orthopaedic Service,4019
+RTE,120,Ear Nose and Throat Service,10866
+RTE,130,Ophthalmology Service,7286
+RTE,140,Oral Surgery Service,6550
+RTE,170,Cardiothoracic Surgery Service,36
+RTE,300,General Internal Medicine Service,455
+RTE,301,Gastroenterology Service,3483
+RTE,320,Cardiology Service,7679
+RTE,330,Dermatology Service,9651
+RTE,340,Respiratory Medicine Service,1880
+RTE,400,Neurology Service,3394
+RTE,410,Rheumatology Service,2035
+RTE,430,Elderly Medicine Service,872
+RTE,502,Gynaecology Service,5788
+RTE,999,Total,102935
+RTE,X02,Other - Medical Services,17409
+RTE,X04,Other - Paediatric Services,2439
+RTE,X05,Other - Surgical Services,14275
+RTE,X06,Other - Other Services,1432
+RTF,100,General Surgery Service,7604
+RTF,101,Urology Service,3794
+RTF,110,Trauma and Orthopaedic Service,5919
+RTF,140,Oral Surgery Service,847
+RTF,160,Plastic Surgery Service,958
+RTF,300,General Internal Medicine Service,2600
+RTF,301,Gastroenterology Service,2162
+RTF,320,Cardiology Service,3866
+RTF,340,Respiratory Medicine Service,3817
+RTF,410,Rheumatology Service,2034
+RTF,430,Elderly Medicine Service,2828
+RTF,502,Gynaecology Service,5841
+RTF,999,Total,51284
+RTF,X06,Other - Other Services,9014
+RTG,100,General Surgery Service,4350
+RTG,101,Urology Service,6987
+RTG,110,Trauma and Orthopaedic Service,17830
+RTG,120,Ear Nose and Throat Service,12612
+RTG,130,Ophthalmology Service,15302
+RTG,140,Oral Surgery Service,5151
+RTG,150,Neurosurgical Service,177
+RTG,160,Plastic Surgery Service,632
+RTG,170,Cardiothoracic Surgery Service,30
+RTG,300,General Internal Medicine Service,162
+RTG,301,Gastroenterology Service,6860
+RTG,320,Cardiology Service,5662
+RTG,330,Dermatology Service,15288
+RTG,340,Respiratory Medicine Service,4001
+RTG,400,Neurology Service,4500
+RTG,410,Rheumatology Service,4808
+RTG,430,Elderly Medicine Service,1378
+RTG,502,Gynaecology Service,11285
+RTG,999,Total,172543
+RTG,X02,Other - Medical Services,26798
+RTG,X03,Other - Mental Health Services,18
+RTG,X04,Other - Paediatric Services,6547
+RTG,X05,Other - Surgical Services,17599
+RTG,X06,Other - Other Services,4566
+RTH,100,General Surgery Service,3552
+RTH,101,Urology Service,6158
+RTH,110,Trauma and Orthopaedic Service,5648
+RTH,120,Ear Nose and Throat Service,8612
+RTH,130,Ophthalmology Service,7489
+RTH,140,Oral Surgery Service,3131
+RTH,150,Neurosurgical Service,1568
+RTH,160,Plastic Surgery Service,2919
+RTH,170,Cardiothoracic Surgery Service,284
+RTH,300,General Internal Medicine Service,390
+RTH,301,Gastroenterology Service,7064
+RTH,320,Cardiology Service,8223
+RTH,330,Dermatology Service,12900
+RTH,340,Respiratory Medicine Service,4815
+RTH,400,Neurology Service,5977
+RTH,410,Rheumatology Service,3096
+RTH,430,Elderly Medicine Service,1513
+RTH,502,Gynaecology Service,11415
+RTH,999,Total,159706
+RTH,X02,Other - Medical Services,35998
+RTH,X03,Other - Mental Health Services,82
+RTH,X04,Other - Paediatric Services,9762
+RTH,X05,Other - Surgical Services,14931
+RTH,X06,Other - Other Services,4179
+RTK,100,General Surgery Service,744
+RTK,101,Urology Service,3551
+RTK,110,Trauma and Orthopaedic Service,12017
+RTK,120,Ear Nose and Throat Service,5775
+RTK,130,Ophthalmology Service,7302
+RTK,140,Oral Surgery Service,4483
+RTK,150,Neurosurgical Service,1
+RTK,160,Plastic Surgery Service,118
+RTK,170,Cardiothoracic Surgery Service,53
+RTK,300,General Internal Medicine Service,326
+RTK,301,Gastroenterology Service,2467
+RTK,320,Cardiology Service,2750
+RTK,330,Dermatology Service,10862
+RTK,340,Respiratory Medicine Service,1953
+RTK,400,Neurology Service,1980
+RTK,410,Rheumatology Service,1563
+RTK,430,Elderly Medicine Service,338
+RTK,502,Gynaecology Service,4719
+RTK,999,Total,92617
+RTK,X02,Other - Medical Services,5524
+RTK,X04,Other - Paediatric Services,6147
+RTK,X05,Other - Surgical Services,14833
+RTK,X06,Other - Other Services,5111
+RTP,100,General Surgery Service,1020
+RTP,101,Urology Service,4015
+RTP,110,Trauma and Orthopaedic Service,2358
+RTP,120,Ear Nose and Throat Service,6650
+RTP,130,Ophthalmology Service,5965
+RTP,140,Oral Surgery Service,1185
+RTP,170,Cardiothoracic Surgery Service,2
+RTP,300,General Internal Medicine Service,189
+RTP,301,Gastroenterology Service,2082
+RTP,320,Cardiology Service,3657
+RTP,330,Dermatology Service,6517
+RTP,340,Respiratory Medicine Service,3144
+RTP,400,Neurology Service,2267
+RTP,410,Rheumatology Service,1740
+RTP,430,Elderly Medicine Service,485
+RTP,502,Gynaecology Service,6381
+RTP,999,Total,73859
+RTP,X02,Other - Medical Services,5760
+RTP,X04,Other - Paediatric Services,6922
+RTP,X05,Other - Surgical Services,11396
+RTP,X06,Other - Other Services,2124
+RTR,100,General Surgery Service,2013
+RTR,101,Urology Service,3891
+RTR,110,Trauma and Orthopaedic Service,9586
+RTR,120,Ear Nose and Throat Service,7673
+RTR,130,Ophthalmology Service,6624
+RTR,140,Oral Surgery Service,58
+RTR,150,Neurosurgical Service,2342
+RTR,160,Plastic Surgery Service,2853
+RTR,300,General Internal Medicine Service,1949
+RTR,301,Gastroenterology Service,2990
+RTR,320,Cardiology Service,5208
+RTR,330,Dermatology Service,8311
+RTR,340,Respiratory Medicine Service,6047
+RTR,400,Neurology Service,3657
+RTR,410,Rheumatology Service,2066
+RTR,430,Elderly Medicine Service,882
+RTR,502,Gynaecology Service,11629
+RTR,999,Total,112161
+RTR,X02,Other - Medical Services,16296
+RTR,X03,Other - Mental Health Services,177
+RTR,X04,Other - Paediatric Services,2553
+RTR,X05,Other - Surgical Services,8673
+RTR,X06,Other - Other Services,6683
+RTX,100,General Surgery Service,1644
+RTX,101,Urology Service,3749
+RTX,110,Trauma and Orthopaedic Service,7922
+RTX,120,Ear Nose and Throat Service,7722
+RTX,130,Ophthalmology Service,7727
+RTX,140,Oral Surgery Service,3208
+RTX,160,Plastic Surgery Service,259
+RTX,170,Cardiothoracic Surgery Service,55
+RTX,300,General Internal Medicine Service,7
+RTX,301,Gastroenterology Service,3362
+RTX,320,Cardiology Service,2276
+RTX,330,Dermatology Service,6944
+RTX,340,Respiratory Medicine Service,2056
+RTX,410,Rheumatology Service,2641
+RTX,430,Elderly Medicine Service,748
+RTX,502,Gynaecology Service,5376
+RTX,999,Total,76908
+RTX,X02,Other - Medical Services,6093
+RTX,X04,Other - Paediatric Services,5272
+RTX,X05,Other - Surgical Services,7391
+RTX,X06,Other - Other Services,2456
+RV3,999,Total,2360
+RV3,X04,Other - Paediatric Services,2360
+RVJ,100,General Surgery Service,570
+RVJ,101,Urology Service,8813
+RVJ,110,Trauma and Orthopaedic Service,6852
+RVJ,150,Neurosurgical Service,2482
+RVJ,160,Plastic Surgery Service,4639
+RVJ,170,Cardiothoracic Surgery Service,155
+RVJ,300,General Internal Medicine Service,1
+RVJ,301,Gastroenterology Service,1665
+RVJ,320,Cardiology Service,5524
+RVJ,330,Dermatology Service,5885
+RVJ,340,Respiratory Medicine Service,2985
+RVJ,400,Neurology Service,7208
+RVJ,410,Rheumatology Service,2420
+RVJ,430,Elderly Medicine Service,1209
+RVJ,502,Gynaecology Service,10216
+RVJ,999,Total,95610
+RVJ,X02,Other - Medical Services,14571
+RVJ,X04,Other - Paediatric Services,350
+RVJ,X05,Other - Surgical Services,19807
+RVJ,X06,Other - Other Services,258
+RVR,100,General Surgery Service,5473
+RVR,101,Urology Service,3572
+RVR,110,Trauma and Orthopaedic Service,8125
+RVR,120,Ear Nose and Throat Service,5148
+RVR,130,Ophthalmology Service,8264
+RVR,140,Oral Surgery Service,2831
+RVR,160,Plastic Surgery Service,132
+RVR,300,General Internal Medicine Service,350
+RVR,301,Gastroenterology Service,4398
+RVR,320,Cardiology Service,3311
+RVR,330,Dermatology Service,6994
+RVR,340,Respiratory Medicine Service,2441
+RVR,400,Neurology Service,2350
+RVR,410,Rheumatology Service,1238
+RVR,430,Elderly Medicine Service,214
+RVR,502,Gynaecology Service,7878
+RVR,999,Total,87145
+RVR,X02,Other - Medical Services,11334
+RVR,X04,Other - Paediatric Services,9559
+RVR,X05,Other - Surgical Services,1134
+RVR,X06,Other - Other Services,2399
+RVV,100,General Surgery Service,20660
+RVV,101,Urology Service,11943
+RVV,110,Trauma and Orthopaedic Service,6854
+RVV,120,Ear Nose and Throat Service,15432
+RVV,130,Ophthalmology Service,14990
+RVV,140,Oral Surgery Service,8397
+RVV,170,Cardiothoracic Surgery Service,86
+RVV,300,General Internal Medicine Service,10
+RVV,301,Gastroenterology Service,9096
+RVV,320,Cardiology Service,7761
+RVV,330,Dermatology Service,17790
+RVV,340,Respiratory Medicine Service,7245
+RVV,400,Neurology Service,5251
+RVV,410,Rheumatology Service,4238
+RVV,430,Elderly Medicine Service,1733
+RVV,502,Gynaecology Service,13676
+RVV,999,Total,170075
+RVV,X02,Other - Medical Services,8634
+RVV,X03,Other - Mental Health Services,1
+RVV,X04,Other - Paediatric Services,6957
+RVV,X05,Other - Surgical Services,8102
+RVV,X06,Other - Other Services,1219
+RVW,100,General Surgery Service,3280
+RVW,101,Urology Service,3188
+RVW,110,Trauma and Orthopaedic Service,30838
+RVW,300,General Internal Medicine Service,1392
+RVW,301,Gastroenterology Service,3799
+RVW,320,Cardiology Service,1488
+RVW,340,Respiratory Medicine Service,2726
+RVW,410,Rheumatology Service,1645
+RVW,430,Elderly Medicine Service,781
+RVW,502,Gynaecology Service,7193
+RVW,999,Total,73554
+RVW,X04,Other - Paediatric Services,3928
+RVW,X05,Other - Surgical Services,10144
+RVW,X06,Other - Other Services,3152
+RW1,110,Trauma and Orthopaedic Service,8390
+RW1,120,Ear Nose and Throat Service,2232
+RW1,170,Cardiothoracic Surgery Service,1
+RW1,300,General Internal Medicine Service,2361
+RW1,301,Gastroenterology Service,347
+RW1,320,Cardiology Service,1132
+RW1,330,Dermatology Service,105
+RW1,340,Respiratory Medicine Service,378
+RW1,400,Neurology Service,47
+RW1,410,Rheumatology Service,434
+RW1,430,Elderly Medicine Service,355
+RW1,502,Gynaecology Service,1
+RW1,999,Total,19672
+RW1,X02,Other - Medical Services,1936
+RW1,X03,Other - Mental Health Services,1410
+RW1,X04,Other - Paediatric Services,121
+RW1,X05,Other - Surgical Services,393
+RW1,X06,Other - Other Services,29
+RW4,999,Total,372
+RW4,X03,Other - Mental Health Services,372
+RW5,110,Trauma and Orthopaedic Service,21453
+RW5,410,Rheumatology Service,1589
+RW5,999,Total,23042
+RWA,100,General Surgery Service,13678
+RWA,101,Urology Service,7665
+RWA,110,Trauma and Orthopaedic Service,6850
+RWA,120,Ear Nose and Throat Service,10160
+RWA,130,Ophthalmology Service,19591
+RWA,140,Oral Surgery Service,3204
+RWA,150,Neurosurgical Service,6953
+RWA,160,Plastic Surgery Service,6890
+RWA,170,Cardiothoracic Surgery Service,676
+RWA,300,General Internal Medicine Service,1047
+RWA,301,Gastroenterology Service,5096
+RWA,320,Cardiology Service,9531
+RWA,330,Dermatology Service,9041
+RWA,340,Respiratory Medicine Service,6652
+RWA,400,Neurology Service,10025
+RWA,410,Rheumatology Service,3346
+RWA,430,Elderly Medicine Service,235
+RWA,502,Gynaecology Service,15538
+RWA,999,Total,178958
+RWA,X02,Other - Medical Services,16053
+RWA,X03,Other - Mental Health Services,41
+RWA,X04,Other - Paediatric Services,4532
+RWA,X05,Other - Surgical Services,8316
+RWA,X06,Other - Other Services,13838
+RWD,100,General Surgery Service,6743
+RWD,101,Urology Service,5085
+RWD,110,Trauma and Orthopaedic Service,6531
+RWD,120,Ear Nose and Throat Service,9789
+RWD,130,Ophthalmology Service,11164
+RWD,140,Oral Surgery Service,4645
+RWD,170,Cardiothoracic Surgery Service,6
+RWD,300,General Internal Medicine Service,253
+RWD,301,Gastroenterology Service,6211
+RWD,320,Cardiology Service,5857
+RWD,330,Dermatology Service,12676
+RWD,340,Respiratory Medicine Service,4782
+RWD,400,Neurology Service,4031
+RWD,410,Rheumatology Service,2580
+RWD,430,Elderly Medicine Service,658
+RWD,502,Gynaecology Service,7654
+RWD,999,Total,117942
+RWD,X02,Other - Medical Services,13800
+RWD,X04,Other - Paediatric Services,2454
+RWD,X05,Other - Surgical Services,12090
+RWD,X06,Other - Other Services,933
+RWE,100,General Surgery Service,7087
+RWE,101,Urology Service,8569
+RWE,110,Trauma and Orthopaedic Service,10833
+RWE,120,Ear Nose and Throat Service,10648
+RWE,130,Ophthalmology Service,24270
+RWE,140,Oral Surgery Service,9440
+RWE,150,Neurosurgical Service,280
+RWE,160,Plastic Surgery Service,1382
+RWE,170,Cardiothoracic Surgery Service,729
+RWE,300,General Internal Medicine Service,584
+RWE,301,Gastroenterology Service,7788
+RWE,320,Cardiology Service,11502
+RWE,330,Dermatology Service,16054
+RWE,340,Respiratory Medicine Service,7117
+RWE,400,Neurology Service,5975
+RWE,410,Rheumatology Service,6045
+RWE,430,Elderly Medicine Service,2389
+RWE,502,Gynaecology Service,13701
+RWE,999,Total,216672
+RWE,X02,Other - Medical Services,32818
+RWE,X04,Other - Paediatric Services,16210
+RWE,X05,Other - Surgical Services,14722
+RWE,X06,Other - Other Services,8529
+RWF,100,General Surgery Service,10139
+RWF,101,Urology Service,6740
+RWF,110,Trauma and Orthopaedic Service,7073
+RWF,120,Ear Nose and Throat Service,7803
+RWF,130,Ophthalmology Service,14649
+RWF,170,Cardiothoracic Surgery Service,153
+RWF,300,General Internal Medicine Service,99
+RWF,301,Gastroenterology Service,4996
+RWF,320,Cardiology Service,5175
+RWF,340,Respiratory Medicine Service,3323
+RWF,400,Neurology Service,3041
+RWF,410,Rheumatology Service,2709
+RWF,430,Elderly Medicine Service,712
+RWF,502,Gynaecology Service,10586
+RWF,999,Total,104766
+RWF,X02,Other - Medical Services,13383
+RWF,X04,Other - Paediatric Services,5466
+RWF,X05,Other - Surgical Services,8719
+RWG,100,General Surgery Service,9874
+RWG,101,Urology Service,4190
+RWG,110,Trauma and Orthopaedic Service,3792
+RWG,120,Ear Nose and Throat Service,4458
+RWG,130,Ophthalmology Service,2980
+RWG,140,Oral Surgery Service,2428
+RWG,300,General Internal Medicine Service,2013
+RWG,301,Gastroenterology Service,3500
+RWG,320,Cardiology Service,8069
+RWG,330,Dermatology Service,10834
+RWG,340,Respiratory Medicine Service,3634
+RWG,400,Neurology Service,2973
+RWG,410,Rheumatology Service,1983
+RWG,430,Elderly Medicine Service,288
+RWG,502,Gynaecology Service,3434
+RWG,999,Total,75995
+RWG,X02,Other - Medical Services,9507
+RWG,X03,Other - Mental Health Services,25
+RWG,X04,Other - Paediatric Services,577
+RWG,X05,Other - Surgical Services,905
+RWG,X06,Other - Other Services,531
+RWH,100,General Surgery Service,2697
+RWH,101,Urology Service,4313
+RWH,110,Trauma and Orthopaedic Service,4854
+RWH,120,Ear Nose and Throat Service,9410
+RWH,130,Ophthalmology Service,9212
+RWH,140,Oral Surgery Service,3722
+RWH,160,Plastic Surgery Service,4295
+RWH,170,Cardiothoracic Surgery Service,295
+RWH,300,General Internal Medicine Service,143
+RWH,301,Gastroenterology Service,2256
+RWH,320,Cardiology Service,11099
+RWH,330,Dermatology Service,4181
+RWH,340,Respiratory Medicine Service,3336
+RWH,400,Neurology Service,2453
+RWH,410,Rheumatology Service,2016
+RWH,430,Elderly Medicine Service,556
+RWH,502,Gynaecology Service,6545
+RWH,999,Total,104546
+RWH,X06,Other - Other Services,33163
+RWJ,100,General Surgery Service,5618
+RWJ,101,Urology Service,5313
+RWJ,110,Trauma and Orthopaedic Service,5520
+RWJ,120,Ear Nose and Throat Service,7759
+RWJ,130,Ophthalmology Service,7456
+RWJ,140,Oral Surgery Service,784
+RWJ,170,Cardiothoracic Surgery Service,13
+RWJ,300,General Internal Medicine Service,28
+RWJ,301,Gastroenterology Service,5387
+RWJ,320,Cardiology Service,5071
+RWJ,340,Respiratory Medicine Service,2615
+RWJ,410,Rheumatology Service,1934
+RWJ,430,Elderly Medicine Service,1994
+RWJ,502,Gynaecology Service,7690
+RWJ,999,Total,67161
+RWJ,X02,Other - Medical Services,8353
+RWJ,X04,Other - Paediatric Services,744
+RWJ,X05,Other - Surgical Services,227
+RWJ,X06,Other - Other Services,655
+RWP,100,General Surgery Service,5022
+RWP,101,Urology Service,5746
+RWP,110,Trauma and Orthopaedic Service,4071
+RWP,120,Ear Nose and Throat Service,9501
+RWP,130,Ophthalmology Service,12173
+RWP,140,Oral Surgery Service,3731
+RWP,160,Plastic Surgery Service,18
+RWP,300,General Internal Medicine Service,3834
+RWP,301,Gastroenterology Service,3647
+RWP,320,Cardiology Service,6719
+RWP,330,Dermatology Service,5249
+RWP,340,Respiratory Medicine Service,4135
+RWP,400,Neurology Service,4228
+RWP,410,Rheumatology Service,2367
+RWP,430,Elderly Medicine Service,75
+RWP,502,Gynaecology Service,9300
+RWP,999,Total,104515
+RWP,X02,Other - Medical Services,10168
+RWP,X04,Other - Paediatric Services,485
+RWP,X05,Other - Surgical Services,10632
+RWP,X06,Other - Other Services,3414
+RWW,100,General Surgery Service,610
+RWW,101,Urology Service,2615
+RWW,110,Trauma and Orthopaedic Service,4521
+RWW,120,Ear Nose and Throat Service,6895
+RWW,130,Ophthalmology Service,7241
+RWW,300,General Internal Medicine Service,98
+RWW,301,Gastroenterology Service,3866
+RWW,320,Cardiology Service,3599
+RWW,340,Respiratory Medicine Service,3332
+RWW,410,Rheumatology Service,1764
+RWW,430,Elderly Medicine Service,464
+RWW,502,Gynaecology Service,9680
+RWW,999,Total,68213
+RWW,X02,Other - Medical Services,5673
+RWW,X04,Other - Paediatric Services,4505
+RWW,X05,Other - Surgical Services,11666
+RWW,X06,Other - Other Services,1684
+RWX,999,Total,821
+RWX,X02,Other - Medical Services,118
+RWX,X04,Other - Paediatric Services,703
+RWY,100,General Surgery Service,16079
+RWY,101,Urology Service,4456
+RWY,110,Trauma and Orthopaedic Service,6958
+RWY,120,Ear Nose and Throat Service,6780
+RWY,130,Ophthalmology Service,10973
+RWY,140,Oral Surgery Service,3480
+RWY,160,Plastic Surgery Service,678
+RWY,300,General Internal Medicine Service,208
+RWY,301,Gastroenterology Service,3719
+RWY,320,Cardiology Service,5013
+RWY,330,Dermatology Service,6329
+RWY,340,Respiratory Medicine Service,2084
+RWY,400,Neurology Service,3263
+RWY,410,Rheumatology Service,1961
+RWY,430,Elderly Medicine Service,387
+RWY,502,Gynaecology Service,6138
+RWY,999,Total,87473
+RWY,X02,Other - Medical Services,4273
+RWY,X04,Other - Paediatric Services,3637
+RWY,X05,Other - Surgical Services,632
+RWY,X06,Other - Other Services,425
+RX1,100,General Surgery Service,1595
+RX1,101,Urology Service,7172
+RX1,110,Trauma and Orthopaedic Service,8754
+RX1,120,Ear Nose and Throat Service,15901
+RX1,130,Ophthalmology Service,11724
+RX1,140,Oral Surgery Service,4405
+RX1,150,Neurosurgical Service,1654
+RX1,160,Plastic Surgery Service,2038
+RX1,170,Cardiothoracic Surgery Service,547
+RX1,300,General Internal Medicine Service,4
+RX1,301,Gastroenterology Service,5036
+RX1,320,Cardiology Service,6322
+RX1,330,Dermatology Service,15881
+RX1,340,Respiratory Medicine Service,5148
+RX1,400,Neurology Service,3926
+RX1,410,Rheumatology Service,3682
+RX1,430,Elderly Medicine Service,1413
+RX1,502,Gynaecology Service,10839
+RX1,999,Total,170601
+RX1,X02,Other - Medical Services,33015
+RX1,X04,Other - Paediatric Services,8733
+RX1,X05,Other - Surgical Services,19058
+RX1,X06,Other - Other Services,3754
+RX4,999,Total,1332
+RX4,X06,Other - Other Services,1332
+RXC,100,General Surgery Service,7522
+RXC,101,Urology Service,5996
+RXC,110,Trauma and Orthopaedic Service,5571
+RXC,120,Ear Nose and Throat Service,10560
+RXC,130,Ophthalmology Service,11699
+RXC,140,Oral Surgery Service,3130
+RXC,300,General Internal Medicine Service,93
+RXC,301,Gastroenterology Service,8290
+RXC,320,Cardiology Service,7625
+RXC,330,Dermatology Service,7248
+RXC,340,Respiratory Medicine Service,3355
+RXC,400,Neurology Service,4516
+RXC,410,Rheumatology Service,2105
+RXC,430,Elderly Medicine Service,726
+RXC,502,Gynaecology Service,7620
+RXC,999,Total,100664
+RXC,X02,Other - Medical Services,8196
+RXC,X04,Other - Paediatric Services,734
+RXC,X05,Other - Surgical Services,2819
+RXC,X06,Other - Other Services,2859
+RXF,100,General Surgery Service,1508
+RXF,101,Urology Service,6414
+RXF,110,Trauma and Orthopaedic Service,4683
+RXF,120,Ear Nose and Throat Service,10321
+RXF,130,Ophthalmology Service,12024
+RXF,140,Oral Surgery Service,4681
+RXF,160,Plastic Surgery Service,1781
+RXF,300,General Internal Medicine Service,404
+RXF,301,Gastroenterology Service,2544
+RXF,320,Cardiology Service,2066
+RXF,330,Dermatology Service,4228
+RXF,340,Respiratory Medicine Service,2508
+RXF,400,Neurology Service,2335
+RXF,410,Rheumatology Service,3487
+RXF,430,Elderly Medicine Service,441
+RXF,502,Gynaecology Service,6877
+RXF,999,Total,106996
+RXF,X02,Other - Medical Services,17340
+RXF,X04,Other - Paediatric Services,2018
+RXF,X05,Other - Surgical Services,20063
+RXF,X06,Other - Other Services,1273
+RXG,999,Total,21314
+RXG,X06,Other - Other Services,21314
+RXK,100,General Surgery Service,14266
+RXK,101,Urology Service,4921
+RXK,110,Trauma and Orthopaedic Service,11159
+RXK,120,Ear Nose and Throat Service,6558
+RXK,130,Ophthalmology Service,40096
+RXK,140,Oral Surgery Service,1512
+RXK,160,Plastic Surgery Service,354
+RXK,170,Cardiothoracic Surgery Service,62
+RXK,301,Gastroenterology Service,6356
+RXK,320,Cardiology Service,5488
+RXK,330,Dermatology Service,7189
+RXK,340,Respiratory Medicine Service,4946
+RXK,400,Neurology Service,2232
+RXK,410,Rheumatology Service,2581
+RXK,430,Elderly Medicine Service,476
+RXK,502,Gynaecology Service,8425
+RXK,999,Total,170276
+RXK,X02,Other - Medical Services,21127
+RXK,X04,Other - Paediatric Services,19679
+RXK,X05,Other - Surgical Services,7744
+RXK,X06,Other - Other Services,5105
+RXL,100,General Surgery Service,1356
+RXL,101,Urology Service,3879
+RXL,110,Trauma and Orthopaedic Service,2240
+RXL,120,Ear Nose and Throat Service,4981
+RXL,130,Ophthalmology Service,4280
+RXL,140,Oral Surgery Service,2648
+RXL,160,Plastic Surgery Service,87
+RXL,170,Cardiothoracic Surgery Service,707
+RXL,300,General Internal Medicine Service,3
+RXL,301,Gastroenterology Service,3640
+RXL,320,Cardiology Service,5879
+RXL,330,Dermatology Service,6094
+RXL,340,Respiratory Medicine Service,1628
+RXL,410,Rheumatology Service,1502
+RXL,430,Elderly Medicine Service,359
+RXL,502,Gynaecology Service,4615
+RXL,999,Total,59094
+RXL,X02,Other - Medical Services,6479
+RXL,X04,Other - Paediatric Services,1442
+RXL,X05,Other - Surgical Services,7275
+RXN,100,General Surgery Service,631
+RXN,101,Urology Service,2302
+RXN,110,Trauma and Orthopaedic Service,3964
+RXN,120,Ear Nose and Throat Service,4032
+RXN,130,Ophthalmology Service,4524
+RXN,140,Oral Surgery Service,3557
+RXN,150,Neurosurgical Service,4705
+RXN,160,Plastic Surgery Service,1995
+RXN,300,General Internal Medicine Service,146
+RXN,301,Gastroenterology Service,1998
+RXN,320,Cardiology Service,6112
+RXN,330,Dermatology Service,6723
+RXN,340,Respiratory Medicine Service,4313
+RXN,400,Neurology Service,6070
+RXN,430,Elderly Medicine Service,528
+RXN,502,Gynaecology Service,3094
+RXN,999,Total,80170
+RXN,X02,Other - Medical Services,6683
+RXN,X04,Other - Paediatric Services,3976
+RXN,X05,Other - Surgical Services,12545
+RXN,X06,Other - Other Services,2272
+RXP,100,General Surgery Service,15657
+RXP,110,Trauma and Orthopaedic Service,38562
+RXP,120,Ear Nose and Throat Service,11319
+RXP,130,Ophthalmology Service,7886
+RXP,140,Oral Surgery Service,1176
+RXP,160,Plastic Surgery Service,4510
+RXP,170,Cardiothoracic Surgery Service,2
+RXP,300,General Internal Medicine Service,5493
+RXP,301,Gastroenterology Service,5210
+RXP,320,Cardiology Service,5455
+RXP,330,Dermatology Service,14973
+RXP,340,Respiratory Medicine Service,3773
+RXP,400,Neurology Service,403
+RXP,410,Rheumatology Service,2599
+RXP,430,Elderly Medicine Service,1601
+RXP,502,Gynaecology Service,16366
+RXP,999,Total,149771
+RXP,X02,Other - Medical Services,1236
+RXP,X03,Other - Mental Health Services,2801
+RXP,X04,Other - Paediatric Services,10749
+RXQ,100,General Surgery Service,4589
+RXQ,101,Urology Service,4532
+RXQ,110,Trauma and Orthopaedic Service,5074
+RXQ,120,Ear Nose and Throat Service,8978
+RXQ,130,Ophthalmology Service,9267
+RXQ,140,Oral Surgery Service,2328
+RXQ,160,Plastic Surgery Service,1184
+RXQ,300,General Internal Medicine Service,3
+RXQ,301,Gastroenterology Service,3833
+RXQ,320,Cardiology Service,3401
+RXQ,330,Dermatology Service,10368
+RXQ,340,Respiratory Medicine Service,2562
+RXQ,400,Neurology Service,2969
+RXQ,410,Rheumatology Service,1596
+RXQ,430,Elderly Medicine Service,1672
+RXQ,502,Gynaecology Service,6237
+RXQ,999,Total,88657
+RXQ,X02,Other - Medical Services,9275
+RXQ,X03,Other - Mental Health Services,1
+RXQ,X04,Other - Paediatric Services,1465
+RXQ,X05,Other - Surgical Services,7592
+RXQ,X06,Other - Other Services,1731
+RXR,100,General Surgery Service,5289
+RXR,101,Urology Service,3940
+RXR,110,Trauma and Orthopaedic Service,3981
+RXR,120,Ear Nose and Throat Service,10142
+RXR,130,Ophthalmology Service,9168
+RXR,140,Oral Surgery Service,5233
+RXR,300,General Internal Medicine Service,12
+RXR,301,Gastroenterology Service,3543
+RXR,320,Cardiology Service,4358
+RXR,330,Dermatology Service,6326
+RXR,340,Respiratory Medicine Service,2843
+RXR,410,Rheumatology Service,2397
+RXR,430,Elderly Medicine Service,342
+RXR,502,Gynaecology Service,11483
+RXR,999,Total,107546
+RXR,X02,Other - Medical Services,6045
+RXR,X04,Other - Paediatric Services,6857
+RXR,X05,Other - Surgical Services,25348
+RXR,X06,Other - Other Services,239
+RXW,100,General Surgery Service,10830
+RXW,101,Urology Service,5084
+RXW,110,Trauma and Orthopaedic Service,1422
+RXW,120,Ear Nose and Throat Service,6554
+RXW,130,Ophthalmology Service,8689
+RXW,140,Oral Surgery Service,3786
+RXW,170,Cardiothoracic Surgery Service,116
+RXW,300,General Internal Medicine Service,6017
+RXW,301,Gastroenterology Service,2724
+RXW,320,Cardiology Service,5002
+RXW,330,Dermatology Service,7301
+RXW,340,Respiratory Medicine Service,3460
+RXW,430,Elderly Medicine Service,1019
+RXW,502,Gynaecology Service,10269
+RXW,999,Total,83175
+RXW,X02,Other - Medical Services,3362
+RXW,X03,Other - Mental Health Services,38
+RXW,X04,Other - Paediatric Services,2704
+RXW,X05,Other - Surgical Services,871
+RXW,X06,Other - Other Services,3927
+RY6,502,Gynaecology Service,490
+RY6,999,Total,490
+RYJ,100,General Surgery Service,3204
+RYJ,101,Urology Service,6232
+RYJ,110,Trauma and Orthopaedic Service,3592
+RYJ,120,Ear Nose and Throat Service,12940
+RYJ,130,Ophthalmology Service,14680
+RYJ,140,Oral Surgery Service,643
+RYJ,150,Neurosurgical Service,8668
+RYJ,160,Plastic Surgery Service,1606
+RYJ,170,Cardiothoracic Surgery Service,413
+RYJ,300,General Internal Medicine Service,253
+RYJ,301,Gastroenterology Service,10089
+RYJ,320,Cardiology Service,15985
+RYJ,330,Dermatology Service,15265
+RYJ,340,Respiratory Medicine Service,6955
+RYJ,400,Neurology Service,8873
+RYJ,410,Rheumatology Service,3702
+RYJ,430,Elderly Medicine Service,1123
+RYJ,502,Gynaecology Service,18637
+RYJ,999,Total,217814
+RYJ,X02,Other - Medical Services,45494
+RYJ,X04,Other - Paediatric Services,15985
+RYJ,X05,Other - Surgical Services,22412
+RYJ,X06,Other - Other Services,1063
+RYR,100,General Surgery Service,1639
+RYR,101,Urology Service,12457
+RYR,110,Trauma and Orthopaedic Service,4737
+RYR,120,Ear Nose and Throat Service,18494
+RYR,130,Ophthalmology Service,21308
+RYR,140,Oral Surgery Service,8301
+RYR,150,Neurosurgical Service,674
+RYR,170,Cardiothoracic Surgery Service,172
+RYR,300,General Internal Medicine Service,66
+RYR,301,Gastroenterology Service,8864
+RYR,320,Cardiology Service,14716
+RYR,330,Dermatology Service,18822
+RYR,340,Respiratory Medicine Service,6116
+RYR,400,Neurology Service,7800
+RYR,410,Rheumatology Service,3082
+RYR,430,Elderly Medicine Service,650
+RYR,502,Gynaecology Service,19287
+RYR,999,Total,216071
+RYR,X02,Other - Medical Services,14811
+RYR,X04,Other - Paediatric Services,15745
+RYR,X05,Other - Surgical Services,35946
+RYR,X06,Other - Other Services,2384
+RYW,110,Trauma and Orthopaedic Service,803
+RYW,140,Oral Surgery Service,11826
+RYW,999,Total,52051
+RYW,X02,Other - Medical Services,21450
+RYW,X03,Other - Mental Health Services,1756
+RYW,X05,Other - Surgical Services,16216
+RYY,110,Trauma and Orthopaedic Service,14404
+RYY,999,Total,19009
+RYY,X02,Other - Medical Services,4605
+S1Z4X,130,Ophthalmology Service,1859
+S1Z4X,999,Total,1859
+S3H9L,100,General Surgery Service,16
+S3H9L,101,Urology Service,34
+S3H9L,110,Trauma and Orthopaedic Service,179
+S3H9L,120,Ear Nose and Throat Service,455
+S3H9L,130,Ophthalmology Service,2
+S3H9L,301,Gastroenterology Service,113
+S3H9L,320,Cardiology Service,64
+S3H9L,330,Dermatology Service,2471
+S3H9L,340,Respiratory Medicine Service,2
+S3H9L,502,Gynaecology Service,40
+S3H9L,999,Total,3402
+S3H9L,X02,Other - Medical Services,12
+S3H9L,X05,Other - Surgical Services,8
+S3H9L,X06,Other - Other Services,6
+S4E3I,130,Ophthalmology Service,497
+S4E3I,999,Total,497
+S5E5Y,330,Dermatology Service,2186
+S5E5Y,999,Total,2186
+T4I8V,130,Ophthalmology Service,266
+T4I8V,999,Total,266
+T8R5I,130,Ophthalmology Service,690
+T8R5I,999,Total,690
+T8V3L,130,Ophthalmology Service,428
+T8V3L,999,Total,428
+TAD,999,Total,410
+TAD,X02,Other - Medical Services,410
+V4U1Y,130,Ophthalmology Service,319
+V4U1Y,999,Total,319
+V5F1D,130,Ophthalmology Service,425
+V5F1D,999,Total,425
+V8N5R,130,Ophthalmology Service,801
+V8N5R,999,Total,801
+Y8L9S,130,Ophthalmology Service,1167
+Y8L9S,999,Total,1167
+Z1E5F,130,Ophthalmology Service,35
+Z1E5F,999,Total,35
+Z2L9B,130,Ophthalmology Service,420
+Z2L9B,999,Total,420
+Z5J5V,130,Ophthalmology Service,593
+Z5J5V,999,Total,593
+Z9Z1G,130,Ophthalmology Service,627
+Z9Z1G,999,Total,627

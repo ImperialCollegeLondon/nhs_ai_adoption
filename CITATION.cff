@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper below."
+title: "Data and code for: A Nationwide Census of Artificial Intelligence Adoption in UK Acute Care"
+type: dataset
+repository-code: "https://github.com/ImperialCollegeLondon/nhs_ai_adoption"
+url: "https://imperialcollegelondon.github.io/nhs_ai_adoption/"
+identifiers:
+  - type: doi
+    value: 10.6084/m9.figshare.35367010
+    description: "The survey data on figshare"
+license:
+  - BSD-3-Clause
+  - CC-BY-4.0
+authors: &authors
+  - family-names: Balston
+    given-names: Alfred J.
+    affiliation: Imperial College London
+    orcid: "https://orcid.org/0000-0001-8953-2211"
+  - family-names: Walker
+    given-names: Jacob N. R.
+    affiliation: Imperial College London
+  - family-names: Ezaz-Nikpay
+    given-names: Noura
+    affiliation: Imperial College London
+    orcid: "https://orcid.org/0009-0008-3155-6948"
+  - family-names: Nelson
+    given-names: Amy P. K.
+    affiliation: University College London
+    orcid: "https://orcid.org/0000-0002-3627-0155"
+  - family-names: Zeina
+    given-names: Mohamad
+    affiliation: University College London
+    orcid: "https://orcid.org/0000-0002-8119-1931"
+  - family-names: Tzoulaki
+    given-names: Ioanna
+    affiliation: Imperial College London
+    orcid: "https://orcid.org/0000-0002-4275-9328"
+  - family-names: Faisal
+    given-names: A. Aldo
+    affiliation: Imperial College London
+    orcid: "https://orcid.org/0000-0003-0813-7207"
+preferred-citation:
+  type: article
+  title: "A Nationwide Census of Artificial Intelligence Adoption in UK Acute Care"
+  authors: *authors
+  year: 2026
+  # journal or preprint server, DOI and URL to be added on publication

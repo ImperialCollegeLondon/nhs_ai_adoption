@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 1,
+  "q1_1_how_many_ai_systems_in_development_extra": "Microsoft Copilot (advanced Copilot trial)",
+  "q1_2_how_many_ai_systems_deployed": 0,
+  "q1_2_how_many_ai_systems_deployed_extra": null,
+  "q1_3_ai_system_info": [
+    {
+      "model_name": "Microsoft Copilot",
+      "model_purpose": null,
+      "usage_type": "Operational",
+      "status": "in development",
+      "departments": "Digital and People, Safety and Culture",
+      "deployment_date": "dev",
+      "creator_organization": "Microsoft",
+      "architecture": null,
+      "coding_language_and_packages": null,
+      "input_nature": null,
+      "output_nature": null,
+      "validation_method": "Currently in testing",
+      "monitoring_measures": "Reviewing capacity challenges",
+      "cost_information": "Part of National Contract; information not held by NHS Ayrshire & Arran (Section 17(1) FOISA). May be held by NHS National Services Scotland.",
+      "budget_source": null,
+      "regulation_and_certification": null
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": null,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "Not applicable",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "Not applicable",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "Not applicable",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "Not applicable",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": false,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "Not applicable",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "Assistant Director of Digital",
+  "q5_2_governance_policy_for_use_of_ai": "Policy in development; currently limited to only MS Copilot",
+  "q5_2_governance_policy_for_use_of_ai_extra": "Policy in development; limited to only MS Copilot",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": true,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "Yes, currently and if deployed",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": false,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "This is being undertaken as part of the evaluation."
+}

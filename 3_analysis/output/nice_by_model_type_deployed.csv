@@ -1,0 +1,7 @@
+nice_esf_group,Hybrid,Statistical: discriminative,Statistical: generative,Symbolic (rule-based),Unknown
+Not classifiable,0,0,0,0,13
+Outside ESF scope,0,0,9,0,0
+Tier A: system service,0,15,62,1,7
+Tier C: diagnose,0,51,0,0,0
+Tier C: drive clinical management,16,165,0,2,1
+Tier C: inform clinical management,0,0,1,0,0

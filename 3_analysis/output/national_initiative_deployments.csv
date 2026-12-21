@@ -1,0 +1,174 @@
+org_name,canonical_ai_name,canonical_department,setting,source,group
+Airedale NHS Foundation Trust,Annalise CXR,Radiology,clinical,Both,aidf_cxr
+Ashford and St Peter's Hospitals NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Bradford Teaching Hospitals NHS Foundation Trust,Annalise CXR,Radiology,clinical,Both,aidf_cxr
+Countess of Chester Hospital NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+County Durham and Darlington NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Cwm Taf Morgannwg University Health Board,Annalise CXR,"Radiology, Emergency department",clinical,FOI,aidf_cxr
+East Cheshire NHS Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+East Sussex Healthcare NHS Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Gateshead Health NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Kettering General Hospital NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Leeds Teaching Hospitals NHS Trust,Annalise CXR,Radiology,clinical,Both,aidf_cxr
+Liverpool Heart and Chest Hospital NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Liverpool University Hospitals NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Manchester University NHS Foundation Trust,Annalise CXR,Radiology,clinical,Both,aidf_cxr
+Mid Yorkshire Hospitals NHS Trust,Annalise CXR,Radiology,clinical,Both,aidf_cxr
+NHS Grampian,Annalise CXR,Radiology,clinical,Public source,aidf_cxr
+Northern Care Alliance NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Royal Surrey County Hospital NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+South Tees Hospitals NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+Stockport NHS Foundation Trust,Annalise CXR,Radiology,clinical,Public source,aidf_cxr
+The Christie NHS Foundation Trust,Annalise CXR,Radiology,clinical,Both,aidf_cxr
+The Clatterbridge Cancer Centre NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+The Walton Centre NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+University Hospitals Sussex NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+University Hospitals of Morecambe Bay NHS Foundation Trust,Annalise CXR,Radiology,clinical,FOI,aidf_cxr
+"Wrightington, Wigan and Leigh NHS Foundation Trust",Annalise CXR,Organisation-wide,clinical,FOI,aidf_cxr
+"Barking, Havering and Redbridge University Hospitals NHS Trust",Qure.ai qXR,Emergency department,clinical,Both,aidf_cxr
+Barts Health NHS Trust,Qure.ai qXR,Radiology,clinical,Public source,aidf_cxr
+Bolton NHS Foundation Trust,Qure.ai qXR,Radiology,clinical,Public source,aidf_cxr
+Chelsea and Westminster Hospital NHS Foundation Trust,Qure.ai qXR,Radiology,clinical,FOI,aidf_cxr
+Cwm Taf Morgannwg University Health Board,Qure.ai qXR,Radiology,clinical,FOI,aidf_cxr
+Homerton University Hospital NHS Foundation Trust,Qure.ai qXR,Radiology,clinical,FOI,aidf_cxr
+Imperial College Healthcare NHS Trust,Qure.ai qXR,Radiology,clinical,FOI,aidf_cxr
+London North West University Healthcare NHS Trust,Qure.ai qXR,Radiology,clinical,FOI,aidf_cxr
+Torbay and South Devon Health Care NHS Foundation Trust,Qure.ai qXR,Radiology,clinical,FOI,aidf_cxr
+University Hospitals of Leicester NHS Trust,Qure.ai qXR,Radiology,clinical,Public source,aidf_cxr
+Buckinghamshire Healthcare NHS Trust,Aidence Veye,Radiology,clinical,FOI,award
+East Kent Hospitals University NHS Foundation Trust,Aidence Veye,Radiology,clinical,FOI,award
+Kettering General Hospital NHS Foundation Trust,Aidence Veye,Radiology,clinical,FOI,award
+Liverpool Heart and Chest Hospital NHS Foundation Trust,Aidence Veye,Radiology,clinical,Both,award
+Portsmouth Hospitals University NHS Trust,Aidence Veye,Radiology,clinical,Public source,award
+Royal Devon University Healthcare NHS Foundation Trust,Aidence Veye,Radiology,clinical,FOI,award
+Salisbury NHS Foundation Trust,Aidence Veye,Radiology,clinical,Both,award
+Torbay and South Devon Health Care NHS Foundation Trust,Aidence Veye,Radiology,clinical,FOI,award
+University Hospital Southampton NHS Foundation Trust,Aidence Veye,Radiology,clinical,Public source,award
+University Hospitals Coventry and Warwickshire NHS Trust,Aidence Veye,Respiratory,clinical,FOI,award
+University Hospitals Dorset NHS Foundation Trust,Aidence Veye,Radiology,clinical,FOI,award
+University Hospitals of North Midlands NHS Trust,Aidence Veye,Radiology,clinical,FOI,award
+Chelsea and Westminster Hospital NHS Foundation Trust,DrDoctor,Administrative,clinical,FOI,award
+Gloucestershire Hospitals NHS Foundation Trust,DrDoctor,Administrative,operational,Public source,award
+Nottingham University Hospitals NHS Trust,DrDoctor,Administrative,operational,Public source,award
+King's College Hospital NHS Foundation Trust,GI Genius,Endoscopy,clinical,Public source,award
+NHS Grampian,GI Genius,Endoscopy,clinical,Public source,award
+NHS Lanarkshire,GI Genius,Endoscopy,clinical,Public source,award
+NHS Tayside,GI Genius,Endoscopy,clinical,Public source,award
+Worcestershire Acute Hospitals NHS Trust,GI Genius,Endoscopy,clinical,FOI,award
+Betsi Cadwaladr University Health Board,Ibex Galen,Histology,clinical,Both,award
+Buckinghamshire Healthcare NHS Trust,Ibex Galen,Pathology,clinical,FOI,award
+Cambridge University Hospitals NHS Foundation Trust,Ibex Galen,Pathology,clinical,Public source,award
+Cwm Taf Morgannwg University Health Board,Ibex Galen,Pathology,clinical,FOI,award
+North West Anglia NHS Foundation Trust,Ibex Galen,Pathology,clinical,Public source,award
+Nottingham University Hospitals NHS Trust,Ibex Galen,Pathology,clinical,Public source,award
+University Hospitals Birmingham NHS Foundation Trust,Ibex Galen,Pathology,clinical,Public source,award
+Gateshead Health NHS Foundation Trust,Kheiron Mia,Radiology,clinical,Public source,award
+NHS Grampian,Kheiron Mia,Radiology,clinical,Public source,award
+Northampton General Hospital NHS Trust,Kheiron Mia,Radiology,clinical,FOI,award
+University Hospitals of North Midlands NHS Trust,Kheiron Mia,Radiology,clinical,FOI,award
+North Bristol NHS Trust,Paige Prostate,Pathology,clinical,Public source,award
+Oxford University Hospitals NHS Foundation Trust,Paige Prostate,Pathology,clinical,Public source,award
+Buckinghamshire Healthcare NHS Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Chelsea and Westminster Hospital NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,Both,award
+Countess of Chester Hospital NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Dorset County Hospital NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Liverpool University Hospitals NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Manchester University NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Mersey and West Lancashire Teaching Hospitals NHS Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Mid Cheshire Hospitals NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+North Bristol NHS Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Sherwood Forest Hospitals NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+University Hospitals Dorset NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+Warrington and Halton Teaching Hospitals NHS Foundation Trust,Skin Analytics DERM,Dermatology,clinical,FOI,award
+King's College Hospital NHS Foundation Trust,CogStack,Organisation-wide,operational,Both,award_phase3
+Cambridge University Hospitals NHS Foundation Trust,OSAIRIS,Radiotherapy,clinical,Public source,award_phase3
+Alder Hey Children's NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Barnsley Hospital NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Bedfordshire Hospitals NHS Foundation Trust,Microsoft Copilot,Administrative,operational,FOI,copilot
+Betsi Cadwaladr University Health Board,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Buckinghamshire Healthcare NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Calderdale and Huddersfield NHS Foundation Trust,Microsoft Copilot,Administrative,operational,FOI,copilot
+Cardiff & Vale University Health Board,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Chelsea and Westminster Hospital NHS Foundation Trust,Microsoft Copilot,Administrative,operational,FOI,copilot
+Cwm Taf Morgannwg University Health Board,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+East Lancashire Hospitals NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Great Ormond Street Hospital for Children NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Hywel Dda Health Board,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Imperial College Healthcare NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+James Paget University Hospitals NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Kettering General Hospital NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Lewisham and Greenwich NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Mersey and West Lancashire Teaching Hospitals NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Mid Cheshire Hospitals NHS Foundation Trust,Microsoft Copilot,Administrative,operational,FOI,copilot
+NHS Borders,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+NHS Greater Glasgow and Clyde,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+NHS Highland,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+NHS Lanarkshire,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+NHS Lothian,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+NHS Orkney,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+NHS Shetland,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Norfolk and Norwich University Hospitals NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+North Bristol NHS Trust,Microsoft Copilot,Administrative,operational,FOI,copilot
+Northern Care Alliance NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Oxford University Hospitals NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Powys Teaching Health Board,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Sherwood Forest Hospitals NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+The Clatterbridge Cancer Centre NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+The Hillingdon Hospitals NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+The Walton Centre NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+University Hospitals Bristol and Weston NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+University Hospitals Coventry and Warwickshire NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+University Hospitals Sussex NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Velindre University NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Warrington and Halton Teaching Hospitals NHS Foundation Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+Worcestershire Acute Hospitals NHS Trust,Microsoft Copilot,Organisation-wide,operational,FOI,copilot
+"Wrightington, Wigan and Leigh NHS Foundation Trust",Microsoft Copilot,Administrative,operational,FOI,copilot
+"Barking, Havering and Redbridge University Hospitals NHS Trust",Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Betsi Cadwaladr University Health Board,Brainomix e-Stroke,Stroke,clinical,FOI,stroke
+Blackpool Teaching Hospitals NHS Foundation Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Buckinghamshire Healthcare NHS Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Both,stroke
+Cardiff & Vale University Health Board,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+County Durham and Darlington NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Public source,stroke
+Cwm Taf Morgannwg University Health Board,Brainomix e-Stroke,"Radiology, Stroke, Emergency department",clinical,FOI,stroke
+Dartford and Gravesham NHS Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Both,stroke
+East Kent Hospitals University NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Both,stroke
+East Suffolk and North Essex NHS Foundation Trust,Brainomix e-Stroke,Stroke,clinical,Both,stroke
+East and North Hertfordshire NHS Trust,Brainomix e-Stroke,"Radiology, Emergency department",clinical,FOI,stroke
+Gloucestershire Hospitals NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Great Western Hospitals NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Hywel Dda Health Board,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Liverpool Heart and Chest Hospital NHS Foundation Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Liverpool University Hospitals NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Mersey and West Lancashire Teaching Hospitals NHS Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Milton Keynes University Hospital NHS Foundation Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+NHS Tayside,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+North Bristol NHS Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Northampton General Hospital NHS Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Northern Health and Social Care Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+Northumbria Healthcare NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Public source,stroke
+Oxford University Hospitals NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Public source,stroke
+Royal Cornwall Hospitals NHS Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Royal Devon University Healthcare NHS Foundation Trust,Brainomix e-Stroke,Stroke,clinical,FOI,stroke
+Royal Papworth Hospital NHS Foundation Trust,Brainomix e-Stroke,Radiology,clinical,Both,stroke
+Salisbury NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+South Eastern Health and Social Care Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+The Walton Centre NHS Foundation Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Torbay and South Devon Health Care NHS Foundation Trust,Brainomix e-Stroke,Stroke,clinical,FOI,stroke
+University Hospitals Plymouth NHS Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,FOI,stroke
+University Hospitals Sussex NHS Foundation Trust,Brainomix e-Stroke,"Radiology, Stroke",clinical,Both,stroke
+University Hospitals of Morecambe Bay NHS Foundation Trust,Brainomix e-Stroke,Radiology,clinical,FOI,stroke
+Bedfordshire Hospitals NHS Foundation Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+King's College Hospital NHS Foundation Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Mersey and West Lancashire Teaching Hospitals NHS Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Mid Cheshire Hospitals NHS Foundation Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Mid Yorkshire Hospitals NHS Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Sandwell and West Birmingham Hospitals NHS Trust,RapidAI,"Radiology, Stroke",clinical,Public source,stroke
+The Dudley Group NHS Foundation Trust,RapidAI,"Radiology, Stroke",clinical,Public source,stroke
+The Shrewsbury and Telford Hospital NHS Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+University Hospitals Birmingham NHS Foundation Trust,RapidAI,"Radiology, Stroke",clinical,Public source,stroke
+University Hospitals Coventry and Warwickshire NHS Trust,RapidAI,Stroke,clinical,FOI,stroke
+University Hospitals Dorset NHS Foundation Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+University Hospitals of North Midlands NHS Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Western Health and Social Care Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Worcestershire Acute Hospitals NHS Trust,RapidAI,"Radiology, Stroke",clinical,FOI,stroke
+Wye Valley NHS Trust,RapidAI,"Radiology, Stroke",clinical,Both,stroke

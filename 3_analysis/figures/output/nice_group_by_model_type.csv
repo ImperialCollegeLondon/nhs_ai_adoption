@@ -1,0 +1,61 @@
+status,nice_esf_group,oecd_model_type,instances
+Deployed,Tier C: diagnose,Statistical: discriminative,51
+Deployed,Tier C: diagnose,Statistical: generative,0
+Deployed,Tier C: diagnose,Symbolic (rule-based),0
+Deployed,Tier C: diagnose,Hybrid,0
+Deployed,Tier C: diagnose,Unknown,0
+Deployed,Tier C: drive clinical management,Statistical: discriminative,165
+Deployed,Tier C: drive clinical management,Statistical: generative,0
+Deployed,Tier C: drive clinical management,Symbolic (rule-based),2
+Deployed,Tier C: drive clinical management,Hybrid,16
+Deployed,Tier C: drive clinical management,Unknown,1
+Deployed,Tier C: inform clinical management,Statistical: discriminative,0
+Deployed,Tier C: inform clinical management,Statistical: generative,1
+Deployed,Tier C: inform clinical management,Symbolic (rule-based),0
+Deployed,Tier C: inform clinical management,Hybrid,0
+Deployed,Tier C: inform clinical management,Unknown,0
+Deployed,Tier A: system service,Statistical: discriminative,15
+Deployed,Tier A: system service,Statistical: generative,62
+Deployed,Tier A: system service,Symbolic (rule-based),1
+Deployed,Tier A: system service,Hybrid,0
+Deployed,Tier A: system service,Unknown,7
+Deployed,Outside ESF scope,Statistical: discriminative,0
+Deployed,Outside ESF scope,Statistical: generative,9
+Deployed,Outside ESF scope,Symbolic (rule-based),0
+Deployed,Outside ESF scope,Hybrid,0
+Deployed,Outside ESF scope,Unknown,0
+Deployed,Not classifiable,Statistical: discriminative,0
+Deployed,Not classifiable,Statistical: generative,0
+Deployed,Not classifiable,Symbolic (rule-based),0
+Deployed,Not classifiable,Hybrid,0
+Deployed,Not classifiable,Unknown,13
+In development,Tier C: diagnose,Statistical: discriminative,1
+In development,Tier C: diagnose,Statistical: generative,0
+In development,Tier C: diagnose,Symbolic (rule-based),0
+In development,Tier C: diagnose,Hybrid,0
+In development,Tier C: diagnose,Unknown,0
+In development,Tier C: drive clinical management,Statistical: discriminative,90
+In development,Tier C: drive clinical management,Statistical: generative,0
+In development,Tier C: drive clinical management,Symbolic (rule-based),0
+In development,Tier C: drive clinical management,Hybrid,4
+In development,Tier C: drive clinical management,Unknown,1
+In development,Tier C: inform clinical management,Statistical: discriminative,0
+In development,Tier C: inform clinical management,Statistical: generative,2
+In development,Tier C: inform clinical management,Symbolic (rule-based),0
+In development,Tier C: inform clinical management,Hybrid,0
+In development,Tier C: inform clinical management,Unknown,0
+In development,Tier A: system service,Statistical: discriminative,11
+In development,Tier A: system service,Statistical: generative,80
+In development,Tier A: system service,Symbolic (rule-based),0
+In development,Tier A: system service,Hybrid,0
+In development,Tier A: system service,Unknown,13
+In development,Outside ESF scope,Statistical: discriminative,0
+In development,Outside ESF scope,Statistical: generative,2
+In development,Outside ESF scope,Symbolic (rule-based),0
+In development,Outside ESF scope,Hybrid,0
+In development,Outside ESF scope,Unknown,0
+In development,Not classifiable,Statistical: discriminative,0
+In development,Not classifiable,Statistical: generative,0
+In development,Not classifiable,Symbolic (rule-based),0
+In development,Not classifiable,Hybrid,0
+In development,Not classifiable,Unknown,2

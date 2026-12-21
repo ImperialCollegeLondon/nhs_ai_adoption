@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 55,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": null,
+  "q1_2_how_many_ai_systems_deployed_extra": "Ambient Voice pilots in clinical use as part of pilots (Oracle Health CAA; Heidi; Microsoft DAX Co-pilot). DAX Co-pilot is also used for corporate workflows. Deep Sea AI platform (e.g., AI fracture detection).",
+  "q1_3_ai_system_info": [
+    {
+      "model_name": null,
+      "model_purpose": "Varies: supports direct clinical care; administration/patient-facing; and back-office functions.",
+      "usage_type": "Clinical, administrative, and back-office/operational",
+      "status": null,
+      "departments": "Across all departments",
+      "deployment_date": "March 2024",
+      "creator_organization": null,
+      "architecture": "Machine learning",
+      "coding_language_and_packages": "Python and R",
+      "input_nature": "A variety of scanned images, plus structured and unstructured data across administrative and clinical datasets",
+      "output_nature": "Clinical decision support with a human-in-the-loop unless MHRA Class 3 medical device approved",
+      "validation_method": "Evaluation and validation are taking place while deployed to ensure it works across the population; therefore, no automated clinical decision-making is made.",
+      "monitoring_measures": "Many AI systems deployed are MHRA Class 1/II with models managed by the supplier. Internally, an AI policy requires rigorous testing and validation to ensure accuracy, reliability, and safety; regular updates and maintenance; and documentation in the clinical safety hazard log. Adheres to BS 30440:2023 \u2013 Validation Framework for AI in Healthcare.",
+      "cost_information": "Several investments across different use cases.",
+      "budget_source": "Depends on the system: some funded by ICT and the digital transformation fund; others within clinical service budgets.",
+      "regulation_and_certification": "Mainly deploying MHRA Class 2 systems; one dermatology system has Class 3 approval and is potentially being deployed."
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": true,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "For research and service evaluation AI schemes, anonymised data is used. Clinical and administrative data is used across different applications.",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No.",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No.",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": true,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "Yes \u2013 members of the strategic lay forum sit on the CEO\u2011chaired AI steering group; focus groups on AI with patient leaders; the data access committee has patient members.",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": true,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "Yes \u2013 as above: members of the strategic lay forum on the CEO\u2011chaired AI steering group; focus groups with patient leaders; the data access committee has patient members.",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "Chief Information Officer (CIO) \u2013 overall executive accountability.",
+  "q5_2_governance_policy_for_use_of_ai": true,
+  "q5_2_governance_policy_for_use_of_ai_extra": "Yes \u2013 Data & Artificial Intelligence Policy.",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": true,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "Yes.",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": true,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "Yes."
+}

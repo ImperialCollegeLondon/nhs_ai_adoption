@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": null,
+  "q1_1_how_many_ai_systems_in_development_extra": null,
+  "q1_2_how_many_ai_systems_deployed": 1,
+  "q1_2_how_many_ai_systems_deployed_extra": "Brainomix stroke AI system",
+  "q1_3_ai_system_info": [
+    {
+      "model_name": "Brainomix stroke AI system",
+      "model_purpose": "Analyse medical imaging scans for stroke.",
+      "usage_type": "clinical",
+      "status": "deployed",
+      "departments": "Radiology",
+      "deployment_date": "July 2024",
+      "creator_organization": "Brainomix (commercial entity)",
+      "architecture": "Deep learning (deep neural network)",
+      "coding_language_and_packages": "Python with deep learning frameworks such as TensorFlow or PyTorch",
+      "input_nature": "medical scan",
+      "output_nature": "annotated images and reports",
+      "validation_method": "clinical studies",
+      "monitoring_measures": "Clinical validation",
+      "cost_information": "20400",
+      "budget_source": "digital",
+      "regulation_and_certification": "Certified as a medical device under EU MDR and UK MHRA frameworks"
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": false,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "No",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": false,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "No",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": false,
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "No",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": "Patient/public will be engaged as required",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "Patient/public will be engaged as required",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "AI Steering Group that reports to IGSG",
+  "q5_2_governance_policy_for_use_of_ai": "In development (AI policy being finalised)",
+  "q5_2_governance_policy_for_use_of_ai_extra": "AI policy is developed and being finalised; use of AI systems is taken into consideration in developing the AI policy",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": "In development (AI policy being finalised)",
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": "Ongoing evaluation of an AI model's performance is taken into consideration in developing the AI policy",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": "In development (AI policy being finalised)",
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "How to monitor for bias in the AI system and how to mitigate against this is taken into consideration in developing the AI policy"
+}

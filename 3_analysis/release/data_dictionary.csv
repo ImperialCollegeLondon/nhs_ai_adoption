@@ -1,0 +1,70 @@
+﻿file,column,description
+final_census.csv,org_name,Organisation using or developing the AI system
+final_census.csv,nation,"England, Scotland, Wales or Northern Ireland"
+final_census.csv,ai_system,Harmonised name; names containing 'withheld' are systems the organisation would not name
+final_census.csv,vendor,Harmonised vendor; blank if not known
+final_census.csv,creator_type,"commercial, in-house, university or unknown"
+final_census.csv,department,Department category or categories of use
+final_census.csv,setting,"clinical, operational or unknown"
+final_census.csv,status,deployed or in-development (including pilots)
+final_census.csv,reported_date,"Date reported, YYYY-MM or YYYY where only a year was given; blank if none. For systems in development this is the date reported for the pilot or project"
+final_census.csv,nice_esf_group,NICE Evidence Standards Framework group
+final_census.csv,oecd_model_type,OECD model type
+final_census.csv,uk_registration,"UK medical device registration of the product, commercial products with a named vendor only: registered; vendor_only (vendor registered for other products); abroad_only; not_found"
+final_census.csv,uk_device_class,"Highest UK device class held, if registered"
+final_census.csv,evidence,"FOI (response to our request), Public source, or Both"
+final_census.csv,public_source_url,"Public source, where one was used"
+ai_products.csv,ai_system,Harmonised name; names containing 'withheld' are systems the organisation would not name
+ai_products.csv,vendor,Harmonised vendor; blank if not known
+ai_products.csv,creator_type,"commercial, in-house, university or unknown"
+ai_products.csv,nice_esf_group,NICE Evidence Standards Framework group
+ai_products.csv,oecd_model_type,OECD model type
+ai_products.csv,oecd_task,OECD task
+ai_products.csv,uk_registration,"UK medical device registration of the product, commercial products with a named vendor only: registered; vendor_only (vendor registered for other products); abroad_only; not_found"
+ai_products.csv,uk_device_class,"Highest UK device class held, if registered"
+ai_products.csv,n_organisations,Organisations with at least one system deployed or in development
+ai_products.csv,n_deployed,Deployed instances (one per organisation and system)
+ai_products.csv,n_in_development,"Instances in development, including pilots"
+vendors.csv,vendor,Harmonised vendor
+vendors.csv,country,Country of the vendor's headquarters
+vendors.csv,creator_types,Creator types of its systems
+vendors.csv,n_products,Unique AI systems
+vendors.csv,products,Names of its systems
+vendors.csv,n_organisations,Organisations with at least one system deployed or in development
+vendors.csv,n_deployed,Deployed instances (one per organisation and system)
+vendors.csv,n_in_development,"Instances in development, including pilots"
+organisations.csv,org_name,Organisation surveyed
+organisations.csv,nation,"England, Scotland, Wales or Northern Ireland"
+organisations.csv,ods_code,NHS ODS code (England; most devolved organisations have none)
+organisations.csv,org_type,NHS England acute typology (Small/Medium/Large/Teaching/Specialist/Multi-Service); devolved organisations assigned by the authors on the same scheme
+organisations.csv,responded,1 if the organisation answered the FOI request
+organisations.csv,foi_outcome,Outcome of the FOI request: responded (including partial replies); refused: cost limit (section 12 of the FOI Act); refused: cybersecurity; no reply
+organisations.csv,num_ai_deployed,"AI systems deployed, from the FOI response and public sources; blank for non-responders"
+organisations.csv,num_ai_in_development,"AI systems in development, including pilots; blank for non-responders"
+organisations.csv,q4_patient_data_used_for_training,"Item 4. Local patient data used to train or fine-tune AI: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q5_patient_data_collected_for_training,"Item 5. Patient data collected specifically to train AI: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q6_patient_data_shared_with_third_parties,"Item 6. Patient data shared, or planned to be shared, with third-party developers: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q8_ppi_before_deployment,"Item 8. Patient or public engagement before deployment: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q9_ppi_ongoing,"Item 9. Ongoing patient or public engagement: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q10_named_responsibility_for_ai,"Item 10. A named role, team or committee responsible for AI: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q11a_policy_ai_use,"Item 11a. Governance policy covering AI use: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q11b_policy_performance_evaluation,"Item 11b. Governance policy covering evaluation after deployment: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,q11c_policy_bias_monitoring,"Item 11c. Governance policy covering monitoring for bias: 1 yes, 0 no, blank if unanswered or the organisation did not respond"
+organisations.csv,governance_score,"Number of the three AI governance policies in place, 0-3 (items 11a-c); blank if none was answered"
+organisations.csv,beds,Average daily available overnight beds (England KH03 Q3 2025/26) or the devolved nation's published count; see beds_source
+organisations.csv,beds_source,"Source of the bed count: England KH03 or the devolved nation's own publication, which count beds differently"
+organisations.csv,league_score,"NHS England acute league table composite score, Q2 2025/26 (LOWER is better); England acute trusts only"
+organisations.csv,league_rank,League-table rank (1 = best)
+organisations.csv,league_segment,NHS Oversight Framework segment (1 best to 5)
+organisations.csv,dma_2025,2025 Digital Maturity Assessment overall score (England only)
+organisations.csv,n_departments_with_ai,"Number of department categories with a deployed system, counting Organisation-wide as one; unspecified departments are left out"
+organisations.csv,departments_with_ai,Names of the departments counted in n_departments_with_ai
+organisations.csv,n_ai_organisation_wide,Deployed systems used organisation-wide
+organisations.csv,n_ai_department_specific,Deployed systems tied to a specific department (not organisation-wide)
+organisations.csv,ai_per_department_with_ai,"n_ai_department_specific divided by the number of departments with AI, excluding Organisation-wide; blank if none"
+organisations.csv,psai,"Public-Source AI Adoption Index, 0-100; responders only"
+organisations.csv,psai_rank,"Rank on the PSAI, 1 highest"
+organisations.csv,domain_integration,PSAI domain score: AI integration
+organisations.csv,domain_development,PSAI domain score: development capability
+organisations.csv,domain_governance,PSAI domain score: governance and engagement
+organisations.csv,imputed_domains,"Domain whose score was imputed by regression, if any"

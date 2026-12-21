@@ -1,0 +1,12 @@
+sample_id,org_name,ai_name,vendor,creator_type,deployment_date,setting,status,canonical_ai_name,canonical_vendor,departments,missing_from,category,reason
+M08,Mid and South Essex NHS Foundation Trust,MS Teams Intelligent Recap,Microsoft (under the NHS national tenant boundary),commercial,unknown,operational,deployed,,Microsoft,,manual,merged,Microsoft Copilot feature; harmonised into the trust's single Microsoft Copilot row (R1)
+M19,NHS Lothian,AI Physiotherapist,Flok Health,commercial,unknown,clinical,,,,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Wysa,Wysa,commercial,unknown,clinical,,,,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Hip fracture management,Redstar AI,commercial,unknown,clinical,,,,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Veye Lung,DeepHealth,commercial,unknown,clinical,,,DeepHealth,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,BraveCX Triage,Bering,commercial,unknown,clinical,,BraveNGT,Bering,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Chest AI solution suite,Contextflow,commercial,unknown,clinical,,Context Flow ADVANCE Chest CT,contextflow,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,RITA,Deloitte,commercial,unknown,clinical,,,,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,IcoBrain,Icometrix,commercial,unknown,clinical,,,,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,CXR Insight,Lunit,commercial,unknown,clinical,,Lunit INSIGHT CXR,Lunit,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI
+M19,NHS Lothian,Sleep Apnoea Detector,Sunrise,commercial,unknown,clinical,,,,,manual,not_current,trust reports the system as abandoned; not in use at the time of the FOI

@@ -1,0 +1,28 @@
+org_name,nation,trust_type,borderline,evidence
+Aneurin Bevan Health Board,Wales,Large,,Grange University Hospital takes Cardiff University placements; not a medical school's main clinical base
+Betsi Cadwaladr University Health Board,Wales,Large,new medical school,North Wales Medical School (Bangor) first full intake Sept 2024; main base but new during the FOI period
+Cardiff & Vale University Health Board,Wales,Teaching,,University Hospital of Wales is the main clinical base of Cardiff University School of Medicine
+Cwm Taf Morgannwg University Health Board,Wales,Large,,Cardiff University placements; not a main clinical base
+Hywel Dda Health Board,Wales,Large,,Swansea University rural placements only
+Powys Teaching Health Board,Wales,Small,no acute hospital,"""Teaching"" in name but no district general hospital; community hospitals only, acute care commissioned from neighbours"
+Swansea Bay University Health Board,Wales,Teaching,,Main clinical base of Swansea University Medical School (Morriston and Singleton)
+Velindre University NHS Trust,Wales,Specialist,,Cancer centre and Welsh Blood Service; no general acute beds
+Belfast Health and Social Care Trust,Northern Ireland,Teaching,,Royal Victoria Hospital is the main clinical base of Queen's University Belfast
+Northern Health and Social Care Trust,Northern Ireland,Large,,Queen's University Belfast placements only
+South Eastern Health and Social Care Trust,Northern Ireland,Large,,Queen's University Belfast placements only
+Southern Health and Social Care Trust,Northern Ireland,Large,,Queen's University Belfast placements only
+Western Health and Social Care Trust,Northern Ireland,Large,new medical school,Ulster University School of Medicine (Magee) opened 2021 with clinical placements at Altnagelvin; new during the FOI period
+NHS Ayrshire and Arran,Scotland,Large,,University of Glasgow placements (University Hospital Crosshouse); not a main base
+NHS Borders,Scotland,Small,,Placements only
+NHS Dumfries and Galloway,Scotland,Medium,,Placements only
+NHS Fife,Scotland,Large,new medical school,University of St Andrews ScotCOM MBChB runs all clinical training in Fife; new during the FOI period
+NHS Forth Valley,Scotland,Large,,Placements only
+NHS Grampian,Scotland,Teaching,,Aberdeen Royal Infirmary is the main clinical base of the University of Aberdeen
+NHS Greater Glasgow and Clyde,Scotland,Teaching,,Queen Elizabeth University Hospital is the main clinical base of the University of Glasgow
+NHS Highland,Scotland,Large,secondary teaching site,Raigmore is the University of Aberdeen's second undergraduate teaching site plus ScotGEM; not the main base
+NHS Lanarkshire,Scotland,Large,,University of Glasgow placements; not a main base
+NHS Lothian,Scotland,Teaching,,Royal Infirmary of Edinburgh is the main clinical base of the University of Edinburgh
+NHS Orkney,Scotland,Small,island board,Island board; smaller than any English general acute trust
+NHS Shetland,Scotland,Small,island board,Island board; smaller than any English general acute trust
+NHS Tayside,Scotland,Teaching,,Ninewells is the main clinical base of the University of Dundee
+NHS Western Isles,Scotland,Small,island board,Island board; smaller than any English general acute trust

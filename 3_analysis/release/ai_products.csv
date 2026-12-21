@@ -1,0 +1,230 @@
+﻿ai_system,vendor,creator_type,nice_esf_group,oecd_model_type,oecd_task,uk_registration,uk_device_class,n_organisations,n_deployed,n_in_development
+1CMR,MyCardium,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,1,0,1
+3Mensio,3Mensio,commercial,Tier C: drive clinical management,Unknown,Recognition,registered,IIb,1,1,0
+AGFA Imaging,Agfa HealthCare,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,1,0
+AIVAL,Metalynx,commercial,Tier A: system service,Unknown,Event detection,not_found,not_applicable,1,0,1
+ARTIQ,ARTIQ,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+AZmed Rayvolve,AZmed,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,2,2,0
+Accurx Scribe,Accurx,commercial,Tier A: system service,Statistical: generative,Interaction support,vendor_only,not_applicable,3,1,2
+Aidence Veye,Aidence,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,12,12,0
+Aidoc,Aidoc,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,I,3,2,1
+AlderHey_AICoding,Alder Hey,in-house,Tier A: system service,Unknown,Recognition,,,1,0,1
+AlderHey_Admissions,Alder Hey,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,1,0
+AlderHey_ED,Alder Hey,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,1,0
+AlderHey_WNB,Alder Hey,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,1,0
+Annalise CT Brain,Harrison.ai (Annalise.ai),commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,4,1,3
+Annalise CXR,Harrison.ai (Annalise.ai),commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,30,26,4
+BHR_withheld_HeartMonitor,,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,,,1,1,0
+BHR_withheld_LungCT,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+BHR_withheld_Radiotherapy,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+BHR_withheld_Scribe,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,1,0
+Beamtree RippleDown,Beamtree,commercial,Tier A: system service,Symbolic (rule-based),Reasoning with knowledge structures,not_found,not_applicable,1,1,0
+Blackford,Blackford Analysis,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,I,1,1,0
+BluePrint,Stryker,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,1,0
+BoneXpert,Visiana (BoneXpert),commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,I,10,10,0
+Brainomix e-Stroke,Brainomix,commercial,Tier C: diagnose,Statistical: discriminative,Recognition,registered,IIb,34,34,0
+BraveNGT,Bering,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,I,1,0,1
+C2-Ai,C2-Ai (Camgenium),commercial,Tier C: drive clinical management,Statistical: discriminative,Forecasting,not_found,not_applicable,3,2,1
+CLEARNotes,33n,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,6,1,5
+CO2 AI,CO2 Analytics,commercial,Tier A: system service,Unknown,Not assigned,not_found,not_applicable,1,1,0
+CTMUHB_CCLLM,CTMUHB,in-house,Tier A: system service,Statistical: generative,Interaction support,,,1,1,0
+CTMUHB_EDAttendancePrediction,CTMUHB,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,1,0
+CTMUHB_LLM,CTMUHB,in-house,Tier A: system service,Statistical: generative,Interaction support,,,1,1,0
+CTMUHB_LibreAutoCoder,CTMUHB,in-house,Tier A: system service,Unknown,Recognition,,,1,1,0
+CW_AutomatedDischargeSummary,Chelsea & Westminster,in-house,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+CW_Dora,Chelsea & Westminster,in-house,Tier C: drive clinical management,Hybrid,Interaction support,,,1,0,1
+CW_NeoAI,Chelsea & Westminster,in-house,Tier C: drive clinical management,Statistical: discriminative,Forecasting,,,1,0,1
+CW_OcciAI,Chelsea & Westminster,in-house,Tier A: system service,Unknown,Interaction support,,,1,0,1
+CW_PIPPRA,Chelsea & Westminster,in-house,Tier C: drive clinical management,Statistical: discriminative,Forecasting,,,1,0,1
+Canon,Canon Medical Systems,commercial,Outside ESF scope,Statistical: generative,Recognition,vendor_only,not_applicable,1,1,0
+Cardiff_Scoliosis,Cardiff,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+CareFlow Ambient AI,System C,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,1,0,1
+CareFlow Vitals,System C,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,registered,I,3,2,1
+Cascader AI Platform,Cascader Limited,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,0,1
+Childhood Asthma Management,QioT,commercial,Tier C: drive clinical management,Statistical: discriminative,Forecasting,not_found,not_applicable,1,0,1
+Christie_AutoContouring,The Christie,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+Circle AI,Circle Cardiovascular Imaging,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,1,0
+CoDiagnostiX,DentalWings,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,abroad_only,not_applicable,1,1,0
+CoLumbo,Smart Soft Healthcare,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+CogStack,CogStack,in-house,Tier A: system service,Statistical: discriminative,Recognition,,,2,1,1
+Computed tomography,Canon Medical Systems,commercial,Outside ESF scope,Statistical: generative,Goal-driven optimisation,not_found,not_applicable,1,1,0
+Context Flow ADVANCE Chest CT,contextflow,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+Converse CX,Netcall,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+CrossCover,Primum Digital Ltd,commercial,Tier C: drive clinical management,Symbolic (rule-based),Reasoning with knowledge structures,registered,I,1,1,0
+Current Health Remote Monitoring,Current Health,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,registered,IIa,1,1,0
+Cydar,Cydar Medical,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,1,1,0
+Deep Medical,Deep Medical,commercial,Tier A: system service,Statistical: discriminative,Forecasting,not_found,not_applicable,1,1,0
+DeepMind AI / RETFound,Google DeepMind,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,0,1
+Deephealth,DeepHealth,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,1,1,0
+Deontics,Deontics,commercial,Tier C: drive clinical management,Symbolic (rule-based),Reasoning with knowledge structures,registered,I,1,1,0
+DictateIT,Dictate IT,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,2,1,1
+Doccla Virtual Ward Platform,Doccla,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,registered,I,2,1,1
+Dosium,Dosium,commercial,Tier C: drive clinical management,Unknown,Reasoning with knowledge structures,registered,I,1,0,1
+DrDoctor,DrDoctor (VitalHub),commercial,Tier A: system service,Statistical: discriminative,Forecasting,vendor_only,not_applicable,4,3,1
+ENDO-AID CADe,Olympus,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,2,2,0
+ESNEFT_DNAPredictor,ESNEFT,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,0,1
+ESNEFT_OutpatientScheduler,University of Essex,university,Tier A: system service,Unknown,Goal-driven optimisation,,,1,0,1
+ESNEFT_TheatreScheduler,University of Essex,university,Tier A: system service,Statistical: discriminative,Forecasting,,,1,0,1
+EastLancs_withheld_CTHead,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+EastLancs_withheld_CXR,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+EastSussex_withheld_1,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+EastSussex_withheld_Stroke,,commercial,Tier C: diagnose,Statistical: discriminative,Recognition,,,1,1,0
+EchoGo,Ultromics,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,abroad_only,not_applicable,1,1,0
+Elements,Brainlab,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+Emedgene,Illumina (Emedgene),commercial,Tier C: drive clinical management,Statistical: discriminative,Reasoning with knowledge structures,not_found,not_applicable,1,0,1
+Encompass (Epic EHR),Epic Systems,commercial,Tier C: drive clinical management,Statistical: discriminative,Forecasting,vendor_only,not_applicable,5,5,0
+Eolas Medical,Eolas,commercial,Tier C: inform clinical management,Statistical: generative,Interaction support,registered,I,2,1,1
+Epic Nebula ADS,Epic Systems,commercial,Tier A: system service,Statistical: generative,Interaction support,vendor_only,not_applicable,1,0,1
+Epic Nebula DNA,Epic Systems,commercial,Tier A: system service,Statistical: discriminative,Forecasting,vendor_only,not_applicable,1,0,1
+Epro Scribe,Epro,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,1,0,1
+Etiometry,Etiometry,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,abroad_only,not_applicable,1,0,1
+Eyeonic,Eyeonic,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,I,1,0,1
+Feops HEARTguide,Feops,commercial,Tier C: drive clinical management,Hybrid,Reasoning with knowledge structures,registered,IIa,1,1,0
+Follow Up Finder,Solventum,commercial,Tier A: system service,Unknown,Recognition,not_found,not_applicable,1,1,0
+Foundry IQ,Microsoft,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+FraiyaScan,Fraiya,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,3,0,3
+Freshservice AI agent,Freshworks,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+GE Apex,GE Healthcare,commercial,Outside ESF scope,Statistical: generative,Recognition,not_found,not_applicable,1,1,0
+GE Healthcare Aurora SPECT/CT* gamma camera,GE Healthcare,commercial,Outside ESF scope,Statistical: generative,Recognition,not_found,not_applicable,1,1,0
+GI Genius,Medtronic,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,6,5,1
+GSTT_AutoSegCT,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+GSTT_Dental,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+GSTT_DidNotAttend,GSTT,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,1,0
+GSTT_EndominerAI,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+GSTT_OsteoAI,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+GSTT_OsteoHand,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+GSTT_ScaphX,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+GSTT_Spirometry,GSTT,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+GitHub Copilot,Microsoft,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+Gleamer BoneAge,Gleamer,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+Gleamer BoneView,Gleamer,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,13,7,6
+HLH Lung Cancer Screening Programme,HLH Group,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,1,0
+Halo PD-L1 AI,Indica,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+HeartFlow FFRCT,HeartFlow,commercial,Tier C: drive clinical management,Hybrid,Recognition,registered,IIb,14,13,1
+Heidi Health,Heidi Health,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,14,2,12
+Helptalk,DALS,commercial,Not classifiable,Unknown,Not assigned,not_found,not_applicable,1,0,1
+Hull_withheld_LungScreening,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+Hull_withheld_Stroke,,commercial,Tier C: diagnose,Statistical: discriminative,Recognition,,,1,1,0
+IBM AWS Citizen Engagement Model,IBM,commercial,Tier A: system service,Unknown,Interaction support,not_found,not_applicable,1,0,1
+IBM Celonis,IBM,commercial,Tier A: system service,Unknown,Event detection,not_found,not_applicable,1,0,1
+ICHT_DidNotAttend,ICHT,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,0,1
+ICHT_withheld_LLM,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+ICHT_withheld_dermatology,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+Ibex BoneDensity,Ibex Innovations,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,0,1
+Ibex Galen,Ibex Medical Analytics,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,other,9,7,2
+InPhase AI Summarisation,InPhase,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,0,1
+Jigsaw AI Clinical Coding,Jigsaw Medical,commercial,Tier A: system service,Unknown,Recognition,not_found,not_applicable,2,0,2
+Kheiron Mia,DeepHealth,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,5,4,1
+Ki67 APP,Visiopharm,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,other,1,0,1
+Koios Thyroid,Koios,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+Krisp AI Meeting Assistant,Krisp Technologies Inc.,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,0,1
+Lancashire_LLM,Lancashire Teaching Hospital,in-house,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Leeds_withheld_Radiology,,unknown,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+Leeds_withheld_Radiotherapy_1,,unknown,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+Leeds_withheld_Radiotherapy_2,,unknown,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+Lesion ID Pro,MIM Software,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,abroad_only,not_applicable,1,1,0
+Limbus Contour,Radformation,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,3,3,0
+Lucida Medical Pi,Lucida Medical,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,6,3,3
+Luna Rova,MBI Health,commercial,Tier A: system service,Statistical: discriminative,Recognition,not_found,not_applicable,2,1,1
+Lung Vision,BodyVision,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,abroad_only,not_applicable,1,1,0
+Lunit INSIGHT CXR,Lunit,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+Lunit INSIGHT MMG,Lunit,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+Lyrebird AI Scribe,Lyrebird Health,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,2,1,1
+MIDI brain MRI,King's College London,university,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+MIM,MIM Software,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+MRSA Application,Kiestra,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,1,0
+MVision AI,MVision AI,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,3,2,1
+MWL_Homecare_AI,MWL,in-house,Tier A: system service,Statistical: discriminative,Recognition,,,1,0,1
+MWL_withheld_Cardiology,,unknown,Not classifiable,Unknown,Not assigned,,,1,0,1
+Mediaire mdprostate,Mediaire,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,1,1,0
+Medway_admin,,commercial,Tier A: system service,Unknown,Interaction support,,,1,1,0
+MedwiseAI,Medwise AI,commercial,Tier C: inform clinical management,Statistical: generative,Interaction support,not_found,not_applicable,1,0,1
+MiADE,UCLH,in-house,Tier A: system service,Statistical: discriminative,Recognition,,,1,1,0
+Microsoft Copilot,Microsoft,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,67,41,26
+Microsoft Dragon Copilot,Microsoft,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,3,1,2
+Microsoft Dragon Medical One,Microsoft,commercial,Tier A: system service,Statistical: discriminative,Recognition,vendor_only,not_applicable,4,3,1
+Microsoft Teams Premium,Microsoft,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+Mobius,Mobius MD,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+NESCT_withheld_Assistant_1,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+NESCT_withheld_Assistant_2,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Neocam,42 Technology,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,0,1
+Netcall DNA Predictor,Netcall,commercial,Tier A: system service,Statistical: discriminative,Forecasting,not_found,not_applicable,1,0,1
+NextGen MDT,Axana,commercial,Tier A: system service,Unknown,Not assigned,not_found,not_applicable,1,0,1
+NorthBristol_withheld_HandoverAssistant,,unknown,Tier A: system service,Statistical: generative,Interaction support,,,1,1,0
+NorthBristol_withheld_Mammography,,unknown,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+NorthBristol_withheld_ProstateCancer,,unknown,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+NorthBristol_withheld_Radiotherapy,,unknown,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+NorthBristol_withheld_Scribe,,unknown,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Nottingham_RAGModel,,unknown,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Nottingham_withheld_Scribe,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Nue Health,Nue Health,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,not_found,not_applicable,2,1,1
+OMOM VueSmart,Acquillant,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,1,0
+OSAIRIS,Cambridge University Hospitals,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+Omni AI Scribe,Augnito,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,other,1,0,1
+Optellum VNC,Optellum,commercial,Tier C: drive clinical management,Statistical: discriminative,Forecasting,registered,IIb,1,0,1
+Oracle Clinical AI Agent,Oracle,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,4,0,4
+OtterAI,Otter.ai,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+Owkin BRCA Detection Tool,Owkin,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+Paige Prostate,Paige AI,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,abroad_only,not_applicable,2,2,0
+PainChek,PainChek,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,I,1,0,1
+Pallux,Pangaea Data,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,0,1
+PanProfiler Breast,Panakeia,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+Papworth_CFMonitoring,Royal Papworth,in-house,Tier C: drive clinical management,Statistical: discriminative,Forecasting,,,1,0,1
+Patient Status Engine (PSE),Isansys Lifecare,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,registered,other,1,1,0
+Plymouth_PostOpMPI_LLM,,unknown,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Pontiro Pilot,Pontiro,commercial,Tier A: system service,Unknown,Recognition,not_found,not_applicable,1,0,1
+QP-Prostate,Quibim,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+Quail,Quantium,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,0,1
+Qualitopix,Visiopharm,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,1,0,1
+Qure.ai qCT,Qure.ai,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,3,2,1
+Qure.ai qXR,Qure.ai,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,12,10,2
+RBfracture,Radiobotics,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,9,3,6
+RUBath_CTPA,Royal United Hospitals Bath,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+RadFormation,Radformation,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,1,0
+RapidAI,RapidAI (iSchemaView),commercial,Tier C: diagnose,Statistical: discriminative,Recognition,registered,IIa,15,15,0
+RayStation auto-segmentation,RaySearch Laboratories,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIb,1,1,0
+Retinsight,RetInSight GmbH,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+Rotherham_AIHub,Rotherham,in-house,Tier A: system service,Unknown,Not assigned,,,1,1,0
+Rotherham_AIPatientSummaries,Rotherham,in-house,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+RoyalBerkshire_withheld_OutpatientScheduling,,in-house,Tier A: system service,Unknown,Goal-driven optimisation,,,1,1,0
+RoyalCornwall_CARES,Royal Cornwall,in-house,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,0,1
+SEHSCT_withheld_Assistant_1,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,1,0
+SEHSCT_withheld_Assistant_2,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+SEHSCT_withheld_Scribe,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+SHSCT_withheld_1,,unknown,Not classifiable,Unknown,Not assigned,,,1,1,0
+SHSCT_withheld_2,,unknown,Not classifiable,Unknown,Not assigned,,,1,1,0
+SHSCT_withheld_4,,unknown,Not classifiable,Unknown,Not assigned,,,1,1,0
+Sanome Digital Twin,Sanome,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,not_found,not_applicable,1,0,1
+Sanome MEMORI,Sanome,commercial,Tier C: drive clinical management,Statistical: discriminative,Event detection,registered,other,1,0,1
+Shrewsbury_withheld_Scribe,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+Siemens Deep Resolve,Siemens Healthineers,commercial,Outside ESF scope,Statistical: generative,Recognition,vendor_only,not_applicable,2,2,0
+SimConverse,SimConverse,commercial,Outside ESF scope,Statistical: generative,Interaction support,not_found,not_applicable,2,0,2
+SimFlow,SimFlow,commercial,Tier A: system service,Statistical: generative,Interaction support,not_found,not_applicable,1,0,1
+Skin Analytics DERM,Skin Analytics,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,registered,III,15,12,3
+SmartSpeed,Philips,commercial,Outside ESF scope,Statistical: generative,Recognition,not_found,not_applicable,2,2,0
+Somerset_EDAdmissionPrediction,Somerset,in-house,Tier A: system service,Statistical: discriminative,Forecasting,,,1,0,1
+SouthTees_withheld_Pathology,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+SouthTees_withheld_Radiotherapy,,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,,,1,1,0
+SpeechAmbient,G2 Speech,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,1,0,1
+StrokeViewer,Nicolab,commercial,Tier C: diagnose,Statistical: discriminative,Recognition,registered,IIa,1,0,1
+Synthesia,Synthesia Limited,commercial,Outside ESF scope,Statistical: generative,Interaction support,not_found,not_applicable,1,1,0
+T-Pro,T-Pro,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,I,3,1,2
+TAPFLO (TrakCare Artificial Intelligence Patient Flow Optimisation),Intersystems,commercial,Tier A: system service,Unknown,Goal-driven optimisation,registered,I,1,0,1
+TORTUS AI Scribe,Tortus AI,commercial,Tier A: system service,Statistical: generative,Interaction support,registered,IIa,2,1,1
+The Evidence Company Agent,The Evidence Company,commercial,Tier A: system service,Unknown,Interaction support,registered,I,1,0,1
+TrafficLog Fleet Telematics,Questar,commercial,Tier A: system service,Unknown,Not assigned,not_found,not_applicable,1,1,0
+UNiD Hub Adaptive Spine Intelligence,Medtronic,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,vendor_only,not_applicable,1,0,1
+Ufonia Dora,Ufonia,commercial,Tier C: drive clinical management,Hybrid,Interaction support,registered,I,4,2,2
+WestHerts_DischargeAI,West Hertfordshire,in-house,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+WestSuffolk_withheld_1,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_2,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_3,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_4,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_5,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_6,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_7,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_8,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WestSuffolk_withheld_9,,commercial,Not classifiable,Unknown,Not assigned,,,1,1,0
+WyeValley_withheld_NurseScribe,,commercial,Tier A: system service,Statistical: generative,Interaction support,,,1,0,1
+deepcOS,deepc,commercial,Tier C: drive clinical management,Statistical: discriminative,Recognition,not_found,not_applicable,7,6,1
+iMagicle,imagicle,commercial,Tier A: system service,Unknown,Interaction support,not_found,not_applicable,1,0,1

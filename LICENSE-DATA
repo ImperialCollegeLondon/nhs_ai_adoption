@@ -1,0 +1,17 @@
+Data licence
+
+The data compiled by the authors in this repository (1_extraction/json/,
+1_extraction/validation/, 2_tables/, the outputs in 3_analysis/ and
+4_external/compiled/) are
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026, Alfred J. Balston, Jacob N. R. Walker, Noura Ezaz-Nikpay,
+Amy P. K. Nelson, Mohamad Zeina, Ioanna Tzoulaki and A. Aldo Faisal
+
+You are free to share and adapt the material for any purpose, provided you give
+appropriate credit (see CITATION.cff), link to the licence and indicate if
+changes were made.
+
+Third-party data in the rest of 4_external/ is not covered by this licence and
+keeps its original terms; see SOURCES.md.

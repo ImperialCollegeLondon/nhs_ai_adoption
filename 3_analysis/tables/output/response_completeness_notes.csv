@@ -1,0 +1,33 @@
+quantity,value
+surveyed,161
+responders,137
+reporting AI,117
+reporting no AI,20
+AI responders answering every question,86
+refused: cost,14
+refused: cybersecurity,5
+no reply,5
+systems reported,483
+reported as deployed,335
+added,33
+merged,19
+excluded in harmonisation,19
+excluded: research only,13
+excluded: no clear AI,6
+harmonised FOI systems,478
+harmonised FOI deployed,291
+public-source systems,71
+public-source deployed,52
+public-source deployed dated,52
+all systems,549
+all deployed,343
+all deployed dated,256
+item 4: answers added by the no-AI rule,0
+item 5: answers added by the no-AI rule,0
+item 6: answers added by the no-AI rule,0
+item 8: answers added by the no-AI rule,0
+item 9: answers added by the no-AI rule,0
+item 10: answers added by the no-AI rule,19
+item 11a: answers added by the no-AI rule,12
+item 11b: answers added by the no-AI rule,12
+item 11c: answers added by the no-AI rule,12

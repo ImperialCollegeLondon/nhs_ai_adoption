@@ -1,0 +1,809 @@
+"Table 6: Trust catchment populations by index of multiple deprivation (IMD), acute trust, admission type and selection method. 2023 and 2024 catchment years (3 year combined hospital admissions data for financial years 2021 to 2022 to 2023 to 2024 and 2022 to 2023 to 2024 to 2025)"
+This worksheet contains one table.
+"Catchment
+year","Admission
+type","Trust
+code","Trust
+name",IMD score proportion,Total catchment,IMD score,IMD Rank
+2023,All Admissions,R0A,Manchester University NHS Foundation Trust,34564031.700000003,1186535,29.1,19
+2023,All Admissions,R0B,South Tyneside and Sunderland NHS Foundation Trust,13753714.77,428182,32.1,8
+2023,All Admissions,R0D,University Hospitals Dorset NHS Foundation Trust,8590106.3100000005,534020,16.100000000000001,109
+2023,All Admissions,R1F,Isle of Wight NHS Trust,2854176.39,115990,24.6,45
+2023,All Admissions,R1H,Barts Health NHS Trust,28728863.73,1073167,26.8,30
+2023,All Admissions,R1K,London North West University Healthcare NHS Trust,13842195.529999999,588417,23.5,51
+2023,All Admissions,RA2,Royal Surrey County Hospital NHS Foundation Trust,3228634.68,324777,9.9,134
+2023,All Admissions,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,11449474.76,599784,19.100000000000001,88
+2023,All Admissions,RA9,Torbay and South Devon NHS Foundation Trust,5390043.7699999996,244172,22.1,65
+2023,All Admissions,RAE,Bradford Teaching Hospitals NHS Foundation Trust,15853077.83,405934,39.1,1
+2023,All Admissions,RAJ,Mid and South Essex NHS Foundation Trust,20034411.98,1096192,18.3,95
+2023,All Admissions,RAL,Royal Free London NHS Foundation Trust,22038638.539999999,909237,24.2,47
+2023,All Admissions,RAN,Royal National Orthopaedic Hospital NHS Trust,991098.41,53046,18.7,93
+2023,All Admissions,RAS,The Hillingdon Hospitals NHS Foundation Trust,5269830.8600000003,240750,21.9,69
+2023,All Admissions,RAX,Kingston and Richmond NHS Foundation Trust,3685386.62,340247,10.8,133
+2023,All Admissions,RBD,Dorset County Hospital NHS Foundation Trust,3555311.71,189662,18.7,92
+2023,All Admissions,RBK,Walsall Healthcare NHS Trust,8241793.0999999996,260491,31.6,10
+2023,All Admissions,RBL,Wirral University Teaching Hospital NHS Foundation Trust,7870569.3799999999,295741,26.6,33
+2023,All Admissions,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,15213979.85,571033,26.6,31
+2023,All Admissions,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,1487955.67,57473,25.9,37
+2023,All Admissions,RBS,Alder Hey Children's NHS Foundation Trust,3776851.12,116281,32.5,7
+2023,All Admissions,RBT,Mid Cheshire Hospitals NHS Foundation Trust,4656817.7,262021,17.8,101
+2023,All Admissions,RBV,The Christie NHS Foundation Trust,1281817.42,55401,23.1,54
+2023,All Admissions,RC9,Bedfordshire Hospitals NHS Foundation Trust,12623317.32,628749,20.100000000000001,81
+2023,All Admissions,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,8299542.4400000004,489818,16.899999999999999,104
+2023,All Admissions,RCD,Harrogate and District NHS Foundation Trust,2119080.3199999998,184798,11.5,132
+2023,All Admissions,RCF,Airedale NHS Foundation Trust,3922195.16,178302,22,66
+2023,All Admissions,RCU,Sheffield Children's NHS Foundation Trust,2547214.94,86371,29.5,18
+2023,All Admissions,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",5177436.83,206527,25.1,42
+2023,All Admissions,RD1,Royal United Hospitals Bath NHS Foundation Trust,5611677.4400000004,413765,13.6,119
+2023,All Admissions,RD8,Milton Keynes University Hospital NHS Foundation Trust,5087230.3499999996,294313,17.3,103
+2023,All Admissions,RDE,East Suffolk and North Essex NHS Foundation Trust,14127885.67,680319,20.8,77
+2023,All Admissions,RDU,Frimley Health NHS Foundation Trust,8464603.5,700278,12.1,127
+2023,All Admissions,REF,Royal Cornwall Hospitals NHS Trust,9401846.9600000009,423494,22.2,63
+2023,All Admissions,REM,Liverpool University Hospitals NHS Foundation Trust,16457952.869999999,500545,32.9,5
+2023,All Admissions,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,375091.96,13728,27.3,27
+2023,All Admissions,REP,Liverpool Women's NHS Foundation Trust,4665326.33,130446,35.799999999999997,3
+2023,All Admissions,RET,The Walton Centre NHS Foundation Trust,907666.11,32734,27.7,25
+2023,All Admissions,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",12621284.779999999,577853,21.8,70
+2023,All Admissions,RFF,Barnsley Hospital NHS Foundation Trust,6366131.7300000004,221757,28.7,21
+2023,All Admissions,RFR,The Rotherham NHS Foundation Trust,6830558.5499999998,220737,30.9,13
+2023,All Admissions,RFS,Chesterfield Royal Hospital NHS Foundation Trust,5451335.9900000002,251180,21.7,71
+2023,All Admissions,RGM,Royal Papworth Hospital NHS Foundation Trust,1812611.74,110236,16.399999999999999,108
+2023,All Admissions,RGN,North West Anglia NHS Foundation Trust,9838981.3399999999,515034,19.100000000000001,87
+2023,All Admissions,RGP,James Paget University Hospitals NHS Foundation Trust,5787659.54,203441,28.4,22
+2023,All Admissions,RGR,West Suffolk NHS Foundation Trust,4250030.32,251230,16.899999999999999,105
+2023,All Admissions,RGT,Cambridge University Hospitals NHS Foundation Trust,7206774.8499999996,575336,12.5,124
+2023,All Admissions,RH5,Somerset NHS Foundation Trust,9104240.9600000009,470254,19.399999999999999,85
+2023,All Admissions,RH8,Royal Devon University Healthcare NHS Foundation Trust,11082569,598121,18.5,94
+2023,All Admissions,RHM,University Hospital Southampton NHS Foundation Trust,11176633.310000001,624961,17.899999999999999,98
+2023,All Admissions,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,17816182.84,669163,26.6,32
+2023,All Admissions,RHU,Portsmouth Hospitals University NHS Trust,11175384.550000001,568519,19.7,83
+2023,All Admissions,RHW,Royal Berkshire NHS Foundation Trust,5677241.2400000002,485040,11.7,131
+2023,All Admissions,RJ1,Guy's and St Thomas' NHS Foundation Trust,17361449.539999999,835045,20.8,76
+2023,All Admissions,RJ2,Lewisham and Greenwich NHS Trust,11262752.41,505184,22.3,60
+2023,All Admissions,RJ6,Croydon Health Services NHS Trust,5835730.6900000004,260055,22.4,59
+2023,All Admissions,RJ7,St George's University Hospitals NHS Foundation Trust,7874452.8200000003,507499,15.5,112
+2023,All Admissions,RJC,South Warwickshire University NHS Foundation Trust,3253369.42,273940,11.9,130
+2023,All Admissions,RJE,University Hospitals of North Midlands NHS Trust,15231242.93,666088,22.9,57
+2023,All Admissions,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,9575911.2300000004,362443,26.4,34
+2023,All Admissions,RJN,East Cheshire NHS Trust,1525110.71,118791,12.8,123
+2023,All Admissions,RJR,Countess of Chester Hospital NHS Foundation Trust,3539312.28,196271,18,97
+2023,All Admissions,RJZ,King's College Hospital NHS Foundation Trust,13282219.27,705472,18.8,90
+2023,All Admissions,RK5,Sherwood Forest Hospitals NHS Foundation Trust,7998381.3499999996,334057,23.9,48
+2023,All Admissions,RK9,University Hospitals Plymouth NHS Trust,10537289.460000001,480751,21.9,68
+2023,All Admissions,RKB,University Hospitals Coventry and Warwickshire NHS Trust,12552811,559119,22.5,58
+2023,All Admissions,RKE,Whittington Health NHS Trust,5099302.71,202297,25.2,41
+2023,All Admissions,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,898311.06,50333,17.8,99
+2023,All Admissions,RL4,The Royal Wolverhampton NHS Trust,12708860.91,469789,27.1,29
+2023,All Admissions,RLQ,Wye Valley NHS Trust,3297729.94,175415,18.8,91
+2023,All Admissions,RLT,George Eliot Hospital NHS Trust,3804734.76,176315,21.6,73
+2023,All Admissions,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,11481525.119999999,608475,18.899999999999999,89
+2023,All Admissions,RM3,Northern Care Alliance NHS Foundation Trust,24355554.82,761145,32,9
+2023,All Admissions,RMC,Bolton NHS Foundation Trust,9907598.3300000001,319259,31,12
+2023,All Admissions,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,5627544.3200000003,190004,29.6,17
+2023,All Admissions,RN3,Great Western Hospitals NHS Foundation Trust,5554688.9800000004,361386,15.4,115
+2023,All Admissions,RN5,Hampshire Hospitals NHS Foundation Trust,5570411.8300000001,467791,11.9,128
+2023,All Admissions,RN7,Dartford and Gravesham NHS Trust,5965530.04,306617,19.5,84
+2023,All Admissions,RNA,The Dudley Group NHS Foundation Trust,8739944.8599999994,357633,24.4,46
+2023,All Admissions,RNN,North Cumbria Integrated Care NHS Foundation Trust,5888934.1100000003,257339,22.9,56
+2023,All Admissions,RNQ,Kettering General Hospital NHS Foundation Trust,5465263.3799999999,299585,18.2,96
+2023,All Admissions,RNS,Northampton General Hospital NHS Trust,6682335.5999999996,376870,17.7,102
+2023,All Admissions,RNZ,Salisbury NHS Foundation Trust,3183544.18,220712,14.4,116
+2023,All Admissions,RP4,Great Ormond Street Hospital For Children NHS Foundation Trust,1893329.39,86131,22,67
+2023,All Admissions,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,10825034.800000001,385009,28.1,23
+2023,All Admissions,RP6,Moorfields Eye Hospital NHS Foundation Trust,4368459.2699999996,196131,22.3,61
+2023,All Admissions,RPA,Medway NHS Foundation Trust,8144133.5300000003,325047,25.1,43
+2023,All Admissions,RPC,Queen Victoria Hospital NHS Foundation Trust,2032515.74,123007,16.5,107
+2023,All Admissions,RPY,The Royal Marsden NHS Foundation Trust,925053.81,67684,13.7,118
+2023,All Admissions,RQ3,Birmingham Women's and Children's NHS Foundation Trust,8173323.3300000001,249190,32.799999999999997,6
+2023,All Admissions,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,11257905.18,548309,20.5,78
+2023,All Admissions,RQW,The Princess Alexandra Hospital NHS Trust,3799845.22,244524,15.5,111
+2023,All Admissions,RQX,Homerton Healthcare NHS Foundation Trust,8498527.2599999998,284704,29.9,16
+2023,All Admissions,RR7,Gateshead Health NHS Foundation Trust,4900301.2,176142,27.8,24
+2023,All Admissions,RR8,Leeds Teaching Hospitals NHS Trust,22134881.68,875524,25.3,40
+2023,All Admissions,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",7003621.5499999998,282395,24.8,44
+2023,All Admissions,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,1828387.27,69534,26.3,36
+2023,All Admissions,RRK,University Hospitals Birmingham NHS Foundation Trust,34129175.960000001,1109216,30.8,14
+2023,All Admissions,RRV,University College London Hospitals NHS Foundation Trust,12656263.24,547341,23.1,55
+2023,All Admissions,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,17414963.710000001,660924,26.3,35
+2023,All Admissions,RTE,Gloucestershire Hospitals NHS Foundation Trust,9137723.5399999991,594214,15.4,114
+2023,All Admissions,RTF,Northumbria Healthcare NHS Foundation Trust,8492225.1999999993,383581,22.1,64
+2023,All Admissions,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,16345750.529999999,807480,20.2,80
+2023,All Admissions,RTH,Oxford University Hospitals NHS Foundation Trust,10103365.390000001,849779,11.9,129
+2023,All Admissions,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,4152272.17,322993,12.9,122
+2023,All Admissions,RTP,Surrey and Sussex Healthcare NHS Trust,5025402.49,376104,13.4,120
+2023,All Admissions,RTR,South Tees Hospitals NHS Foundation Trust,13840326.449999999,475862,29.1,20
+2023,All Admissions,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,5879601.3300000001,293812,20,82
+2023,All Admissions,RVJ,North Bristol NHS Trust,8346808.9900000002,526357,15.9,110
+2023,All Admissions,RVR,Epsom and St Helier University Hospitals NHS Trust,4387631.4800000004,361272,12.1,126
+2023,All Admissions,RVV,East Kent Hospitals University NHS Foundation Trust,15242654.24,637216,23.9,50
+2023,All Admissions,RVW,North Tees and Hartlepool NHS Foundation Trust,8437986.5800000001,270145,31.2,11
+2023,All Admissions,RWA,Hull University Teaching Hospitals NHS Trust,14165678.77,551031,25.7,39
+2023,All Admissions,RWD,United Lincolnshire Teaching Hospitals NHS Trust,11808883.07,506327,23.3,52
+2023,All Admissions,RWE,University Hospitals of Leicester NHS Trust,20355367.25,962802,21.1,75
+2023,All Admissions,RWF,Maidstone and Tunbridge Wells NHS Trust,7975853.2599999998,514969,15.5,113
+2023,All Admissions,RWG,West Hertfordshire Teaching Hospitals NHS Trust,4975001.3,381836,13,121
+2023,All Admissions,RWH,East and North Hertfordshire NHS Trust,5921200.1299999999,424049,14,117
+2023,All Admissions,RWJ,Stockport NHS Foundation Trust,5641668.0800000001,295159,19.100000000000001,86
+2023,All Admissions,RWP,Worcestershire Acute Hospitals NHS Trust,9134660.9900000002,512114,17.8,100
+2023,All Admissions,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,4697269.04,220687,21.3,74
+2023,All Admissions,RWY,Calderdale and Huddersfield NHS Foundation Trust,10319280.119999999,399287,25.8,38
+2023,All Admissions,RX1,Nottingham University Hospitals NHS Trust,19251943.920000002,865588,22.2,62
+2023,All Admissions,RXC,East Sussex Healthcare NHS Trust,8246520.0800000001,344478,23.9,49
+2023,All Admissions,RXF,Mid Yorkshire Teaching NHS Trust,14107628.52,514921,27.4,26
+2023,All Admissions,RXK,Sandwell and West Birmingham Hospitals NHS Trust,15952938.51,429742,37.1,2
+2023,All Admissions,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,8890456.5700000003,297747,29.9,15
+2023,All Admissions,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,9958181.25,460263,21.6,72
+2023,All Admissions,RXP,County Durham and Darlington NHS Foundation Trust,12027486.43,443141,27.1,28
+2023,All Admissions,RXQ,Buckinghamshire Healthcare NHS Trust,5033062.95,408996,12.3,125
+2023,All Admissions,RXR,East Lancashire Hospitals NHS Trust,15396439.810000001,463695,33.200000000000003,4
+2023,All Admissions,RXW,The Shrewsbury and Telford Hospital NHS Trust,8091493.8399999999,399570,20.3,79
+2023,All Admissions,RYJ,Imperial College Healthcare NHS Trust,16081979.48,690756,23.3,53
+2023,All Admissions,RYR,University Hospitals Sussex NHS Foundation Trust,15967282.880000001,957490,16.7,106
+2023,Elective,R0A,Manchester University NHS Foundation Trust,35171696.219999999,1223270,28.8,22
+2023,Elective,R0B,South Tyneside and Sunderland NHS Foundation Trust,14338120.699999999,453676,31.6,10
+2023,Elective,R0D,University Hospitals Dorset NHS Foundation Trust,8680145.6600000001,540089,16.100000000000001,110
+2023,Elective,R1F,Isle of Wight NHS Trust,2708324.1,110187,24.6,44
+2023,Elective,R1H,Barts Health NHS Trust,26826778.77,1007626,26.6,31
+2023,Elective,R1K,London North West University Healthcare NHS Trust,12459333.76,525216,23.7,52
+2023,Elective,RA2,Royal Surrey County Hospital NHS Foundation Trust,3262358.21,324940,10,134
+2023,Elective,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,11697048.869999999,623201,18.8,92
+2023,Elective,RA9,Torbay and South Devon NHS Foundation Trust,5150808.84,232631,22.1,66
+2023,Elective,RAE,Bradford Teaching Hospitals NHS Foundation Trust,15531233.800000001,403775,38.5,1
+2023,Elective,RAJ,Mid and South Essex NHS Foundation Trust,19327789.530000001,1059042,18.3,96
+2023,Elective,RAL,Royal Free London NHS Foundation Trust,20883287.530000001,860321,24.3,46
+2023,Elective,RAN,Royal National Orthopaedic Hospital NHS Trust,1867845.75,98197,19,90
+2023,Elective,RAS,The Hillingdon Hospitals NHS Foundation Trust,4369691.54,209736,20.8,76
+2023,Elective,RAX,Kingston and Richmond NHS Foundation Trust,3120074.84,291168,10.7,133
+2023,Elective,RBD,Dorset County Hospital NHS Foundation Trust,3489676.66,185603,18.8,91
+2023,Elective,RBK,Walsall Healthcare NHS Trust,7048227.2800000003,217399,32.4,7
+2023,Elective,RBL,Wirral University Teaching Hospital NHS Foundation Trust,7540562.5700000003,285144,26.4,33
+2023,Elective,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,13857567.529999999,526899,26.3,36
+2023,Elective,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,1896326.36,70121,27,30
+2023,Elective,RBS,Alder Hey Children's NHS Foundation Trust,4174252.57,130579,32,9
+2023,Elective,RBT,Mid Cheshire Hospitals NHS Foundation Trust,4226218.66,238521,17.7,101
+2023,Elective,RBV,The Christie NHS Foundation Trust,2157473.87,89868,24,48
+2023,Elective,RC9,Bedfordshire Hospitals NHS Foundation Trust,11680671.48,581043,20.100000000000001,81
+2023,Elective,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,7869998.75,468571,16.8,106
+2023,Elective,RCD,Harrogate and District NHS Foundation Trust,2175037.7799999998,187357,11.6,132
+2023,Elective,RCF,Airedale NHS Foundation Trust,3715241.7,165724,22.4,59
+2023,Elective,RCU,Sheffield Children's NHS Foundation Trust,3515660,116389,30.2,15
+2023,Elective,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",4695868.74,186695,25.2,42
+2023,Elective,RD1,Royal United Hospitals Bath NHS Foundation Trust,5117668.74,378727,13.5,119
+2023,Elective,RD8,Milton Keynes University Hospital NHS Foundation Trust,4741162.82,275018,17.2,103
+2023,Elective,RDE,East Suffolk and North Essex NHS Foundation Trust,13672189.57,659650,20.7,77
+2023,Elective,RDU,Frimley Health NHS Foundation Trust,7901651.04,655847,12,129
+2023,Elective,REF,Royal Cornwall Hospitals NHS Trust,9439584.25,424935,22.2,63
+2023,Elective,REM,Liverpool University Hospitals NHS Foundation Trust,19664466.899999999,600829,32.700000000000003,6
+2023,Elective,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,560876.29,19520,28.7,23
+2023,Elective,REP,Liverpool Women's NHS Foundation Trust,1976248.5,57575,34.299999999999997,3
+2023,Elective,RET,The Walton Centre NHS Foundation Trust,1465549.1,50505,29,19
+2023,Elective,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",11883803.82,546531,21.7,72
+2023,Elective,RFF,Barnsley Hospital NHS Foundation Trust,5733094.79,197873,29,20
+2023,Elective,RFR,The Rotherham NHS Foundation Trust,5979075.5499999998,194091,30.8,13
+2023,Elective,RFS,Chesterfield Royal Hospital NHS Foundation Trust,4788915.8,220470,21.7,73
+2023,Elective,RGM,Royal Papworth Hospital NHS Foundation Trust,2497419.5,151627,16.5,107
+2023,Elective,RGN,North West Anglia NHS Foundation Trust,9329127.3699999992,483369,19.3,86
+2023,Elective,RGP,James Paget University Hospitals NHS Foundation Trust,5654218.6900000004,199599,28.3,24
+2023,Elective,RGR,West Suffolk NHS Foundation Trust,3991665.89,236703,16.899999999999999,104
+2023,Elective,RGT,Cambridge University Hospitals NHS Foundation Trust,7848426.3700000001,607666,12.9,123
+2023,Elective,RH5,Somerset NHS Foundation Trust,8614962.9199999999,444344,19.399999999999999,85
+2023,Elective,RH8,Royal Devon University Healthcare NHS Foundation Trust,11310554.199999999,609276,18.600000000000001,94
+2023,Elective,RHM,University Hospital Southampton NHS Foundation Trust,11721494.59,654686,17.899999999999999,99
+2023,Elective,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,19896431.420000002,754352,26.4,34
+2023,Elective,RHU,Portsmouth Hospitals University NHS Trust,11323822.25,580069,19.5,83
+2023,Elective,RHW,Royal Berkshire NHS Foundation Trust,6019337.4199999999,510451,11.8,131
+2023,Elective,RJ1,Guy's and St Thomas' NHS Foundation Trust,21731857.329999998,1058543,20.5,78
+2023,Elective,RJ2,Lewisham and Greenwich NHS Trust,8736411.6799999997,393871,22.2,64
+2023,Elective,RJ6,Croydon Health Services NHS Trust,5620729.8300000001,254083,22.1,67
+2023,Elective,RJ7,St George's University Hospitals NHS Foundation Trust,7668789.46,506389,15.1,115
+2023,Elective,RJC,South Warwickshire University NHS Foundation Trust,3081233.28,253520,12.2,126
+2023,Elective,RJE,University Hospitals of North Midlands NHS Trust,14947334.49,649992,23,55
+2023,Elective,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,8742420.4299999997,333910,26.2,37
+2023,Elective,RJN,East Cheshire NHS Trust,1500901.91,117784,12.7,124
+2023,Elective,RJR,Countess of Chester Hospital NHS Foundation Trust,3370869.9,186720,18.100000000000001,98
+2023,Elective,RJZ,King's College Hospital NHS Foundation Trust,14964902.720000001,778533,19.2,87
+2023,Elective,RK5,Sherwood Forest Hospitals NHS Foundation Trust,7400031.3600000003,310675,23.8,50
+2023,Elective,RK9,University Hospitals Plymouth NHS Trust,10597016.5,484029,21.9,70
+2023,Elective,RKB,University Hospitals Coventry and Warwickshire NHS Trust,12108927.09,546855,22.1,65
+2023,Elective,RKE,Whittington Health NHS Trust,4432149.1399999997,175867,25.2,41
+2023,Elective,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,1633826.75,90376,18.100000000000001,97
+2023,Elective,RL4,The Royal Wolverhampton NHS Trust,12553884.619999999,474230,26.5,32
+2023,Elective,RLQ,Wye Valley NHS Trust,3246088.28,173101,18.8,93
+2023,Elective,RLT,George Eliot Hospital NHS Trust,3787305.74,171276,22.1,68
+2023,Elective,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,12001101.630000001,628895,19.100000000000001,88
+2023,Elective,RM3,Northern Care Alliance NHS Foundation Trust,26154403.440000001,813212,32.200000000000003,8
+2023,Elective,RMC,Bolton NHS Foundation Trust,8566201.9100000001,275666,31.1,12
+2023,Elective,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,4588537.87,155309,29.5,17
+2023,Elective,RN3,Great Western Hospitals NHS Foundation Trust,5233865.4400000004,338723,15.5,113
+2023,Elective,RN5,Hampshire Hospitals NHS Foundation Trust,5239924.07,442560,11.8,130
+2023,Elective,RN7,Dartford and Gravesham NHS Trust,5359698.3899999997,275784,19.399999999999999,84
+2023,Elective,RNA,The Dudley Group NHS Foundation Trust,8328596.3499999996,343268,24.3,47
+2023,Elective,RNN,North Cumbria Integrated Care NHS Foundation Trust,5278628.6100000003,230097,22.9,56
+2023,Elective,RNQ,Kettering General Hospital NHS Foundation Trust,5465022.1399999997,296902,18.399999999999999,95
+2023,Elective,RNS,Northampton General Hospital NHS Trust,6231700.4199999999,352643,17.7,102
+2023,Elective,RNZ,Salisbury NHS Foundation Trust,3188596.36,220273,14.5,116
+2023,Elective,RP4,Great Ormond Street Hospital For Children NHS Foundation Trust,3481080.81,156142,22.3,61
+2023,Elective,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,10405074.43,367923,28.3,25
+2023,Elective,RP6,Moorfields Eye Hospital NHS Foundation Trust,8140050.4900000002,354958,22.9,57
+2023,Elective,RPA,Medway NHS Foundation Trust,7045644.3600000003,282893,24.9,43
+2023,Elective,RPC,Queen Victoria Hospital NHS Foundation Trust,2397488.9500000002,147816,16.2,108
+2023,Elective,RPY,The Royal Marsden NHS Foundation Trust,1662421.73,119620,13.9,118
+2023,Elective,RQ3,Birmingham Women's and Children's NHS Foundation Trust,7099381.5700000003,215232,33,5
+2023,Elective,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,8780034.5299999993,417920,21,74
+2023,Elective,RQW,The Princess Alexandra Hospital NHS Trust,3194774.44,205213,15.6,112
+2023,Elective,RQX,Homerton Healthcare NHS Foundation Trust,8620132.2200000007,288451,29.9,16
+2023,Elective,RR7,Gateshead Health NHS Foundation Trust,4687671.42,169034,27.7,27
+2023,Elective,RR8,Leeds Teaching Hospitals NHS Trust,24019622.57,944724,25.4,40
+2023,Elective,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",7443414.1500000004,304079,24.5,45
+2023,Elective,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,4305484.84,152757,28.2,26
+2023,Elective,RRK,University Hospitals Birmingham NHS Foundation Trust,34890404.359999999,1143579,30.5,14
+2023,Elective,RRV,University College London Hospitals NHS Foundation Trust,15838258.390000001,695459,22.8,58
+2023,Elective,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,19582887.34,743342,26.3,35
+2023,Elective,RTE,Gloucestershire Hospitals NHS Foundation Trust,9124705.8900000006,594938,15.3,114
+2023,Elective,RTF,Northumbria Healthcare NHS Foundation Trust,8000634.6200000001,363246,22,69
+2023,Elective,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,16695817.52,822913,20.3,79
+2023,Elective,RTH,Oxford University Hospitals NHS Foundation Trust,10689407.800000001,883617,12.1,128
+2023,Elective,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,4341012.4400000004,321644,13.5,120
+2023,Elective,RTP,Surrey and Sussex Healthcare NHS Trust,4705223.22,354149,13.3,121
+2023,Elective,RTR,South Tees Hospitals NHS Foundation Trust,15144834.640000001,525035,28.8,21
+2023,Elective,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,5477295.2699999996,274145,20,82
+2023,Elective,RVJ,North Bristol NHS Trust,8872827.3399999999,551673,16.100000000000001,109
+2023,Elective,RVR,Epsom and St Helier University Hospitals NHS Trust,4563858.03,374447,12.2,125
+2023,Elective,RVV,East Kent Hospitals University NHS Foundation Trust,14846850.960000001,621464,23.9,49
+2023,Elective,RVW,North Tees and Hartlepool NHS Foundation Trust,7747809.25,248144,31.2,11
+2023,Elective,RWA,Hull University Teaching Hospitals NHS Trust,14573500.65,567587,25.7,39
+2023,Elective,RWD,United Lincolnshire Teaching Hospitals NHS Trust,10911519.880000001,463417,23.5,53
+2023,Elective,RWE,University Hospitals of Leicester NHS Trust,21017241.399999999,1005437,20.9,75
+2023,Elective,RWF,Maidstone and Tunbridge Wells NHS Trust,7788617.2699999996,489943,15.9,111
+2023,Elective,RWG,West Hertfordshire Teaching Hospitals NHS Trust,4788885.68,368588,13,122
+2023,Elective,RWH,East and North Hertfordshire NHS Trust,6300960.3099999996,446468,14.1,117
+2023,Elective,RWJ,Stockport NHS Foundation Trust,4970266.3899999997,260608,19.100000000000001,89
+2023,Elective,RWP,Worcestershire Acute Hospitals NHS Trust,8696829.3800000008,488434,17.8,100
+2023,Elective,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,4463755.93,205026,21.8,71
+2023,Elective,RWY,Calderdale and Huddersfield NHS Foundation Trust,9776112.9900000002,380359,25.7,38
+2023,Elective,RX1,Nottingham University Hospitals NHS Trust,20158485.710000001,904649,22.3,62
+2023,Elective,RXC,East Sussex Healthcare NHS Trust,7917181.0999999996,333647,23.7,51
+2023,Elective,RXF,Mid Yorkshire Teaching NHS Trust,13468326.27,493131,27.3,29
+2023,Elective,RXK,Sandwell and West Birmingham Hospitals NHS Trust,16273944.15,442751,36.799999999999997,2
+2023,Elective,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,8257650.96,279715,29.5,18
+2023,Elective,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,11147664.560000001,497988,22.4,60
+2023,Elective,RXP,County Durham and Darlington NHS Foundation Trust,9970445.5399999991,361384,27.6,28
+2023,Elective,RXQ,Buckinghamshire Healthcare NHS Trust,4783548.0599999996,394515,12.1,127
+2023,Elective,RXR,East Lancashire Hospitals NHS Trust,14754672.310000001,446312,33.1,4
+2023,Elective,RXW,The Shrewsbury and Telford Hospital NHS Trust,7292968.5800000001,359696,20.3,80
+2023,Elective,RYJ,Imperial College Healthcare NHS Trust,16749811.58,726783,23,54
+2023,Elective,RYR,University Hospitals Sussex NHS Foundation Trust,15476965.73,919969,16.8,105
+2023,Emergency,R0A,Manchester University NHS Foundation Trust,30506173.5,1018243,30,18
+2023,Emergency,R0B,South Tyneside and Sunderland NHS Foundation Trust,13974901.460000001,428479,32.6,9
+2023,Emergency,R0D,University Hospitals Dorset NHS Foundation Trust,8724681.1799999997,545462,16,106
+2023,Emergency,R1F,Isle of Wight NHS Trust,3098787.64,126000,24.6,45
+2023,Emergency,R1H,Barts Health NHS Trust,29735701.5,1096208,27.1,30
+2023,Emergency,R1K,London North West University Healthcare NHS Trust,17689050.789999999,746284,23.7,54
+2023,Emergency,RA2,Royal Surrey County Hospital NHS Foundation Trust,3207640.18,328240,9.8000000000000007,132
+2023,Emergency,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,11171474.5,576149,19.399999999999999,83
+2023,Emergency,RA9,Torbay and South Devon NHS Foundation Trust,5749117.9299999997,261423,22,67
+2023,Emergency,RAE,Bradford Teaching Hospitals NHS Foundation Trust,16118020.42,408266,39.5,2
+2023,Emergency,RAJ,Mid and South Essex NHS Foundation Trust,20603128.309999999,1129021,18.2,94
+2023,Emergency,RAL,Royal Free London NHS Foundation Trust,22877106.899999999,932655,24.5,46
+2023,Emergency,RAS,The Hillingdon Hospitals NHS Foundation Trust,5233759.6100000003,239272,21.9,68
+2023,Emergency,RAX,Kingston and Richmond NHS Foundation Trust,3718241.64,347361,10.7,131
+2023,Emergency,RBD,Dorset County Hospital NHS Foundation Trust,3595047.53,190529,18.899999999999999,86
+2023,Emergency,RBK,Walsall Healthcare NHS Trust,8655640.6400000006,277840,31.2,12
+2023,Emergency,RBL,Wirral University Teaching Hospital NHS Foundation Trust,8269729.7599999998,311620,26.5,35
+2023,Emergency,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,16326595.24,609317,26.8,32
+2023,Emergency,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,614468.06999999995,23305,26.4,37
+2023,Emergency,RBS,Alder Hey Children's NHS Foundation Trust,3952418.36,115027,34.4,6
+2023,Emergency,RBT,Mid Cheshire Hospitals NHS Foundation Trust,5063770.66,287199,17.600000000000001,101
+2023,Emergency,RBV,The Christie NHS Foundation Trust,1071308.77,45108,23.7,53
+2023,Emergency,RC9,Bedfordshire Hospitals NHS Foundation Trust,13138256.810000001,660970,19.899999999999999,79
+2023,Emergency,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,8753086.7799999993,518732,16.899999999999999,104
+2023,Emergency,RCD,Harrogate and District NHS Foundation Trust,1919728.25,175203,11,130
+2023,Emergency,RCF,Airedale NHS Foundation Trust,4218088.04,195279,21.6,69
+2023,Emergency,RCU,Sheffield Children's NHS Foundation Trust,1549116.3,52036,29.8,19
+2023,Emergency,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",5815057.8300000001,232363,25,43
+2023,Emergency,RD1,Royal United Hospitals Bath NHS Foundation Trust,5879754.1600000001,434780,13.5,116
+2023,Emergency,RD8,Milton Keynes University Hospital NHS Foundation Trust,5464908.6900000004,318321,17.2,102
+2023,Emergency,RDE,East Suffolk and North Essex NHS Foundation Trust,14789747.18,711842,20.8,75
+2023,Emergency,RDU,Frimley Health NHS Foundation Trust,8684445.4399999995,719519,12.1,123
+2023,Emergency,REF,Royal Cornwall Hospitals NHS Trust,9350493.5899999999,421825,22.2,63
+2023,Emergency,REM,Liverpool University Hospitals NHS Foundation Trust,19197629.809999999,558495,34.4,5
+2023,Emergency,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,265425.03000000003,9601,27.6,27
+2023,Emergency,REP,Liverpool Women's NHS Foundation Trust,374562.43,9454,39.6,1
+2023,Emergency,RET,The Walton Centre NHS Foundation Trust,452441.61,16245,27.9,25
+2023,Emergency,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",14496954.189999999,657754,22,65
+2023,Emergency,RFF,Barnsley Hospital NHS Foundation Trust,6650013.9500000002,230632,28.8,22
+2023,Emergency,RFR,The Rotherham NHS Foundation Trust,7587575.1200000001,245717,30.9,14
+2023,Emergency,RFS,Chesterfield Royal Hospital NHS Foundation Trust,5955291.5,276775,21.5,70
+2023,Emergency,RGM,Royal Papworth Hospital NHS Foundation Trust,333425.53999999998,20921,15.9,107
+2023,Emergency,RGN,North West Anglia NHS Foundation Trust,10600565.470000001,564721,18.8,89
+2023,Emergency,RGP,James Paget University Hospitals NHS Foundation Trust,6013032.8300000001,209921,28.6,23
+2023,Emergency,RGR,West Suffolk NHS Foundation Trust,4730047.8899999997,279654,16.899999999999999,103
+2023,Emergency,RGT,Cambridge University Hospitals NHS Foundation Trust,6189850.0499999998,512982,12.1,124
+2023,Emergency,RH5,Somerset NHS Foundation Trust,9552680.75,494592,19.3,84
+2023,Emergency,RH8,Royal Devon University Healthcare NHS Foundation Trust,10906456.119999999,590208,18.5,91
+2023,Emergency,RHM,University Hospital Southampton NHS Foundation Trust,10328297.119999999,573488,18,96
+2023,Emergency,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,15815555.48,583285,27.1,31
+2023,Emergency,RHU,Portsmouth Hospitals University NHS Trust,11344464.630000001,576861,19.7,81
+2023,Emergency,RHW,Royal Berkshire NHS Foundation Trust,5594177.8899999997,484213,11.6,128
+2023,Emergency,RJ1,Guy's and St Thomas' NHS Foundation Trust,11798726.43,527288,22.4,60
+2023,Emergency,RJ2,Lewisham and Greenwich NHS Trust,13149932.42,594425,22.1,64
+2023,Emergency,RJ6,Croydon Health Services NHS Trust,5894424.2800000003,259998,22.7,58
+2023,Emergency,RJ7,St George's University Hospitals NHS Foundation Trust,8069527.5999999996,518585,15.6,109
+2023,Emergency,RJC,South Warwickshire University NHS Foundation Trust,3131787.12,273138,11.5,129
+2023,Emergency,RJE,University Hospitals of North Midlands NHS Trust,15357400.51,675372,22.7,56
+2023,Emergency,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,10170262.49,384822,26.4,36
+2023,Emergency,RJN,East Cheshire NHS Trust,1820809.41,141069,12.9,119
+2023,Emergency,RJR,Countess of Chester Hospital NHS Foundation Trust,3762158.08,210690,17.899999999999999,97
+2023,Emergency,RJZ,King's College Hospital NHS Foundation Trust,11692942.869999999,636302,18.399999999999999,93
+2023,Emergency,RK5,Sherwood Forest Hospitals NHS Foundation Trust,8400872.8100000005,348058,24.1,50
+2023,Emergency,RK9,University Hospitals Plymouth NHS Trust,10408239.59,473003,22,66
+2023,Emergency,RKB,University Hospitals Coventry and Warwickshire NHS Trust,12554380.26,554427,22.6,59
+2023,Emergency,RKE,Whittington Health NHS Trust,5079313.04,208436,24.4,47
+2023,Emergency,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,13983.3,742,18.8,88
+2023,Emergency,RL4,The Royal Wolverhampton NHS Trust,12950988.68,471040,27.5,28
+2023,Emergency,RLQ,Wye Valley NHS Trust,3483975.7,184857,18.8,87
+2023,Emergency,RLT,George Eliot Hospital NHS Trust,3818808.48,179393,21.3,72
+2023,Emergency,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,10968342.220000001,589897,18.600000000000001,90
+2023,Emergency,RM3,Northern Care Alliance NHS Foundation Trust,26198931.359999999,827615,31.7,10
+2023,Emergency,RMC,Bolton NHS Foundation Trust,9858464.4499999993,314190,31.4,11
+2023,Emergency,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,6529479.96,222007,29.4,21
+2023,Emergency,RN3,Great Western Hospitals NHS Foundation Trust,5856130.0300000003,382126,15.3,112
+2023,Emergency,RN5,Hampshire Hospitals NHS Foundation Trust,5742187.8600000003,484479,11.9,126
+2023,Emergency,RN7,Dartford and Gravesham NHS Trust,6396483.0599999996,328214,19.5,82
+2023,Emergency,RNA,The Dudley Group NHS Foundation Trust,8887348.4900000002,367758,24.2,49
+2023,Emergency,RNN,North Cumbria Integrated Care NHS Foundation Trust,6840292.54,301658,22.7,57
+2023,Emergency,RNQ,Kettering General Hospital NHS Foundation Trust,5551065.5099999998,307477,18.100000000000001,95
+2023,Emergency,RNS,Northampton General Hospital NHS Trust,7024019.5700000003,396398,17.7,100
+2023,Emergency,RNZ,Salisbury NHS Foundation Trust,3073749.8,214398,14.3,114
+2023,Emergency,RP4,Great Ormond Street Hospital For Children NHS Foundation Trust,126163.87,3829,32.9,8
+2023,Emergency,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,11267033.07,403669,27.9,24
+2023,Emergency,RP6,Moorfields Eye Hospital NHS Foundation Trust,107619.21,5830,18.5,92
+2023,Emergency,RPA,Medway NHS Foundation Trust,8686076.4299999997,346207,25.1,42
+2023,Emergency,RPC,Queen Victoria Hospital NHS Foundation Trust,1612039.08,90656,17.8,98
+2023,Emergency,RPY,The Royal Marsden NHS Foundation Trust,166107.35,12629,13.2,118
+2023,Emergency,RQ3,Birmingham Women's and Children's NHS Foundation Trust,4359092.5599999996,123092,35.4,4
+2023,Emergency,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,12908963.43,639371,20.2,77
+2023,Emergency,RQW,The Princess Alexandra Hospital NHS Trust,4507866.28,292665,15.4,110
+2023,Emergency,RQX,Homerton Healthcare NHS Foundation Trust,7900642.79,256708,30.8,15
+2023,Emergency,RR7,Gateshead Health NHS Foundation Trust,5112400.6100000003,183870,27.8,26
+2023,Emergency,RR8,Leeds Teaching Hospitals NHS Trust,19698438.57,774432,25.4,40
+2023,Emergency,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",6650046.0800000001,262882,25.3,41
+2023,Emergency,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,835.28,93,9,133
+2023,Emergency,RRK,University Hospitals Birmingham NHS Foundation Trust,38826958.350000001,1248353,31.1,13
+2023,Emergency,RRV,University College London Hospitals NHS Foundation Trust,7410436.7400000002,297020,24.9,44
+2023,Emergency,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,13893986.84,522953,26.6,34
+2023,Emergency,RTE,Gloucestershire Hospitals NHS Foundation Trust,9134484.3800000008,594252,15.4,111
+2023,Emergency,RTF,Northumbria Healthcare NHS Foundation Trust,9302905.5,418049,22.3,61
+2023,Emergency,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,15606544.34,770639,20.3,76
+2023,Emergency,RTH,Oxford University Hospitals NHS Foundation Trust,9406996.6300000008,803729,11.7,127
+2023,Emergency,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,4051138.11,330468,12.3,122
+2023,Emergency,RTP,Surrey and Sussex Healthcare NHS Trust,5482963.21,411984,13.3,117
+2023,Emergency,RTR,South Tees Hospitals NHS Foundation Trust,12671993,425885,29.8,20
+2023,Emergency,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,6375622.5199999996,320750,19.899999999999999,80
+2023,Emergency,RVJ,North Bristol NHS Trust,7649797.7300000004,490984,15.6,108
+2023,Emergency,RVR,Epsom and St Helier University Hospitals NHS Trust,4076137.33,340283,12,125
+2023,Emergency,RVV,East Kent Hospitals University NHS Foundation Trust,15914081.880000001,666733,23.9,52
+2023,Emergency,RVW,North Tees and Hartlepool NHS Foundation Trust,9264086.2200000007,301099,30.8,16
+2023,Emergency,RWA,Hull University Teaching Hospitals NHS Trust,13765795.08,531515,25.9,38
+2023,Emergency,RWD,United Lincolnshire Teaching Hospitals NHS Trust,12647251.84,548541,23.1,55
+2023,Emergency,RWE,University Hospitals of Leicester NHS Trust,19741370.52,924354,21.4,71
+2023,Emergency,RWF,Maidstone and Tunbridge Wells NHS Trust,8173418.96,537134,15.2,113
+2023,Emergency,RWG,West Hertfordshire Teaching Hospitals NHS Trust,5452346.9000000004,422538,12.9,120
+2023,Emergency,RWH,East and North Hertfordshire NHS Trust,5904754.8300000001,423567,13.9,115
+2023,Emergency,RWJ,Stockport NHS Foundation Trust,6082333.1900000004,321006,18.899999999999999,85
+2023,Emergency,RWP,Worcestershire Acute Hospitals NHS Trust,9553279.3499999996,538157,17.8,99
+2023,Emergency,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,5005691.47,239678,20.9,73
+2023,Emergency,RWY,Calderdale and Huddersfield NHS Foundation Trust,10659399.869999999,415727,25.6,39
+2023,Emergency,RX1,Nottingham University Hospitals NHS Trust,18344243.649999999,825929,22.2,62
+2023,Emergency,RXC,East Sussex Healthcare NHS Trust,8685677.8100000005,362600,24,51
+2023,Emergency,RXF,Mid Yorkshire Teaching NHS Trust,15207230.640000001,556726,27.3,29
+2023,Emergency,RXK,Sandwell and West Birmingham Hospitals NHS Trust,15122938.93,404657,37.4,3
+2023,Emergency,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,9398013.4700000007,312270,30.1,17
+2023,Emergency,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,8810174.9900000002,421966,20.9,74
+2023,Emergency,RXP,County Durham and Darlington NHS Foundation Trust,13391272.220000001,502402,26.7,33
+2023,Emergency,RXQ,Buckinghamshire Healthcare NHS Trust,5053267.97,405677,12.5,121
+2023,Emergency,RXR,East Lancashire Hospitals NHS Trust,15894455.439999999,476293,33.4,7
+2023,Emergency,RXW,The Shrewsbury and Telford Hospital NHS Trust,9058789.1199999992,450475,20.100000000000001,78
+2023,Emergency,RYJ,Imperial College Healthcare NHS Trust,13029696.09,539007,24.2,48
+2023,Emergency,RYR,University Hospitals Sussex NHS Foundation Trust,16225226.82,982953,16.5,105
+2024,All Admissions,R0A,Manchester University NHS Foundation Trust,34274574.549999997,1172065,29.2,19
+2024,All Admissions,R0B,South Tyneside and Sunderland NHS Foundation Trust,13809548.880000001,429727,32.1,8
+2024,All Admissions,R0D,University Hospitals Dorset NHS Foundation Trust,8269550.0499999998,513788,16.100000000000001,109
+2024,All Admissions,R1F,Isle of Wight NHS Trust,2842868.31,115516,24.6,45
+2024,All Admissions,R1H,Barts Health NHS Trust,28147666.059999999,1051489,26.8,30
+2024,All Admissions,R1K,London North West University Healthcare NHS Trust,13950603.800000001,595458,23.4,51
+2024,All Admissions,RA2,Royal Surrey County Hospital NHS Foundation Trust,3261888.92,327670,10,134
+2024,All Admissions,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,11461131.550000001,600989,19.100000000000001,88
+2024,All Admissions,RA9,Torbay and South Devon NHS Foundation Trust,5354436.67,242471,22.1,66
+2024,All Admissions,RAE,Bradford Teaching Hospitals NHS Foundation Trust,15767161.869999999,404197,39,1
+2024,All Admissions,RAJ,Mid and South Essex NHS Foundation Trust,19913712.399999999,1089176,18.3,95
+2024,All Admissions,RAL,Royal Free London NHS Foundation Trust,21794590.039999999,899746,24.2,47
+2024,All Admissions,RAN,Royal National Orthopaedic Hospital NHS Trust,1021869.36,54648,18.7,92
+2024,All Admissions,RAS,The Hillingdon Hospitals NHS Foundation Trust,5252300.6399999997,239733,21.9,69
+2024,All Admissions,RAX,Kingston and Richmond NHS Foundation Trust,3636663.29,337389,10.8,133
+2024,All Admissions,RBD,Dorset County Hospital NHS Foundation Trust,3691045.92,197676,18.7,93
+2024,All Admissions,RBK,Walsall Healthcare NHS Trust,8438611.8100000005,267472,31.5,10
+2024,All Admissions,RBL,Wirral University Teaching Hospital NHS Foundation Trust,7749834.0800000001,291262,26.6,33
+2024,All Admissions,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,15489600.300000001,580290,26.7,31
+2024,All Admissions,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,1513236.41,58447,25.9,38
+2024,All Admissions,RBS,Alder Hey Children's NHS Foundation Trust,3814863.9,117479,32.5,7
+2024,All Admissions,RBT,Mid Cheshire Hospitals NHS Foundation Trust,4613010.3600000003,260096,17.7,101
+2024,All Admissions,RBV,The Christie NHS Foundation Trust,1345495.19,57997,23.2,54
+2024,All Admissions,RC9,Bedfordshire Hospitals NHS Foundation Trust,12617832.27,628498,20.100000000000001,81
+2024,All Admissions,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,8295009.4000000004,488674,17,104
+2024,All Admissions,RCD,Harrogate and District NHS Foundation Trust,2086199.51,182420,11.4,132
+2024,All Admissions,RCF,Airedale NHS Foundation Trust,3969488.48,179131,22.2,64
+2024,All Admissions,RCU,Sheffield Children's NHS Foundation Trust,2471040.54,83527,29.6,18
+2024,All Admissions,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",5168536.95,205970,25.1,42
+2024,All Admissions,RD1,Royal United Hospitals Bath NHS Foundation Trust,5594130.1600000001,412431,13.6,119
+2024,All Admissions,RD8,Milton Keynes University Hospital NHS Foundation Trust,5006521.25,289932,17.3,103
+2024,All Admissions,RDE,East Suffolk and North Essex NHS Foundation Trust,14213858.300000001,685017,20.7,76
+2024,All Admissions,RDU,Frimley Health NHS Foundation Trust,8226874.0199999996,680650,12.1,127
+2024,All Admissions,REF,Royal Cornwall Hospitals NHS Trust,9382313.1999999993,422736,22.2,63
+2024,All Admissions,REM,Liverpool University Hospitals NHS Foundation Trust,16365640.74,498761,32.799999999999997,5
+2024,All Admissions,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,415077.51,15123,27.4,26
+2024,All Admissions,REP,Liverpool Women's NHS Foundation Trust,4580728.83,128135,35.700000000000003,3
+2024,All Admissions,RET,The Walton Centre NHS Foundation Trust,980156.38,35314,27.8,25
+2024,All Admissions,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",13262727.51,604047,22,68
+2024,All Admissions,RFF,Barnsley Hospital NHS Foundation Trust,6410350.2199999997,224030,28.6,21
+2024,All Admissions,RFR,The Rotherham NHS Foundation Trust,6727805.4000000004,217199,31,13
+2024,All Admissions,RFS,Chesterfield Royal Hospital NHS Foundation Trust,5451522.1100000003,251697,21.7,72
+2024,All Admissions,RGM,Royal Papworth Hospital NHS Foundation Trust,1864008.98,113044,16.5,108
+2024,All Admissions,RGN,North West Anglia NHS Foundation Trust,9848052.75,514931,19.100000000000001,87
+2024,All Admissions,RGP,James Paget University Hospitals NHS Foundation Trust,5784626.1799999997,203525,28.4,22
+2024,All Admissions,RGR,West Suffolk NHS Foundation Trust,4277376.93,252940,16.899999999999999,105
+2024,All Admissions,RGT,Cambridge University Hospitals NHS Foundation Trust,7221206.3200000003,574506,12.6,124
+2024,All Admissions,RH5,Somerset NHS Foundation Trust,9054842.8300000001,467693,19.399999999999999,85
+2024,All Admissions,RH8,Royal Devon University Healthcare NHS Foundation Trust,11081672.42,598121,18.5,94
+2024,All Admissions,RHM,University Hospital Southampton NHS Foundation Trust,11306744.98,634480,17.8,99
+2024,All Admissions,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,17869413.899999999,670472,26.7,32
+2024,All Admissions,RHU,Portsmouth Hospitals University NHS Trust,11216458.220000001,571207,19.600000000000001,83
+2024,All Admissions,RHW,Royal Berkshire NHS Foundation Trust,5661263.9900000002,483320,11.7,131
+2024,All Admissions,RJ1,Guy's and St Thomas' NHS Foundation Trust,16884820.859999999,814692,20.7,77
+2024,All Admissions,RJ2,Lewisham and Greenwich NHS Trust,11391655.43,511314,22.3,60
+2024,All Admissions,RJ6,Croydon Health Services NHS Trust,5790585.0300000003,258633,22.4,59
+2024,All Admissions,RJ7,St George's University Hospitals NHS Foundation Trust,7786478.4800000004,501846,15.5,113
+2024,All Admissions,RJC,South Warwickshire University NHS Foundation Trust,3395988.86,281768,12.1,128
+2024,All Admissions,RJE,University Hospitals of North Midlands NHS Trust,15230571.800000001,665985,22.9,57
+2024,All Admissions,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,9648929.2599999998,365512,26.4,34
+2024,All Admissions,RJN,East Cheshire NHS Trust,1561135.91,121371,12.9,122
+2024,All Admissions,RJR,Countess of Chester Hospital NHS Foundation Trust,3545881.84,196560,18,97
+2024,All Admissions,RJZ,King's College Hospital NHS Foundation Trust,13385316.199999999,708227,18.899999999999999,89
+2024,All Admissions,RK5,Sherwood Forest Hospitals NHS Foundation Trust,8062350.8300000001,337777,23.9,50
+2024,All Admissions,RK9,University Hospitals Plymouth NHS Trust,10585415.810000001,483264,21.9,70
+2024,All Admissions,RKB,University Hospitals Coventry and Warwickshire NHS Trust,12282684.109999999,546207,22.5,58
+2024,All Admissions,RKE,Whittington Health NHS Trust,4969019.08,196777,25.3,40
+2024,All Admissions,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,941407.46,52702,17.899999999999999,98
+2024,All Admissions,RL4,The Royal Wolverhampton NHS Trust,12782382.41,472919,27,29
+2024,All Admissions,RLQ,Wye Valley NHS Trust,3279052.99,174508,18.8,91
+2024,All Admissions,RLT,George Eliot Hospital NHS Trust,3923028.2,181815,21.6,73
+2024,All Admissions,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,11412795.49,605284,18.899999999999999,90
+2024,All Admissions,RM3,Northern Care Alliance NHS Foundation Trust,24629671.93,772903,31.9,9
+2024,All Admissions,RMC,Bolton NHS Foundation Trust,9810673.3200000003,315680,31.1,12
+2024,All Admissions,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,5556348.1699999999,187778,29.6,17
+2024,All Admissions,RN3,Great Western Hospitals NHS Foundation Trust,5566012.8700000001,362110,15.4,115
+2024,All Admissions,RN5,Hampshire Hospitals NHS Foundation Trust,5574857.8200000003,468137,11.9,130
+2024,All Admissions,RN7,Dartford and Gravesham NHS Trust,5997151.2300000004,307741,19.5,84
+2024,All Admissions,RNA,The Dudley Group NHS Foundation Trust,9033529.8100000005,367860,24.6,46
+2024,All Admissions,RNN,North Cumbria Integrated Care NHS Foundation Trust,5868303.2699999996,256591,22.9,56
+2024,All Admissions,RNQ,Kettering General Hospital NHS Foundation Trust,5484821.2400000002,300830,18.2,96
+2024,All Admissions,RNS,Northampton General Hospital NHS Trust,6651668.3899999997,375079,17.7,102
+2024,All Admissions,RNZ,Salisbury NHS Foundation Trust,3242830.46,224952,14.4,116
+2024,All Admissions,RP4,Great Ormond Street Hospital For Children NHS Foundation Trust,1888118.23,85945,22,67
+2024,All Admissions,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,10939084.18,388856,28.1,23
+2024,All Admissions,RP6,Moorfields Eye Hospital NHS Foundation Trust,4454131.32,200001,22.3,62
+2024,All Admissions,RPA,Medway NHS Foundation Trust,7956339.3099999996,317714,25,43
+2024,All Admissions,RPC,Queen Victoria Hospital NHS Foundation Trust,2085915.56,126205,16.5,107
+2024,All Admissions,RPY,The Royal Marsden NHS Foundation Trust,941765.92,68508,13.7,118
+2024,All Admissions,RQ3,Birmingham Women's and Children's NHS Foundation Trust,7893856.2199999997,241492,32.700000000000003,6
+2024,All Admissions,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,11514328.9,561690,20.5,78
+2024,All Admissions,RQW,The Princess Alexandra Hospital NHS Trust,3723406.5,238956,15.6,112
+2024,All Admissions,RQX,Homerton Healthcare NHS Foundation Trust,8381063.3799999999,280452,29.9,15
+2024,All Admissions,RR7,Gateshead Health NHS Foundation Trust,4848798.8499999996,174389,27.8,24
+2024,All Admissions,RR8,Leeds Teaching Hospitals NHS Trust,22288194.199999999,883613,25.2,41
+2024,All Admissions,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",7124819.9000000004,287564,24.8,44
+2024,All Admissions,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,1779706.6,68306,26.1,36
+2024,All Admissions,RRK,University Hospitals Birmingham NHS Foundation Trust,34773224.549999997,1126429,30.9,14
+2024,All Admissions,RRV,University College London Hospitals NHS Foundation Trust,13175092.92,568542,23.2,55
+2024,All Admissions,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,17566172.050000001,666883,26.3,35
+2024,All Admissions,RTE,Gloucestershire Hospitals NHS Foundation Trust,9074464.9199999999,589767,15.4,114
+2024,All Admissions,RTF,Northumbria Healthcare NHS Foundation Trust,8438256.8300000001,381135,22.1,65
+2024,All Admissions,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,16263836.560000001,802301,20.3,79
+2024,All Admissions,RTH,Oxford University Hospitals NHS Foundation Trust,10156719.449999999,852784,11.9,129
+2024,All Admissions,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,4172909.06,325710,12.8,123
+2024,All Admissions,RTP,Surrey and Sussex Healthcare NHS Trust,4980820.33,372556,13.4,120
+2024,All Admissions,RTR,South Tees Hospitals NHS Foundation Trust,13965352.300000001,480617,29.1,20
+2024,All Admissions,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,5876412.3200000003,293738,20,82
+2024,All Admissions,RVJ,North Bristol NHS Trust,8418258.2400000002,529948,15.9,110
+2024,All Admissions,RVR,Epsom and St Helier University Hospitals NHS Trust,4404298.87,360954,12.2,126
+2024,All Admissions,RVV,East Kent Hospitals University NHS Foundation Trust,15040081.380000001,628346,23.9,48
+2024,All Admissions,RVW,North Tees and Hartlepool NHS Foundation Trust,8394616.25,269090,31.2,11
+2024,All Admissions,RWA,Hull University Teaching Hospitals NHS Trust,14153109.92,550669,25.7,39
+2024,All Admissions,RWD,United Lincolnshire Teaching Hospitals NHS Trust,11795367.800000001,506612,23.3,52
+2024,All Admissions,RWE,University Hospitals of Leicester NHS Trust,20414084.140000001,967419,21.1,75
+2024,All Admissions,RWF,Maidstone and Tunbridge Wells NHS Trust,8162508.7699999996,523389,15.6,111
+2024,All Admissions,RWG,West Hertfordshire Teaching Hospitals NHS Trust,5013014.7300000004,384571,13,121
+2024,All Admissions,RWH,East and North Hertfordshire NHS Trust,5981410.6900000004,428722,14,117
+2024,All Admissions,RWJ,Stockport NHS Foundation Trust,5630808.29,293287,19.2,86
+2024,All Admissions,RWP,Worcestershire Acute Hospitals NHS Trust,9075500.3200000003,509309,17.8,100
+2024,All Admissions,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,4560387.2300000004,215189,21.2,74
+2024,All Admissions,RWY,Calderdale and Huddersfield NHS Foundation Trust,10268931.130000001,396167,25.9,37
+2024,All Admissions,RX1,Nottingham University Hospitals NHS Trust,19203701.760000002,862018,22.3,61
+2024,All Admissions,RXC,East Sussex Healthcare NHS Trust,8238722.4900000002,344214,23.9,49
+2024,All Admissions,RXF,Mid Yorkshire Teaching NHS Trust,14011994.789999999,511018,27.4,27
+2024,All Admissions,RXK,Sandwell and West Birmingham Hospitals NHS Trust,15327546.199999999,412728,37.1,2
+2024,All Admissions,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,8853174.1400000006,296513,29.9,16
+2024,All Admissions,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,10084044.08,464488,21.7,71
+2024,All Admissions,RXP,County Durham and Darlington NHS Foundation Trust,11864985.35,436903,27.2,28
+2024,All Admissions,RXQ,Buckinghamshire Healthcare NHS Trust,5125087.28,416861,12.3,125
+2024,All Admissions,RXR,East Lancashire Hospitals NHS Trust,15172777.08,456457,33.200000000000003,4
+2024,All Admissions,RXW,The Shrewsbury and Telford Hospital NHS Trust,8025888.6500000004,396036,20.3,80
+2024,All Admissions,RYJ,Imperial College Healthcare NHS Trust,16345257.25,703259,23.2,53
+2024,All Admissions,RYR,University Hospitals Sussex NHS Foundation Trust,15937252.49,955999,16.7,106
+2024,Elective,R0A,Manchester University NHS Foundation Trust,35849222.759999998,1237924,29,20
+2024,Elective,R0B,South Tyneside and Sunderland NHS Foundation Trust,14211782.33,448147,31.7,10
+2024,Elective,R0D,University Hospitals Dorset NHS Foundation Trust,8339763.8899999997,518879,16.100000000000001,110
+2024,Elective,R1F,Isle of Wight NHS Trust,2702777.69,109894,24.6,44
+2024,Elective,R1H,Barts Health NHS Trust,26773804.309999999,1006436,26.6,31
+2024,Elective,R1K,London North West University Healthcare NHS Trust,13476352.039999999,569602,23.7,52
+2024,Elective,RA2,Royal Surrey County Hospital NHS Foundation Trust,3236816.1,321500,10.1,134
+2024,Elective,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,11559651.1,614597,18.8,91
+2024,Elective,RA9,Torbay and South Devon NHS Foundation Trust,5178397.66,234013,22.1,66
+2024,Elective,RAE,Bradford Teaching Hospitals NHS Foundation Trust,15606045.1,406203,38.4,1
+2024,Elective,RAJ,Mid and South Essex NHS Foundation Trust,19294472.890000001,1056793,18.3,96
+2024,Elective,RAL,Royal Free London NHS Foundation Trust,20746067.309999999,853873,24.3,47
+2024,Elective,RAN,Royal National Orthopaedic Hospital NHS Trust,1850436.16,97164,19,89
+2024,Elective,RAS,The Hillingdon Hospitals NHS Foundation Trust,4405319.63,210596,20.9,75
+2024,Elective,RAX,Kingston and Richmond NHS Foundation Trust,3104956.25,291306,10.7,133
+2024,Elective,RBD,Dorset County Hospital NHS Foundation Trust,3623947.39,193254,18.8,93
+2024,Elective,RBK,Walsall Healthcare NHS Trust,7089832.5700000003,219496,32.299999999999997,7
+2024,Elective,RBL,Wirral University Teaching Hospital NHS Foundation Trust,7405854.29,279952,26.5,33
+2024,Elective,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,14064067.76,535457,26.3,36
+2024,Elective,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,1904916.71,70632,27,30
+2024,Elective,RBS,Alder Hey Children's NHS Foundation Trust,4198979.99,131102,32,8
+2024,Elective,RBT,Mid Cheshire Hospitals NHS Foundation Trust,4224225.95,238753,17.7,101
+2024,Elective,RBV,The Christie NHS Foundation Trust,2137234.69,89366,23.9,48
+2024,Elective,RC9,Bedfordshire Hospitals NHS Foundation Trust,11651084.66,579101,20.100000000000001,81
+2024,Elective,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,7878050.3799999999,468533,16.8,106
+2024,Elective,RCD,Harrogate and District NHS Foundation Trust,2132091.5299999998,184833,11.5,132
+2024,Elective,RCF,Airedale NHS Foundation Trust,3748666.65,166228,22.6,59
+2024,Elective,RCU,Sheffield Children's NHS Foundation Trust,3418452.07,112654,30.3,15
+2024,Elective,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",4814869.6399999997,191323,25.2,41
+2024,Elective,RD1,Royal United Hospitals Bath NHS Foundation Trust,5151483.1500000004,380453,13.5,119
+2024,Elective,RD8,Milton Keynes University Hospital NHS Foundation Trust,4749504.93,276192,17.2,103
+2024,Elective,RDE,East Suffolk and North Essex NHS Foundation Trust,13681976.18,659887,20.7,77
+2024,Elective,RDU,Frimley Health NHS Foundation Trust,7797362.8200000003,648032,12,129
+2024,Elective,REF,Royal Cornwall Hospitals NHS Trust,9415533.8399999999,424138,22.2,63
+2024,Elective,REM,Liverpool University Hospitals NHS Foundation Trust,19473622.140000001,594773,32.700000000000003,6
+2024,Elective,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,590565.75,20573,28.7,23
+2024,Elective,REP,Liverpool Women's NHS Foundation Trust,2003463.95,58190,34.4,3
+2024,Elective,RET,The Walton Centre NHS Foundation Trust,1544032.95,53092,29.1,19
+2024,Elective,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",12153644.82,557796,21.8,71
+2024,Elective,RFF,Barnsley Hospital NHS Foundation Trust,5735570.7300000004,198302,28.9,21
+2024,Elective,RFR,The Rotherham NHS Foundation Trust,5920294.6799999997,191704,30.9,13
+2024,Elective,RFS,Chesterfield Royal Hospital NHS Foundation Trust,4795862.9000000004,220632,21.7,72
+2024,Elective,RGM,Royal Papworth Hospital NHS Foundation Trust,2539306.89,153683,16.5,107
+2024,Elective,RGN,North West Anglia NHS Foundation Trust,9350909.6999999993,483591,19.3,86
+2024,Elective,RGP,James Paget University Hospitals NHS Foundation Trust,5679732.1900000004,200772,28.3,24
+2024,Elective,RGR,West Suffolk NHS Foundation Trust,4000265.08,237324,16.899999999999999,104
+2024,Elective,RGT,Cambridge University Hospitals NHS Foundation Trust,7849698.9699999997,607501,12.9,123
+2024,Elective,RH5,Somerset NHS Foundation Trust,8627795.3800000008,444957,19.399999999999999,85
+2024,Elective,RH8,Royal Devon University Healthcare NHS Foundation Trust,11288711.93,608254,18.600000000000001,94
+2024,Elective,RHM,University Hospital Southampton NHS Foundation Trust,11881080.9,665476,17.899999999999999,99
+2024,Elective,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,19874725.890000001,752890,26.4,34
+2024,Elective,RHU,Portsmouth Hospitals University NHS Trust,11327626.210000001,581095,19.5,83
+2024,Elective,RHW,Royal Berkshire NHS Foundation Trust,5990319.7800000003,508102,11.8,131
+2024,Elective,RJ1,Guy's and St Thomas' NHS Foundation Trust,21725254.66,1060016,20.5,78
+2024,Elective,RJ2,Lewisham and Greenwich NHS Trust,8774369.6400000006,396299,22.1,65
+2024,Elective,RJ6,Croydon Health Services NHS Trust,5541995.7599999998,250951,22.1,68
+2024,Elective,RJ7,St George's University Hospitals NHS Foundation Trust,7625606.3799999999,503502,15.1,115
+2024,Elective,RJC,South Warwickshire University NHS Foundation Trust,3170287.99,258217,12.3,125
+2024,Elective,RJE,University Hospitals of North Midlands NHS Trust,15032346.529999999,655495,22.9,55
+2024,Elective,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,8757493.6899999995,334908,26.1,37
+2024,Elective,RJN,East Cheshire NHS Trust,1459262.88,114400,12.8,124
+2024,Elective,RJR,Countess of Chester Hospital NHS Foundation Trust,3425778.05,189523,18.100000000000001,97
+2024,Elective,RJZ,King's College Hospital NHS Foundation Trust,14892362.960000001,775328,19.2,87
+2024,Elective,RK5,Sherwood Forest Hospitals NHS Foundation Trust,7461908.2800000003,313778,23.8,50
+2024,Elective,RK9,University Hospitals Plymouth NHS Trust,10628266.73,485765,21.9,70
+2024,Elective,RKB,University Hospitals Coventry and Warwickshire NHS Trust,12021785.289999999,541836,22.2,64
+2024,Elective,RKE,Whittington Health NHS Trust,4366040.54,173506,25.2,42
+2024,Elective,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,1658701.15,91786,18.100000000000001,98
+2024,Elective,RL4,The Royal Wolverhampton NHS Trust,12570061.07,473541,26.5,32
+2024,Elective,RLQ,Wye Valley NHS Trust,3237030.13,172582,18.8,92
+2024,Elective,RLT,George Eliot Hospital NHS Trust,3739381.85,169325,22.1,67
+2024,Elective,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,11826338.67,621780,19,90
+2024,Elective,RM3,Northern Care Alliance NHS Foundation Trust,25631685.699999999,803305,31.9,9
+2024,Elective,RMC,Bolton NHS Foundation Trust,8493195.5,272875,31.1,12
+2024,Elective,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,4471990.6100000003,151949,29.4,18
+2024,Elective,RN3,Great Western Hospitals NHS Foundation Trust,5263724.82,340568,15.5,113
+2024,Elective,RN5,Hampshire Hospitals NHS Foundation Trust,5204171.6500000004,439539,11.8,130
+2024,Elective,RN7,Dartford and Gravesham NHS Trust,5350001.38,274547,19.5,84
+2024,Elective,RNA,The Dudley Group NHS Foundation Trust,8621524.6799999997,353642,24.4,46
+2024,Elective,RNN,North Cumbria Integrated Care NHS Foundation Trust,5275681.78,230329,22.9,56
+2024,Elective,RNQ,Kettering General Hospital NHS Foundation Trust,5458355.75,296648,18.399999999999999,95
+2024,Elective,RNS,Northampton General Hospital NHS Trust,6263477.8300000001,354523,17.7,102
+2024,Elective,RNZ,Salisbury NHS Foundation Trust,3271156.1,225989,14.5,116
+2024,Elective,RP4,Great Ormond Street Hospital For Children NHS Foundation Trust,3337367.84,150297,22.2,62
+2024,Elective,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,10447010.91,369424,28.3,25
+2024,Elective,RP6,Moorfields Eye Hospital NHS Foundation Trust,7857584.6699999999,343877,22.8,58
+2024,Elective,RPA,Medway NHS Foundation Trust,7025196.2999999998,282025,24.9,43
+2024,Elective,RPC,Queen Victoria Hospital NHS Foundation Trust,2441817.7200000002,151015,16.2,108
+2024,Elective,RPY,The Royal Marsden NHS Foundation Trust,1634118.55,117090,14,118
+2024,Elective,RQ3,Birmingham Women's and Children's NHS Foundation Trust,7007006.9699999997,212818,32.9,5
+2024,Elective,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,9003323.1699999999,429461,21,74
+2024,Elective,RQW,The Princess Alexandra Hospital NHS Trust,3181094.17,203881,15.6,112
+2024,Elective,RQX,Homerton Healthcare NHS Foundation Trust,8623124.1799999997,288515,29.9,16
+2024,Elective,RR7,Gateshead Health NHS Foundation Trust,4662651.38,167758,27.8,27
+2024,Elective,RR8,Leeds Teaching Hospitals NHS Trust,24161898.199999999,952993,25.4,40
+2024,Elective,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",7644031.7199999997,311975,24.5,45
+2024,Elective,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,4156673.68,148312,28,26
+2024,Elective,RRK,University Hospitals Birmingham NHS Foundation Trust,34974622.390000001,1145156,30.5,14
+2024,Elective,RRV,University College London Hospitals NHS Foundation Trust,16082470.16,703640,22.9,57
+2024,Elective,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,19569774.239999998,743353,26.3,35
+2024,Elective,RTE,Gloucestershire Hospitals NHS Foundation Trust,9093589.6600000001,593364,15.3,114
+2024,Elective,RTF,Northumbria Healthcare NHS Foundation Trust,7932390.3499999996,359904,22,69
+2024,Elective,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,16753963.41,824751,20.3,79
+2024,Elective,RTH,Oxford University Hospitals NHS Foundation Trust,10662169.630000001,881110,12.1,128
+2024,Elective,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,4353374.96,326618,13.3,120
+2024,Elective,RTP,Surrey and Sussex Healthcare NHS Trust,4659477.5199999996,350710,13.3,121
+2024,Elective,RTR,South Tees Hospitals NHS Foundation Trust,15156194.789999999,525070,28.9,22
+2024,Elective,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,5440749.0099999998,272475,20,82
+2024,Elective,RVJ,North Bristol NHS Trust,8983604.2400000002,558531,16.100000000000001,109
+2024,Elective,RVR,Epsom and St Helier University Hospitals NHS Trust,4561737.46,372139,12.3,126
+2024,Elective,RVV,East Kent Hospitals University NHS Foundation Trust,14703544.460000001,614994,23.9,49
+2024,Elective,RVW,North Tees and Hartlepool NHS Foundation Trust,7624392.6200000001,244607,31.2,11
+2024,Elective,RWA,Hull University Teaching Hospitals NHS Trust,14572191.529999999,567261,25.7,39
+2024,Elective,RWD,United Lincolnshire Teaching Hospitals NHS Trust,10872823.289999999,462169,23.5,53
+2024,Elective,RWE,University Hospitals of Leicester NHS Trust,21125491.850000001,1011535,20.9,76
+2024,Elective,RWF,Maidstone and Tunbridge Wells NHS Trust,7951243.0199999996,498476,16,111
+2024,Elective,RWG,West Hertfordshire Teaching Hospitals NHS Trust,4819226.0599999996,372063,13,122
+2024,Elective,RWH,East and North Hertfordshire NHS Trust,6387169.1600000001,453436,14.1,117
+2024,Elective,RWJ,Stockport NHS Foundation Trust,4921767.95,258131,19.100000000000001,88
+2024,Elective,RWP,Worcestershire Acute Hospitals NHS Trust,8723727.7799999993,489771,17.8,100
+2024,Elective,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,4400201.3499999996,202527,21.7,73
+2024,Elective,RWY,Calderdale and Huddersfield NHS Foundation Trust,9653305.0500000007,375361,25.7,38
+2024,Elective,RX1,Nottingham University Hospitals NHS Trust,20112469.370000001,901867,22.3,61
+2024,Elective,RXC,East Sussex Healthcare NHS Trust,7963875.0999999996,335840,23.7,51
+2024,Elective,RXF,Mid Yorkshire Teaching NHS Trust,13464395.66,492306,27.3,29
+2024,Elective,RXK,Sandwell and West Birmingham Hospitals NHS Trust,16087549.09,436077,36.9,2
+2024,Elective,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,8238188.4199999999,278982,29.5,17
+2024,Elective,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,11231099.92,499968,22.5,60
+2024,Elective,RXP,County Durham and Darlington NHS Foundation Trust,10378663.16,377402,27.5,28
+2024,Elective,RXQ,Buckinghamshire Healthcare NHS Trust,4810726.26,397062,12.1,127
+2024,Elective,RXR,East Lancashire Hospitals NHS Trust,14616250.460000001,442045,33.1,4
+2024,Elective,RXW,The Shrewsbury and Telford Hospital NHS Trust,7248867.4299999997,356955,20.3,80
+2024,Elective,RYJ,Imperial College Healthcare NHS Trust,16479861.199999999,716220,23,54
+2024,Elective,RYR,University Hospitals Sussex NHS Foundation Trust,15374577.4,913476,16.8,105
+2024,Emergency,R0A,Manchester University NHS Foundation Trust,29310674.43,973811,30.1,18
+2024,Emergency,R0B,South Tyneside and Sunderland NHS Foundation Trust,13957046.640000001,427641,32.6,8
+2024,Emergency,R0D,University Hospitals Dorset NHS Foundation Trust,8465795.1099999994,528502,16,107
+2024,Emergency,R1F,Isle of Wight NHS Trust,3095744.37,125936,24.6,46
+2024,Emergency,R1H,Barts Health NHS Trust,28312588.91,1042986,27.1,31
+2024,Emergency,R1K,London North West University Healthcare NHS Trust,17239519.829999998,730957,23.6,54
+2024,Emergency,RA2,Royal Surrey County Hospital NHS Foundation Trust,3268286.4,334908,9.8000000000000007,133
+2024,Emergency,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,11318054.720000001,585594,19.3,83
+2024,Emergency,RA9,Torbay and South Devon NHS Foundation Trust,5712435.2699999996,259546,22,67
+2024,Emergency,RAE,Bradford Teaching Hospitals NHS Foundation Trust,15942096.85,403306,39.5,1
+2024,Emergency,RAJ,Mid and South Essex NHS Foundation Trust,20485202.48,1122193,18.3,93
+2024,Emergency,RAL,Royal Free London NHS Foundation Trust,22463833.890000001,918672,24.5,47
+2024,Emergency,RAS,The Hillingdon Hospitals NHS Foundation Trust,5372733.0700000003,244099,22,66
+2024,Emergency,RAX,Kingston and Richmond NHS Foundation Trust,3629620.26,340325,10.7,131
+2024,Emergency,RBD,Dorset County Hospital NHS Foundation Trust,3716544.43,197560,18.8,87
+2024,Emergency,RBK,Walsall Healthcare NHS Trust,9010067.5600000005,289968,31.1,13
+2024,Emergency,RBL,Wirral University Teaching Hospital NHS Foundation Trust,8165466.0099999998,307997,26.5,35
+2024,Emergency,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,16758817.91,621937,26.9,32
+2024,Emergency,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,581814.31000000006,21855,26.6,34
+2024,Emergency,RBS,Alder Hey Children's NHS Foundation Trust,3952682.19,114686,34.5,5
+2024,Emergency,RBT,Mid Cheshire Hospitals NHS Foundation Trust,5039593.37,286266,17.600000000000001,100
+2024,Emergency,RBV,The Christie NHS Foundation Trust,1235951,51560,24,52
+2024,Emergency,RC9,Bedfordshire Hospitals NHS Foundation Trust,13235488.390000001,667417,19.8,80
+2024,Emergency,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,8770373.4399999995,518974,16.899999999999999,104
+2024,Emergency,RCD,Harrogate and District NHS Foundation Trust,1890254.96,172733,10.9,130
+2024,Emergency,RCF,Airedale NHS Foundation Trust,4314085.3600000003,198355,21.7,69
+2024,Emergency,RCU,Sheffield Children's NHS Foundation Trust,1432364.07,47987,29.8,19
+2024,Emergency,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",5757827.7199999997,229901,25,43
+2024,Emergency,RD1,Royal United Hospitals Bath NHS Foundation Trust,5833354.5999999996,431551,13.5,116
+2024,Emergency,RD8,Milton Keynes University Hospital NHS Foundation Trust,5334701.22,310352,17.2,102
+2024,Emergency,RDE,East Suffolk and North Essex NHS Foundation Trust,14914028.960000001,718793,20.7,75
+2024,Emergency,RDU,Frimley Health NHS Foundation Trust,8154345.3899999997,678006,12,124
+2024,Emergency,REF,Royal Cornwall Hospitals NHS Trust,9365398.6699999999,422328,22.2,64
+2024,Emergency,REM,Liverpool University Hospitals NHS Foundation Trust,18949541.460000001,553018,34.299999999999997,6
+2024,Emergency,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,311398.07,11090,28.1,24
+2024,Emergency,REP,Liverpool Women's NHS Foundation Trust,399258.95,10247,39,2
+2024,Emergency,RET,The Walton Centre NHS Foundation Trust,468381.03,16995,27.6,27
+2024,Emergency,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",15730749.75,707245,22.2,63
+2024,Emergency,RFF,Barnsley Hospital NHS Foundation Trust,6783963.8600000003,236203,28.7,22
+2024,Emergency,RFR,The Rotherham NHS Foundation Trust,7452170.6600000001,241213,30.9,14
+2024,Emergency,RFS,Chesterfield Royal Hospital NHS Foundation Trust,6014442.4800000004,280356,21.5,70
+2024,Emergency,RGM,Royal Papworth Hospital NHS Foundation Trust,322586.42,20048,16.100000000000001,106
+2024,Emergency,RGN,North West Anglia NHS Foundation Trust,10630795.609999999,566362,18.8,88
+2024,Emergency,RGP,James Paget University Hospitals NHS Foundation Trust,6005045.1399999997,210095,28.6,23
+2024,Emergency,RGR,West Suffolk NHS Foundation Trust,4786710.9800000004,282998,16.899999999999999,103
+2024,Emergency,RGT,Cambridge University Hospitals NHS Foundation Trust,6140335.9000000004,508190,12.1,123
+2024,Emergency,RH5,Somerset NHS Foundation Trust,9457039.3599999994,489393,19.3,84
+2024,Emergency,RH8,Royal Devon University Healthcare NHS Foundation Trust,10912547.65,590289,18.5,92
+2024,Emergency,RHM,University Hospital Southampton NHS Foundation Trust,10406468.109999999,579477,18,96
+2024,Emergency,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,15901705.949999999,585616,27.2,30
+2024,Emergency,RHU,Portsmouth Hospitals University NHS Trust,11371041.42,578392,19.7,81
+2024,Emergency,RHW,Royal Berkshire NHS Foundation Trust,5567583.21,481308,11.6,129
+2024,Emergency,RJ1,Guy's and St Thomas' NHS Foundation Trust,10526372.68,470564,22.4,60
+2024,Emergency,RJ2,Lewisham and Greenwich NHS Trust,13570382.359999999,612659,22.1,65
+2024,Emergency,RJ6,Croydon Health Services NHS Trust,5880744.54,259234,22.7,59
+2024,Emergency,RJ7,St George's University Hospitals NHS Foundation Trust,8014635.4299999997,515542,15.5,109
+2024,Emergency,RJC,South Warwickshire University NHS Foundation Trust,3309192,284134,11.6,128
+2024,Emergency,RJE,University Hospitals of North Midlands NHS Trust,15313086.92,672330,22.8,56
+2024,Emergency,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,10279966.529999999,388641,26.5,37
+2024,Emergency,RJN,East Cheshire NHS Trust,1805417.45,139914,12.9,119
+2024,Emergency,RJR,Countess of Chester Hospital NHS Foundation Trust,3780324.02,211634,17.899999999999999,97
+2024,Emergency,RJZ,King's College Hospital NHS Foundation Trust,11977008.76,644839,18.600000000000001,91
+2024,Emergency,RK5,Sherwood Forest Hospitals NHS Foundation Trust,8456879.5700000003,351755,24,50
+2024,Emergency,RK9,University Hospitals Plymouth NHS Trust,10428690.189999999,474271,22,68
+2024,Emergency,RKB,University Hospitals Coventry and Warwickshire NHS Trust,12111250.67,533496,22.7,57
+2024,Emergency,RKE,Whittington Health NHS Trust,5148935.28,208823,24.7,45
+2024,Emergency,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,16594.759999999998,950,17.5,101
+2024,Emergency,RL4,The Royal Wolverhampton NHS Trust,13036141.689999999,474901,27.5,28
+2024,Emergency,RLQ,Wye Valley NHS Trust,3458433.4,183602,18.8,86
+2024,Emergency,RLT,George Eliot Hospital NHS Trust,4107731.95,192810,21.3,72
+2024,Emergency,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,10958789.18,589104,18.600000000000001,90
+2024,Emergency,RM3,Northern Care Alliance NHS Foundation Trust,26973009.239999998,854754,31.6,10
+2024,Emergency,RMC,Bolton NHS Foundation Trust,9914419.1400000006,316564,31.3,11
+2024,Emergency,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,6531948.96,221722,29.5,21
+2024,Emergency,RN3,Great Western Hospitals NHS Foundation Trust,5870581.6399999997,383267,15.3,113
+2024,Emergency,RN5,Hampshire Hospitals NHS Foundation Trust,5808462.8899999997,491496,11.8,126
+2024,Emergency,RN7,Dartford and Gravesham NHS Trust,6470805.8700000001,332101,19.5,82
+2024,Emergency,RNA,The Dudley Group NHS Foundation Trust,9395422.8000000007,385947,24.3,48
+2024,Emergency,RNN,North Cumbria Integrated Care NHS Foundation Trust,6837691.7400000002,301357,22.7,58
+2024,Emergency,RNQ,Kettering General Hospital NHS Foundation Trust,5635325.3300000001,312216,18,94
+2024,Emergency,RNS,Northampton General Hospital NHS Trust,6915680.3499999996,390267,17.7,99
+2024,Emergency,RNZ,Salisbury NHS Foundation Trust,3118099.38,217334,14.3,114
+2024,Emergency,RP4,Great Ormond Street Hospital For Children NHS Foundation Trust,138207.85999999999,4313,32,9
+2024,Emergency,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,11435832.1,409513,27.9,25
+2024,Emergency,RP6,Moorfields Eye Hospital NHS Foundation Trust,142388.82999999999,7641,18.600000000000001,89
+2024,Emergency,RPA,Medway NHS Foundation Trust,8389599.6400000006,333809,25.1,42
+2024,Emergency,RPC,Queen Victoria Hospital NHS Foundation Trust,1620635.1,90143,18,95
+2024,Emergency,RPY,The Royal Marsden NHS Foundation Trust,174266.77,13566,12.8,120
+2024,Emergency,RQ3,Birmingham Women's and Children's NHS Foundation Trust,4152282.35,117061,35.5,4
+2024,Emergency,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,12880940.460000001,638227,20.2,77
+2024,Emergency,RQW,The Princess Alexandra Hospital NHS Trust,4383255.87,283908,15.4,110
+2024,Emergency,RQX,Homerton Healthcare NHS Foundation Trust,8098805.9400000004,262829,30.8,15
+2024,Emergency,RR7,Gateshead Health NHS Foundation Trust,5031714.97,181242,27.8,26
+2024,Emergency,RR8,Leeds Teaching Hospitals NHS Trust,19716816.890000001,775500,25.4,40
+2024,Emergency,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",6634559.8899999997,262349,25.3,41
+2024,Emergency,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,462.75,45,10.3,132
+2024,Emergency,RRK,University Hospitals Birmingham NHS Foundation Trust,39321616.789999999,1259389,31.2,12
+2024,Emergency,RRV,University College London Hospitals NHS Foundation Trust,7643960.0700000003,306550,24.9,44
+2024,Emergency,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,14229494.130000001,537080,26.5,36
+2024,Emergency,RTE,Gloucestershire Hospitals NHS Foundation Trust,9091324.3000000007,590507,15.4,111
+2024,Emergency,RTF,Northumbria Healthcare NHS Foundation Trust,9149357.0800000001,410560,22.3,61
+2024,Emergency,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,15470976.16,762913,20.3,76
+2024,Emergency,RTH,Oxford University Hospitals NHS Foundation Trust,9542323.8800000008,812449,11.7,127
+2024,Emergency,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,4148068.68,338440,12.3,122
+2024,Emergency,RTP,Surrey and Sussex Healthcare NHS Trust,5522590.8200000003,414808,13.3,117
+2024,Emergency,RTR,South Tees Hospitals NHS Foundation Trust,12784346.289999999,430851,29.7,20
+2024,Emergency,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,6432073.25,324156,19.8,79
+2024,Emergency,RVJ,North Bristol NHS Trust,7630788.6799999997,489193,15.6,108
+2024,Emergency,RVR,Epsom and St Helier University Hospitals NHS Trust,4059614.52,338671,12,125
+2024,Emergency,RVV,East Kent Hospitals University NHS Foundation Trust,15720656.1,658194,23.9,53
+2024,Emergency,RVW,North Tees and Hartlepool NHS Foundation Trust,9303538.4299999997,302423,30.8,16
+2024,Emergency,RWA,Hull University Teaching Hospitals NHS Trust,13777284.130000001,532884,25.9,38
+2024,Emergency,RWD,United Lincolnshire Teaching Hospitals NHS Trust,12685244.880000001,551927,23,55
+2024,Emergency,RWE,University Hospitals of Leicester NHS Trust,19817631.34,929700,21.3,71
+2024,Emergency,RWF,Maidstone and Tunbridge Wells NHS Trust,8477794.1600000001,552261,15.4,112
+2024,Emergency,RWG,West Hertfordshire Teaching Hospitals NHS Trust,5542851.5,427615,13,118
+2024,Emergency,RWH,East and North Hertfordshire NHS Trust,5906639.7599999998,423603,13.9,115
+2024,Emergency,RWJ,Stockport NHS Foundation Trust,6206422.6100000003,326457,19,85
+2024,Emergency,RWP,Worcestershire Acute Hospitals NHS Trust,9441851.9299999997,532148,17.7,98
+2024,Emergency,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,4870255.0599999996,234670,20.8,74
+2024,Emergency,RWY,Calderdale and Huddersfield NHS Foundation Trust,10689633.43,414915,25.8,39
+2024,Emergency,RX1,Nottingham University Hospitals NHS Trust,18315972.23,823070,22.3,62
+2024,Emergency,RXC,East Sussex Healthcare NHS Trust,8643096.5399999991,360251,24,51
+2024,Emergency,RXF,Mid Yorkshire Teaching NHS Trust,15068599.26,551369,27.3,29
+2024,Emergency,RXK,Sandwell and West Birmingham Hospitals NHS Trust,14149585.18,377917,37.4,3
+2024,Emergency,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,9407755.0500000007,312016,30.2,17
+2024,Emergency,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,8910208.9199999999,426125,20.9,73
+2024,Emergency,RXP,County Durham and Darlington NHS Foundation Trust,13099259.869999999,490831,26.7,33
+2024,Emergency,RXQ,Buckinghamshire Healthcare NHS Trust,5253125.7,422287,12.4,121
+2024,Emergency,RXR,East Lancashire Hospitals NHS Trust,15518040.609999999,463408,33.5,7
+2024,Emergency,RXW,The Shrewsbury and Telford Hospital NHS Trust,9044834.9100000001,449704,20.100000000000001,78
+2024,Emergency,RYJ,Imperial College Healthcare NHS Trust,13860707.6,574554,24.1,49
+2024,Emergency,RYR,University Hospitals Sussex NHS Foundation Trust,16333678.25,990136,16.5,105

@@ -1,0 +1,43 @@
+{
+  "q1_1_how_many_ai_systems_in_development": 0,
+  "q1_1_how_many_ai_systems_in_development_extra": "None. However, the Trust is currently trialling Copilot via NHS England M365 central tenant licences.",
+  "q1_2_how_many_ai_systems_deployed": 1,
+  "q1_2_how_many_ai_systems_deployed_extra": "Deep Ensemble for the Recognition of Malignancy (DERM) by Skin Analytics (as part of an NHS pilot).",
+  "q1_3_ai_system_info": [
+    {
+      "model_name": "Deep Ensemble for the Recognition of Malignancy (DERM)",
+      "model_purpose": null,
+      "usage_type": "Clinical",
+      "status": "Deployed",
+      "departments": "Dermatology",
+      "deployment_date": "February 2024",
+      "creator_organization": "Skin Analytics (commercial)",
+      "architecture": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+      "coding_language_and_packages": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+      "input_nature": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+      "output_nature": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+      "validation_method": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+      "monitoring_measures": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+      "cost_information": "Not disclosed (FOIA Section 43 \u2013 Commercial Interests); technology in pilot stage.",
+      "budget_source": "Dermatology",
+      "regulation_and_certification": "See Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24"
+    }
+  ],
+  "q2_1_was_any_local_patient_data_used_for_training": true,
+  "q2_1_was_any_local_patient_data_used_for_training_extra": "Patient data is only used to improve the Skin Analytics service with patient consent.",
+  "q2_2_is_any_patient_data_collected_specifically_for_training": false,
+  "q2_2_is_any_patient_data_collected_specifically_for_training_extra": "No",
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers": true,
+  "q2_3_do_you_share_or_plan_to_share_any_patient_data_with_third_party_developers_extra": "Data Sharing Agreement and contract in place with Skin Analytics covering all aspects of UK data-sharing legislation.",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system": "Information available via Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+  "q4_1_was_any_patient_public_engagement_undertaken_before_deployment_of_the_ai_system_extra": "Information available via Skin Analytics NICE Early Value Assessment (HTE24): https://www.nice.org.uk/guidance/hte24",
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation": true,
+  "q4_2_is_there_any_ongoing_patient_public_engagement_input_into_the_use_of_ai_within_your_organisation_extra": "ALIGN Study: AI-Assisted Neuraxial Ultrasound for Spinal Anaesthesia in Elective Caesarean Sections.",
+  "q5_1_who_has_responsibility_for_the_ai_systems_being_using": "The Digital Data and Technology Board and the Information Governance Committee.",
+  "q5_2_governance_policy_for_use_of_ai": true,
+  "q5_2_governance_policy_for_use_of_ai_extra": null,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance": true,
+  "q5_3_governance_policy_for_ongoing_evaluation_of_ai_model_performance_extra": null,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system": true,
+  "q5_4_governance_policy_for_monitoring_for_bias_in_ai_system_extra": "Monitoring for bias is part of the Trust\u2019s AI policy and covered in Data Protection Impact Assessments."
+}
